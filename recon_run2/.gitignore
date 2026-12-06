@@ -1,0 +1,19 @@
+# Run 2 data stays in the private Drive folder only (the git repository is public):
+# originals, Run 1 snapshot, caches, transport parts, registers with document metadata, logs and agent working files.
+baseline_run1/
+originals_run2/
+cache_refetch/
+transport/
+transport_readback/
+shared/
+registers/
+reports/
+logs/
+checkpoints/
+text_cache/
+*.partial
+config/
+LIVE_STATUS.md
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Coordinator decision builder for Run 2 corrections -> registers/coordinator_decisions.json
+
+Decision rule (assignment: corrections need two independent concurring judgments with cited evidence):
+  A  Run 1 verifier flag + Run 2 adjudicator (R2V1) accepting that flag at HIGH confidence with evidence -> concur.
+  B  Proposer + fresh-context reviewer verdict 'concur' (shared/correction_reviews/*.jsonl) -> concur;
+     reviewer 'reject' -> rejected; reviewer 'uncertain' -> disputed.
+  otherwise -> proposed (kept in the ledger, Run 1 value retained).
+
+Concurring corrections are APPLIED to the v2 field only when the proposal is a structurally valid replacement value:
+  * scalar string field and the proposal is a value (not an editing instruction such as 'append: ...', 'add ...',
+    'unchanged; ...', 'deduplicate ...'),
+  * list field and the proposal parses as a list literal,
+  * dotted sub-field of a dict field (location.county) with a string value.
+Other concurring corrections are recorded as 'accepted_annotation' (accepted, attached to the record, field not
+rewritten) so no free-text instruction is ever written into a typed field. project_id proposals of the form
+'not_applicable: multi_project_dataset ...' become the companion field project_association='multi_project_dataset'.
+
+Usage: python3 decide_corrections.py [--review-file shared/correction_reviews/ (dir of *.jsonl) or a file]
+"""
+import argparse
+import ast
+import glob
+import json
+import os
+import re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+OUT = os.path.join(ROOT, "registers", "coordinator_decisions.json")
+INSTR = re.compile(r"^\s*(append|add|unchanged|deduplicate|remove|keep|replace with|retain|split|merge|note|change)\b", re.I)
+ACCEPT = re.compile(r"\((issue_accepted|issue_partially_accepted)\)")
+
+
+def jl(p):
+    out = []
+    if os.path.exists(p):
+        for line in open(p):
+            line = line.strip()
+            if line:
+                try:
+                    out.append(json.loads(line))
+                except json.JSONDecodeError:
+                    pass
+    return out
+
+
+def corrections():
+    """Replicates consolidate_r2.agent_files('corrections') ordering and CORR id assignment."""
+    rows, per = [], {}
+    for p in sorted(glob.glob(os.path.join(ROOT, "shared", "agents", "*", "corrections.jsonl"))):
+        agent = os.path.basename(os.path.dirname(p))
+        if agent.startswith("SMOKE"):
+            continue
+        for r in jl(p):
+            per[agent] = per.get(agent, 0) + 1
+            r["_agent"] = agent
+            r["correction_id"] = "CORR-" + re.sub(r"[^A-Za-z0-9]", "", agent) + f"-{per[agent]:04d}"
+            rows.append(r)
+    return rows
+
+
+def run1_docs():
+    d = json.load(open(os.path.join(ROOT, "baseline_run1", "registers", "document_register.json")))
+    d = d["documents"] if isinstance(d, dict) else d
+    return {x["doc_id"]: x for x in d}
+
+
+VOCAB_FIELDS = ("document_type", "development_stage")
+VOCAB = {}
+
+
+def applicability(c, doc):
+    """Return (applied_value or None, reason)."""
+    field, pv = c.get("field") or "", c.get("proposed_value")
+    if doc is None:
+        return None, "target not a Run 1 record (Run 2 records are corrected at source by the collector)"
+    if not isinstance(pv, str) or not pv.strip():
+        return None, "empty or non-string proposal"
+    if INSTR.match(pv):
+        return None, "proposal is an editing instruction, not a replacement value"
+    top = field.split(".")[0]
+    cur = doc.get(top)
+    if "." in field:
+        return (pv, "sub-field replacement") if isinstance(cur, dict) else (None, "parent field not a dict")
+    if isinstance(cur, list):
+        try:
+            v = ast.literal_eval(pv)
+            if isinstance(v, list) and all(isinstance(x, str) for x in v):
+                return v, "list literal parsed"
+        except (ValueError, SyntaxError):
+            pass
+        return None, "list field but proposal is not a list literal"
+    if isinstance(cur, dict):
+        return None, "dict field replaced by free text"
+    if top == "project_id" and pv.lower().startswith("not_applicable"):
+        return None, "association status (companion field), project_id unchanged"
+    if top in VOCAB_FIELDS:
+        vocab = VOCAB.get(top) or set()
+        if pv in vocab:
+            return pv, "controlled-vocabulary replacement"
+        head = re.split(r"\s*[(;:]", pv, maxsplit=1)[0].strip()
+        if head in vocab:
+            return head, f"controlled-vocabulary head term applied; qualifier kept in ledger only: {pv[len(head):].strip()[:200]}"
+        return None, "value outside the Run 1 controlled vocabulary for this field"
+    return pv, "scalar replacement"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--review-file", default=os.path.join(ROOT, "shared", "correction_reviews"))
+    a = ap.parse_args()
+    prev = json.load(open(OUT)) if os.path.exists(OUT) else {}
+    rf = sorted(glob.glob(os.path.join(a.review_file, "*.jsonl"))) if os.path.isdir(a.review_file) else [a.review_file]
+    reviews = {r["correction_id"]: r for p in rf for r in jl(p) if r.get("correction_id")}
+    docs = run1_docs()
+    for f in VOCAB_FIELDS:
+        VOCAB[f] = {x.get(f) for x in docs.values() if x.get(f)}
+    out = {"rule": __doc__.split("\n\n")[1], "corrections": {}, "merges": prev.get("merges", []),
+           "doc_overrides": {k: v for k, v in (prev.get("doc_overrides") or {}).items() if not v.get("_auto")}}
+    stats = {}
+    for c in corrections():
+        cid, doc = c["correction_id"], docs.get(c.get("doc_id"))
+        rv = reviews.get(cid)
+        concur, reviewer, verdict, why = False, "", "", ""
+        if c["_agent"] == "R2V1" and ACCEPT.search(c.get("notes", "")) and c.get("confidence") == "high" and c.get("evidence"):
+            concur, reviewer, verdict = True, "Run 1 verifier (flag) + R2V1 (adjudication)", "concur"
+            why = "Rule A: Run 1 verification flag accepted by Run 2 adjudicator at high confidence with cited evidence"
+        elif rv:
+            reviewer, verdict = rv.get("reviewer", "fresh-context reviewer"), rv.get("verdict", "")
+            if verdict == "concur":
+                concur, why = True, "Rule B: fresh-context reviewer concurs: " + (rv.get("evidence") or "")[:400]
+            elif verdict == "reject":
+                dec = {"decision": "rejected", "reviewer": reviewer, "review_verdict": verdict,
+                       "rationale": "Rule B: reviewer rejects: " + (rv.get("evidence") or rv.get("rationale") or "")[:400]}
+                out["corrections"][cid] = dec
+                stats["rejected"] = stats.get("rejected", 0) + 1
+                continue
+            else:
+                out["corrections"][cid] = {"decision": "disputed", "reviewer": reviewer, "review_verdict": verdict or "uncertain",
+                                           "rationale": "Rule B: reviewer uncertain: " + (rv.get("evidence") or rv.get("rationale") or "")[:400]}
+                stats["disputed"] = stats.get("disputed", 0) + 1
+                continue
+        if not concur:
+            out["corrections"][cid] = {"decision": "proposed", "reviewer": "", "review_verdict": "",
+                                       "rationale": "single judgment; not independently confirmed in Run 2"}
+            stats["proposed"] = stats.get("proposed", 0) + 1
+            continue
+        val, how = applicability(c, doc)
+        if val is not None:
+            out["corrections"][cid] = {"decision": "applied", "reviewer": reviewer, "review_verdict": verdict,
+                                       "rationale": why + f" | {how}", "applied_value": val}
+            stats["applied"] = stats.get("applied", 0) + 1
+        else:
+            out["corrections"][cid] = {"decision": "accepted_annotation", "reviewer": reviewer, "review_verdict": verdict,
+                                       "rationale": why + f" | not written into field: {how}"}
+            stats["accepted_annotation"] = stats.get("accepted_annotation", 0) + 1
+            pv = c.get("proposed_value") or ""
+            if c.get("field") == "project_id" and isinstance(pv, str) and pv.lower().startswith("not_applicable") and doc:
+                out["doc_overrides"][c["doc_id"]] = {"_auto": True, "set": {"project_association": "multi_project_dataset"},
+                                                     "rationale": f"{cid}: {why}", "decided_by": "coordinator"}
+    out["stats"] = stats
+    json.dump(out, open(OUT, "w"), indent=1, ensure_ascii=False)
+    print(json.dumps({"corrections": len(out["corrections"]), **stats, "reviews_loaded": len(reviews)}))
+
+
+if __name__ == "__main__":
+    main()

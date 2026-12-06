@@ -184,3 +184,28 @@ def test_structured_ops():
     assert v["other"] == "x; T. 6 S., R. 21 E." and v["state"] == "NV"
     v, _ = decide_corrections.applicability({"field": "location", "proposed_value": "state: NY (primary); note"}, d)
     assert v is None
+
+
+# ---------------- stable register ids ----------------
+def test_stable_ids_seed_preserves_published_and_survives_reordering(tmp_path):
+    import consolidate_r2 as c
+    path = str(tmp_path / "id_assignments.json")
+    ck = lambda a, v: c._ck(a, v)  # noqa: E731
+    # published register: B's row has RL2-00007, A's row RL2-00009
+    existing = {"relationships": {ck("B", "x"): ["RL2-00007"], ck("A", "y"): ["RL2-00009"]}}
+    ids = c.StableIds(path, existing)
+    rows = [{"agent": "A", "v": "y"}, {"agent": "A", "v": "new1"}, {"agent": "B", "v": "x"}]
+    pend = [(ids.key("relationships", r["agent"]), ck(r["agent"], r["v"]), r, "rel_id") for r in rows]
+    ids.resolve("relationships", "RL2", pend, floor=3)
+    ids.save()
+    assert [r["rel_id"] for r in rows] == ["RL2-00009", "RL2-00010", "RL2-00007"]
+    # next build: a new agent "A0" sorts first and B appends a row; existing ids must not move
+    ids2 = c.StableIds(path, {})
+    rows2 = [{"agent": "A0", "v": "z"}] + rows + [{"agent": "B", "v": "x2"}]
+    for r in rows2:
+        r.pop("rel_id", None)
+    pend2 = [(ids2.key("relationships", r["agent"]), ck(r["agent"], r["v"]), r, "rel_id") for r in rows2]
+    ids2.resolve("relationships", "RL2", pend2, floor=0)
+    got = {(r["agent"], r["v"]): r["rel_id"] for r in rows2}
+    assert got[("A", "y")] == "RL2-00009" and got[("B", "x")] == "RL2-00007" and got[("A", "new1")] == "RL2-00010"
+    assert {got[("A0", "z")], got[("B", "x2")]} == {"RL2-00011", "RL2-00012"}

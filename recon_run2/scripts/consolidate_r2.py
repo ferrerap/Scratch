@@ -130,6 +130,54 @@ def agent_files(kind):
     return rows
 
 
+class StableIds:
+    """Persistent agent-row -> register-id assignments (registers/id_assignments.json).
+
+    Agent rows are keyed by "<agent>#<ordinal within that agent's file>" (agent files are append-only), so ids
+    do not shift when another agent's rows sort earlier. On first use the map is seeded by matching agent rows to
+    the ids already published in the existing register (content match), so published ids are preserved."""
+
+    def __init__(self, path, existing):
+        self.path, self.m = path, jload(path, None)
+        self.seeding = self.m is None
+        self.m = self.m or {}
+        self.existing = existing  # kind -> {content_key: [ids...]}; only consulted while seeding
+        self.ord = collections.Counter()
+
+    def key(self, kind, agent):
+        k = f"{agent}#{self.ord[(kind, agent)]}"
+        self.ord[(kind, agent)] += 1
+        return k
+
+    def resolve(self, kind, prefix, pending, floor):
+        """pending: list of (agent_key, content_key, row, id_field). Assigns ids in place."""
+        km = self.m.setdefault(kind, {})
+        todo = []
+        for ak, ck, row, f in pending:
+            if ak in km:
+                row[f] = km[ak]
+                continue
+            lst = self.existing.get(kind, {}).get(ck) if self.seeding else None
+            if lst:
+                row[f] = km[ak] = lst.pop(0)
+            else:
+                todo.append((ak, row, f))
+        nums = [int(v.rsplit("-", 1)[1]) for v in km.values()] + [floor]
+        for ids in (self.existing.get(kind, {}).values() if self.seeding else []):
+            nums += [int(v.rsplit("-", 1)[1]) for v in ids]
+        n = max(nums)
+        for ak, row, f in todo:
+            n += 1
+            row[f] = km[ak] = f"{prefix}-{n:05d}"
+
+    def save(self):
+        json.dump(self.m, open(self.path, "w"), indent=0, sort_keys=True)
+
+
+def _ck(*vals):
+    return json.dumps([str(v) if v is not None else None for v in vals], ensure_ascii=False)
+
+
 def main():
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     docs1 = json.load(open(os.path.join(B, "document_register.json")))
@@ -252,6 +300,14 @@ def main():
                 docs[did]["run2"]["original_values"].setdefault(k, json.loads(json.dumps(docs[did].get(k))))
                 docs[did][k] = v
             docs[did]["run2"].setdefault("coordinator_overrides", []).append(ov)
+    # coordinator type normalizations: agent-assigned document_type outside the Run 1 vocabulary -> Run 1 term
+    for d in docs.values():
+        tn = (decisions.get("type_normalizations") or {}).get(d.get("document_type"))
+        if tn and d.get("record_origin") != "run1":
+            d["run2"]["original_values"].setdefault("document_type", d["document_type"])
+            d["document_type"] = tn["to"]
+            d["run2"].setdefault("coordinator_overrides", []).append(
+                {"set": {"document_type": tn["to"]}, "rationale": tn["rationale"], "decided_by": "coordinator", "decided_at": tn.get("decided_at")})
 
     # machine-normalized companion fields
     mc = jload(os.path.join(R, "machine_checks.json"), {"rows": []})
@@ -414,15 +470,47 @@ def main():
                      "target": d["run2"].get("version_of"), "target_doc_id": d["run2"].get("version_of"), "status": "confirmed",
                      "evidence": "same source URL re-fetched in Run 2 (recovery_log); bytes differ from the Run 1 SHA-256 (server-rendered output)",
                      "recorded_by": "coordinator (recovery_log)"})
+    prev_reg = {}
+    for kind, fn, idf, ckf in (("relationships", "document_relationships.json", "rel_id",
+                                lambda x: _ck(x.get("recorded_by"), x.get("run2_original", {}).get("source_doc_id", x.get("source_doc_id")),
+                                              x.get("relation"), x.get("run2_original", {}).get("target", x.get("target")), x.get("evidence"))),
+                               ("crosswalk", "identifier_crosswalk.json", "crosswalk_id",
+                                lambda x: _ck(x.get("recorded_by"), x.get("entity_id"), x.get("identifier_type"), x.get("identifier_value"), x.get("evidence"))),
+                               ("missing_references", "missing_references.json", "missing_id",
+                                lambda x: _ck(x.get("recorded_by"), x.get("referenced_by_doc_id"), x.get("description"), x.get("detail")))):
+        bucket = collections.defaultdict(list)
+        for x in jload(os.path.join(R, fn), []):
+            if str(x.get(idf, ""))[:4] in ("RL2-", "CW2-", "MR2-"):
+                bucket[ckf(x)].append(x[idf])
+        prev_reg[kind] = bucket
+    ids = StableIds(os.path.join(R, "id_assignments.json"), prev_reg)
+    pending = []
     for r in agent_files("relationships"):
+        ak = ids.key("relationships", r["_agent"])
         if r.get("_parse_error"):
             continue
         t = str(r.get("target", ""))
         m = re.match(r"^(DOC-[0-9a-f]{12})", t)
-        rels.append({"rel_id": f"RL2-{len(rels) + 1:05d}", "source_doc_id": r.get("source_doc_id"), "relation": r.get("relation"),
-                     "target": t, "target_doc_id": m.group(1) if m else None,
-                     "status": r.get("status", "inferred"), "evidence": r.get("evidence", ""), "recorded_by": r["_agent"],
-                     "notes": r.get("notes", "")})
+        row = {"rel_id": None, "source_doc_id": r.get("source_doc_id"), "relation": r.get("relation"),
+               "target": t, "target_doc_id": m.group(1) if m else None,
+               "status": r.get("status", "inferred"), "evidence": r.get("evidence", ""), "recorded_by": r["_agent"],
+               "notes": r.get("notes", "")}
+        pending.append((ak, _ck(row["recorded_by"], row["source_doc_id"], row["relation"], row["target"], row["evidence"]), row, "rel_id"))
+        rels.append(row)
+    ids.resolve("relationships", "RL2", pending, floor=len(rels))
+    # coordinator relationship overrides (two concurring judgments recorded in coordinator_decisions.json)
+    for ov in decisions.get("relationship_overrides") or []:
+        hit = [r for r in rels if all(r.get(k) == v for k, v in ov["match"].items())]
+        if len(hit) != 1:
+            report["warnings"].append(f"relationship override matched {len(hit)} rows: {ov['match']}")
+            continue
+        r = hit[0]
+        if ov["action"] == "reverse_direction" and r.get("target_doc_id"):
+            r["run2_original"] = {"source_doc_id": r["source_doc_id"], "target": r["target"], "target_doc_id": r["target_doc_id"]}
+            r["source_doc_id"], r["target"], r["target_doc_id"] = r["target_doc_id"], r["source_doc_id"], r["source_doc_id"]
+            r["coordinator_override"] = {k: ov[k] for k in ("action", "rationale", "decided_by", "decided_at") if k in ov}
+        else:
+            report["warnings"].append(f"relationship override action not applicable: {ov}")
     for r in rels:
         tid = r.get("target_doc_id")
         if tid and tid in docs:
@@ -454,28 +542,39 @@ def main():
             x["evidence"] = (f"identifier {'string' if k['status'] == 'seed_text_corroborated' else 'core token ' + repr(k.get('matched_token'))} "
                              f"found in text of {k['first_doc_id']} (+{k['matched_documents'] - 1} more): \"{k.get('snippet', '')[:200]}\"")
             x["corroborating_documents"] = [k["first_doc_id"]] + k.get("other_doc_ids", [])
+    pending = []
     for c in agent_files("crosswalk"):
+        ak = ids.key("crosswalk", c["_agent"])
         if c.get("_parse_error"):
             continue
-        cw.append({"crosswalk_id": f"CW2-{len(cw) + 1:05d}", "entity_id": c.get("entity_id"),
+        cw.append({"crosswalk_id": None, "entity_id": c.get("entity_id"),
                    "identifier_type": c.get("identifier_type"), "identifier_value": c.get("identifier_value"),
                    "evidence": c.get("evidence"), "source_doc_id": (re.search(r"DOC-[0-9a-f]{12}", str(c.get("evidence", ""))) or [None])[0],
                    "time_applicability": c.get("time_applicability", "unknown"), "confidence": c.get("confidence"),
                    "status": "agent_recorded_with_evidence", "recorded_by": c["_agent"], "notes": c.get("notes", "")})
+        x = cw[-1]
+        pending.append((ak, _ck(x["recorded_by"], x["entity_id"], x["identifier_type"], x["identifier_value"], x["evidence"]), x, "crosswalk_id"))
+    ids.resolve("crosswalk", "CW2", pending, floor=len(cw))
     # corroboration: same (entity, type, value) seen in seed and agent record
     keyc = collections.Counter((x["entity_id"], str(x["identifier_type"]).split(":")[0], str(x["identifier_value"]).upper().replace(" ", "")) for x in cw)
     for x in cw:
         x["corroborating_records"] = keyc[(x["entity_id"], str(x["identifier_type"]).split(":")[0], str(x["identifier_value"]).upper().replace(" ", ""))] - 1
 
     # ---------------- missing references ----------------
-    miss = []
+    miss, pending = [], []
     for m in agent_files("missing_references"):
+        ak = ids.key("missing_references", m["_agent"])
         if m.get("_parse_error"):
             continue
-        miss.append({"missing_id": f"MR2-{len(miss) + 1:05d}", "referenced_by_doc_id": m.get("referenced_by_doc_id"),
+        miss.append({"missing_id": None, "referenced_by_doc_id": m.get("referenced_by_doc_id"),
                      "description": m.get("description"), "search_status": m.get("search_status"),
                      "detail": m.get("detail", ""), "project_id": m.get("project_id") or docs.get(m.get("referenced_by_doc_id"), {}).get("project_id"),
                      "recorded_by": m["_agent"]})
+        x = miss[-1]
+        pending.append((ak, _ck(x["recorded_by"], x["referenced_by_doc_id"], x["description"], x["detail"]), x, "missing_id"))
+    ids.resolve("missing_references", "MR2", pending, floor=0)
+    miss.sort(key=lambda x: x["missing_id"])
+    ids.save()
 
     # ---------------- sources ----------------
     srcs = {s["source_id"]: dict(json.loads(json.dumps(s)), record_origin="run1") for s in srcs1}

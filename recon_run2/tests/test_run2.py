@@ -129,7 +129,7 @@ def test_applicability_vocabulary_and_project_status():
     v, _ = decide_corrections.applicability({"field": "project_id", "proposed_value": "not_applicable: multi_project_dataset"}, _doc())
     assert v is None
     v, why = decide_corrections.applicability({"field": "title", "proposed_value": "x"}, None)
-    assert v is None and "not a Run 1 record" in why
+    assert v is None and "not found in Run 1 or Run 2 records" in why
 
 
 # ---------------- development-stage companion normalization ----------------
@@ -230,3 +230,19 @@ def test_field_text_support_scale_and_ids():
     assert r["docket_or_filing_ids"]["status"] == "none_observed"
     assert r["project_scale"]["status"] == "all_observed"
     assert f.check_doc(d, "too short")["project_scale"]["status"] == "text_unavailable"
+
+
+# ---------------- relationship overrides from concurring proposals ----------------
+def test_relationship_override_parsing():
+    f = decide_corrections.relationship_override
+    c = {"original_value": "DOC-b1e1423abacd references DOC-2c0f150bbd9b [inferred]", "proposed_value": "withdraw"}
+    ro = f(c, "CORR-X-0001", "Rule B")
+    assert ro["action"] == "withdraw" and ro["match"] == {"source_doc_id": "DOC-b1e1423abacd", "relation": "references",
+                                                         "target": "DOC-2c0f150bbd9b"}
+    c = {"original_value": "DOC-faa6d6009cac approval_of MISSING:Oberon II REC/RA agreement [confirmed]",
+         "proposed_value": "relation=references; status=inferred"}
+    ro = f(c, "CORR-X-0002", "Rule B")
+    assert ro["set"] == {"relation": "references", "status": "inferred"}
+    assert ro["match"]["target"] == "MISSING:Oberon II REC/RA agreement"
+    assert f({"original_value": "free text", "proposed_value": "withdraw"}, "c", "w") is None
+    assert f({"original_value": "DOC-b1e1423abacd references DOC-2c0f150bbd9b", "proposed_value": "status=bogus"}, "c", "w") is None

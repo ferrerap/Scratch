@@ -66,12 +66,59 @@ def run1_docs():
     return {x["doc_id"]: x for x in d}
 
 
+def run2_docs():
+    """Run 2 records in their pre-correction (collector) state: the v2 record with run2.original_values restored.
+
+    Restoring the originals keeps decisions idempotent across rebuilds (a correction applied in the previous build
+    is evaluated against the collector's value again, not against its own output)."""
+    p = os.path.join(ROOT, "registers", "document_register_v2.json")
+    if not os.path.exists(p):
+        return {}
+    out = {}
+    for x in json.load(open(p)):
+        if x.get("record_origin") == "run1":
+            continue
+        rec = json.loads(json.dumps(x))
+        for k, v in (rec.get("run2", {}).get("original_values") or {}).items():
+            rec[k] = v
+        out[rec["doc_id"]] = rec
+    return out
+
+
 VOCAB_FIELDS = ("document_type", "development_stage")
 VOCAB = {}
 PROJECT_IDS = set()
 
 
 ADD = re.compile(r"^\s*add:?\s*(.+?)\s*$", re.I | re.S)
+
+
+REL_ORIG = re.compile(r"^\s*(DOC-[0-9a-f]{12})\s+(\S+)\s+(.+?)(?:\s+\[(\w+)\])?\s*$")
+REL_SET = re.compile(r"^(relation|status)\s*=\s*([A-Za-z_]+)$")
+
+
+def relationship_override(c, cid, why):
+    """Concurring proposal on field 'relationship' -> automatic relationship override, or None if not parseable.
+    original_value '<source_doc_id> <relation> <target> [<status>]'; proposed_value 'withdraw' | 'status=inferred' |
+    'relation=<rel>' | 'relation=<rel>; status=inferred'."""
+    m = REL_ORIG.match(str(c.get("original_value") or ""))
+    pv = str(c.get("proposed_value") or "").strip()
+    if not m:
+        return None
+    match = {"source_doc_id": m.group(1), "relation": m.group(2), "target": m.group(3).strip()}
+    if pv.lower() == "withdraw":
+        return {"_auto": True, "match": match, "action": "withdraw", "correction_id": cid,
+                "rationale": f"{cid}: {why}"[:600], "decided_by": "coordinator"}
+    sets = {}
+    for part in pv.split(";"):
+        mm = REL_SET.match(part.strip())
+        if not mm:
+            return None
+        sets[mm.group(1)] = mm.group(2)
+    if sets.get("status") not in (None, "inferred", "confirmed"):
+        return None
+    return {"_auto": True, "match": match, "action": "set", "set": sets, "correction_id": cid,
+            "rationale": f"{cid}: {why}"[:600], "decided_by": "coordinator"} if sets else None
 
 
 def structured_op(c, doc):
@@ -107,7 +154,7 @@ def applicability(c, doc):
     if sv is not None:
         return sv, how
     if doc is None:
-        return None, "target not a Run 1 record (Run 2 records are corrected at source by the collector)"
+        return None, "target document not found in Run 1 or Run 2 records"
     if not isinstance(pv, str) or not pv.strip():
         return None, "empty or non-string proposal"
     if INSTR.match(pv):
@@ -161,6 +208,7 @@ def main():
     docs = run1_docs()
     for f in VOCAB_FIELDS:
         VOCAB[f] = {x.get(f) for x in docs.values() if x.get(f)}
+    docs.update(run2_docs())  # vocabulary stays Run 1-only; Run 2 records become correctable with two judgments
     pr = json.load(open(os.path.join(ROOT, "baseline_run1", "registers", "project_cluster_register.json")))
     PROJECT_IDS.update(x["project_id"] for x in (pr["projects"] if isinstance(pr, dict) else pr))
     for p_ in glob.glob(os.path.join(ROOT, "shared", "agents", "*", "projects.jsonl")):
@@ -168,7 +216,7 @@ def main():
     out = {"rule": __doc__.split("\n\n")[1], "corrections": {}, "merges": prev.get("merges", []),
            "doc_overrides": {k: v for k, v in (prev.get("doc_overrides") or {}).items() if not v.get("_auto")},
            "project_overrides": prev.get("project_overrides", {}), "deferred_to_owner": prev.get("deferred_to_owner", []),
-           "relationship_overrides": prev.get("relationship_overrides", []),
+           "relationship_overrides": [x for x in prev.get("relationship_overrides", []) if not x.get("_auto")],
            "type_normalizations": prev.get("type_normalizations", {})}
     stats = {}
     for c in corrections():
@@ -218,6 +266,11 @@ def main():
                     assoc = "multi_project_filing_context"
                 elif pv.startswith(str(doc.get("project_id"))) and re.search(r"association weak|weak", pv, re.I):
                     assoc = "weak_filing_context_only"
+            if c.get("field") == "relationship":
+                ro = relationship_override(c, cid, why)
+                if ro:
+                    out["relationship_overrides"].append(ro)
+                    out["corrections"][cid]["rationale"] += " | applied as an automatic relationship override"
             if assoc and c["doc_id"] not in out["doc_overrides"]:
                 out["doc_overrides"][c["doc_id"]] = {"_auto": True, "set": {"project_association": assoc},
                                                      "rationale": f"{cid}: {why}", "decided_by": "coordinator"}

@@ -507,16 +507,27 @@ def main():
     # coordinator relationship overrides (two concurring judgments recorded in coordinator_decisions.json)
     for ov in decisions.get("relationship_overrides") or []:
         hit = [r for r in rels if all(r.get(k) == v for k, v in ov["match"].items())]
-        if len(hit) != 1:
+        meta = {k: ov[k] for k in ("action", "set", "rationale", "decided_by", "decided_at", "correction_id") if k in ov}
+        if not hit or (ov["action"] == "reverse_direction" and len(hit) != 1):
             report["warnings"].append(f"relationship override matched {len(hit)} rows: {ov['match']}")
             continue
-        r = hit[0]
-        if ov["action"] == "reverse_direction" and r.get("target_doc_id"):
-            r["run2_original"] = {"source_doc_id": r["source_doc_id"], "target": r["target"], "target_doc_id": r["target_doc_id"]}
-            r["source_doc_id"], r["target"], r["target_doc_id"] = r["target_doc_id"], r["source_doc_id"], r["source_doc_id"]
-            r["coordinator_override"] = {k: ov[k] for k in ("action", "rationale", "decided_by", "decided_at") if k in ov}
-        else:
-            report["warnings"].append(f"relationship override action not applicable: {ov}")
+        for r in hit:  # withdraw / set apply to every row recording the same edge (duplicates from several agents)
+            orig = r.setdefault("run2_original", {})
+            if ov["action"] == "reverse_direction" and r.get("target_doc_id"):
+                orig.update({"source_doc_id": r["source_doc_id"], "target": r["target"], "target_doc_id": r["target_doc_id"]})
+                r["source_doc_id"], r["target"], r["target_doc_id"] = r["target_doc_id"], r["source_doc_id"], r["source_doc_id"]
+            elif ov["action"] == "withdraw":
+                orig.setdefault("status", r.get("status"))
+                r["status"] = "withdrawn_after_review"
+            elif ov["action"] == "set" and set(ov.get("set", {})) <= {"relation", "status"}:
+                for k, v in ov["set"].items():
+                    orig.setdefault(k, r.get(k))
+                    r[k] = v
+            else:
+                report["warnings"].append(f"relationship override action not applicable: {ov}")
+                continue
+            r.setdefault("coordinator_overrides", []).append(meta)
+            r["coordinator_override"] = meta
     for r in rels:
         tid = r.get("target_doc_id")
         if tid and tid in docs:

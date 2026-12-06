@@ -519,6 +519,21 @@ def main():
     merges = decisions.get("merges", [])
     for pid, ups in proj_updates.items():
         projs[pid]["run2_updates"] = ups
+    # coordinator project overrides (two concurring judgments recorded in the rationale); Run 1 value kept
+    for pid, ov in (decisions.get("project_overrides") or {}).items():
+        if pid not in projs:
+            report["warnings"].append(f"project override for unknown project {pid} ignored")
+            continue
+        P = projs[pid]
+        P.setdefault("run2_original_values", {})
+        for k, v in ov.get("set", {}).items():
+            top = k.split(".")[0]
+            P["run2_original_values"].setdefault(top, json.loads(json.dumps(P.get(top))))
+            if "." in k and isinstance(P.get(top), dict):
+                P[top][k.split(".", 1)[1]] = v
+            else:
+                P[k] = v
+        P.setdefault("run2_coordinator_overrides", []).append(ov)
     for pid, p in projs.items():
         ids = sorted(d["doc_id"] for d in docs.values() if d.get("project_id") == pid)
         p["document_ids_v2"] = ids

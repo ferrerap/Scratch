@@ -134,7 +134,8 @@ def main():
     for p_ in glob.glob(os.path.join(ROOT, "shared", "agents", "*", "projects.jsonl")):
         PROJECT_IDS.update(r.get("project_id") for r in jl(p_) if r.get("project_id"))
     out = {"rule": __doc__.split("\n\n")[1], "corrections": {}, "merges": prev.get("merges", []),
-           "doc_overrides": {k: v for k, v in (prev.get("doc_overrides") or {}).items() if not v.get("_auto")}}
+           "doc_overrides": {k: v for k, v in (prev.get("doc_overrides") or {}).items() if not v.get("_auto")},
+           "project_overrides": prev.get("project_overrides", {}), "deferred_to_owner": prev.get("deferred_to_owner", [])}
     stats = {}
     for c in corrections():
         cid, doc = c["correction_id"], docs.get(c.get("doc_id"))

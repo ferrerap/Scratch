@@ -28,8 +28,9 @@ Run 1 is an immutable baseline. Run 2 reads it in place, keeps a local read-only
   - `record_origin`: `run1` | `run2_new` | `run2_distinct_version`.
   - `register_version`.
   - `document_date_iso`: a companion field holding a deterministic ISO normalization. The original text is kept.
-  - `project_association`: for multi-project datasets.
-  - `run2`: holds `original_values` (Run 1 values of any changed field), `corrections_applied` / `corrections_proposed` / `corrections_accepted_not_applied` / `corrections_rejected`, `relationships_added`, `storage` (Run 1 / Run 2 Drive locations and `persistence_status`), `hash_verification` and `version_of`.
+  - `project_association`: `multi_project_dataset` | `multi_project_filing_context` | `weak_filing_context_only` (companion field; `project_id` keeps its value).
+  - `development_stage_normalized`: Run 1 stage vocabulary applied deterministically to free-text stages (composite values map to `multiple`). The original text is kept.
+  - `run2`: holds `original_values` (Run 1 values of any changed field), `corrections_applied` / `corrections_proposed` / `corrections_accepted_not_applied` / `corrections_rejected`, `relationships_added`, `storage` (Run 1 / Run 2 Drive locations and `persistence_status`), `hash_verification`, `version_of`, `coordinator_overrides` (decision, rationale, time) and `field_text_support` (whether register docket ids and capacities appear in the document's own text).
 - `hash_verification` reports four separate bases, each named:
   - local SHA-256;
   - Drive metadata checksum (`not_exposed_by_connector`: the probe is logged);
@@ -38,13 +39,16 @@ Run 1 is an immutable baseline. Run 2 reads it in place, keeps a local read-only
 - `corrections_ledger`: every proposed change, with original value, proposed value, evidence, confidence, proposer, reviewer, verdict, decision and rationale.
 - `identifier_crosswalk`: one row per identifier. Identifier types include docket, queue position, FERC accession/docket, BLM serial, EIA id, case number and others. Each row carries an entity id, evidence, source document, time applicability, confidence and status. Status values:
   - `seed_unverified`: deterministic seeds taken from Run 1 register fields;
+  - `seed_text_corroborated` / `seed_core_token_corroborated`: the seed's identifier (or its most specific token) was found in an associated document's text (`crosswalk_text_corroboration.json`); absence of a match is not evidence against it;
   - `agent_recorded_with_evidence`.
-- `document_relationships`: typed edges such as amends, supersedes, exhibit_of, responds_to, version_of, references and same_project. Each edge has a status (`confirmed` | `inferred` | `run1_recorded_unverified`) and a target state: `collected_run1` | `collected_run2` | `referenced_not_collected` | `free_text_reference_not_collected`.
+- `document_relationships`: typed edges such as amends, supersedes, exhibit_of, responds_to, version_of, references and same_project. Each edge has a status (`confirmed` | `inferred` | `run1_recorded_unverified`) and a target state: `collected_run1` | `collected_run2` | `referenced_not_collected` | `free_text_reference_not_collected`. Convention for `attachment_of` / `exhibit_of`: the attached document is the source. Edges reversed by a coordinator decision keep the recorded direction in `run2_original`.
 - `missing_references`: documents that collected documents cite but that were not obtained, with the reason.
 - `near_duplicates`: MinHash/LSH candidates confirmed by exact Jaccard similarity and containment. They carry an interpretation and are never auto-merged:
   - `within_project_version_or_exhibit_candidate`;
   - `cross_project_template_or_shared_text`.
 - `project_coverage_matrix`: projects × 15 document categories. Status values: `substantial` | `partial` | `referenced_but_missing` | `not_found` | `inaccessible` | `not_applicable` | `not_assessed`.
+- `field_text_support`: per document, whether `docket_or_filing_ids` and `project_scale` values are printed in the document's extracted text (`all_observed` | `partly_observed` | `none_observed` | `no_checkable_values` | `text_unavailable`). A miss labels the value's basis (metadata, another document, derivation); it is not an error claim.
+- `id_assignments`: persistent assignment of register ids (`RL2-`, `CW2-`, `MR2-`) to agent rows (agent + ordinal), so published ids never shift between builds.
 - `merge_decisions`, `run2_additions`, `storage_manifest`, `discovery_attempts_run2`, `consolidation_report`, `machine_checks`, `baseline_manifest`, `coordinator_decisions`.
 
 ## Correction policy
@@ -61,6 +65,7 @@ Run 1 is an immutable baseline. Run 2 reads it in place, keeps a local read-only
    
    Otherwise the correction is recorded as `accepted_annotation`.
 4. Projects are never merged on name, developer, location or capacity alone.
+5. Coordinator decisions in `coordinator_decisions.json` also need two concurring judgments and carry a rationale: `doc_overrides` and `project_overrides` (reattribution, retyping), `relationship_overrides` (for example direction reversal after a reviewer finding plus a structural check), and `type_normalizations` (an agent `document_type` outside the Run 1 vocabulary mapped to a Run 1 term, with the agent value kept in `run2.original_values` and the extension proposed to the owner).
 
 See `scripts/decide_corrections.py`.
 
@@ -81,7 +86,13 @@ See `scripts/decide_corrections.py`.
 | `decide_corrections.py`, `build_review_queue.py` | coordinator decision rules; fresh-context review queue (material fields) |
 | `consolidate_r2.py` | builds all v2 registers and ledgers from the baseline + Run 2 records |
 | `build_baseline_manifest.py` | Run 1 artifact manifest (Drive ids, sizes, local SHA-256) |
-| `validate_r2.py` | validator V01–V11 → `reports/validation_report_run2.json` |
+| `validate_r2.py` | validator V01–V12 → `reports/validation_report_run2.json` |
+| `corroborate_crosswalk.py` | text corroboration of Run 1-derived identifier seeds |
+| `field_text_support.py` | whether register docket ids and capacities appear in each document's own text |
+| `build_reports.py` | coverage report and register summary from the registers |
+| `build_final_sample.py` | declared, seeded stratified samples for independent final review |
+| `build_closeout_reports.py` | completion report and owner decision packet (all counts from registers) |
+| `rebuild_all.sh` | rebuild every derived register and report in dependency order, then validate and test |
 | `live_status_r2.py`, `log_upload.py` | LIVE_STATUS generation with checkpoints; Drive upload log |
 | `resource_usage.py` | per-agent token and tool-call accounting from local transcripts |
 
@@ -94,11 +105,10 @@ export RUN2_ROOT=/path/to/recon_run2                 # working tree with baselin
 python3 -I scripts/recover_originals.py               # P0 recovery (network; polite)
 python3 -I scripts/refetch_verify.py                  # optional full source re-verification (network)
 python3 -I scripts/build_seeds.py && python3 -I scripts/machine_checks.py
-python3 -I scripts/near_duplicates.py && python3 -I scripts/build_coverage.py
-python3 -I scripts/decide_corrections.py
-RUN2_REG_VERSION=run2-v2.0 python3 -I scripts/consolidate_r2.py
-python3 -I scripts/validate_r2.py
-python3 -m pytest -q tests/
+RUN2_REG_VERSION=run2-v2.0 bash scripts/rebuild_all.sh --with-near-duplicates
+#   = decide_corrections -> consolidate -> near_duplicates -> corroborate_crosswalk -> field_text_support
+#     -> consolidate -> build_coverage -> build_reports -> validate_r2 -> pytest
+python3 -I scripts/build_closeout_reports.py --stop-reason "<reason>" --links logs/closeout_links.json
 # reassemble any byte-split original from its Drive parts:
 python3 scripts/split_transport.py reassemble <transport_manifest.json> <dir with parts> <output file>
 ```

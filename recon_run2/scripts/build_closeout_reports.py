@@ -173,13 +173,29 @@ def stats(g, a):
     s["fr_issue_sev"] = collections.Counter(m.get("severity") for r in s["fr_docs"] for m in r.get("metadata_issues", []))
     s["fr_reviewers"] = sorted({r.get("reviewer_id") for r in fr if r.get("reviewer_id")})
     # recovery
-    s["rec"] = collections.Counter(r.get("outcome") or r.get("status") for r in g["recovery"])
+    rec_last = {}
+    for r in g["recovery"]:  # latest substantive attempt per document (notes about superseded attempts are skipped)
+        if r.get("doc_id") and r.get("status") != "superseded_attempt_note":
+            rec_last[r["doc_id"]] = r
+    s["rec"] = collections.Counter(r.get("status") for r in rec_last.values())
+    s["rec_attempts"] = len(g["recovery"])
+    s["rec_failed"] = sorted(k for k, r in rec_last.items() if r.get("status") == "failed")
+    s["rec_differ"] = sorted(k for k, r in rec_last.items() if r.get("status") == "bytes_differ")
     s["refetch"] = collections.Counter(r.get("outcome") or r.get("result") or r.get("status") for r in g["refetch"])
     s["p_rb_ok"] = sum(1 for r in g["p_rb"] if r.get("match") in (True, "true", "match") or r.get("result") == "match")
     s["n_rb_ok"] = sum(1 for r in g["n_rb"] if r.get("match") in (True, "true", "match") or r.get("result") == "match")
     s["val"] = {c["check"]: c for c in (g["val"].get("checks") or [])}
     s["val_summary"] = collections.Counter(c["status"] for c in s["val"].values())
     return s
+
+
+def pytest_result():
+    import subprocess
+    try:
+        out = subprocess.run(["python3", "-m", "pytest", "-q", os.path.join(ROOT, "tests")], capture_output=True, text=True, timeout=300, cwd=ROOT)
+        return (out.stdout.strip().splitlines() or ["no output"])[-1]
+    except Exception as e:  # noqa: BLE001
+        return f"not run ({type(e).__name__})"
 
 
 def resource_lines(g):
@@ -284,8 +300,8 @@ def completion(g, s, a):
           f"Last immutability check record: {json.dumps({k: im.get(k) for k in list(im)[:6]})[:400] if im else 'n/a'}.", ""]
 
     L += ["## 4. P0 — recovery of missing originals and persistence", ""]
-    L += [f"- Run 1 not-persisted originals: 37 (`baseline_run1` not_persisted manifest). Re-fetch outcomes (`logs/recovery_log.jsonl`): "
-          + ", ".join(f"{k} {v}" for k, v in s["rec"].most_common()) + ".",
+    L += [f"- Run 1 not-persisted originals: 37 (`baseline_run1` not_persisted manifest). Final outcome per document (`logs/recovery_log.jsonl`, {s['rec_attempts']} attempt records): "
+          + ", ".join(f"{k} {v}" for k, v in s["rec"].most_common()) + f". Unrecovered: {', '.join(s['rec_failed']) or 'none'}; recovered only as a different rendering: {', '.join(s['rec_differ']) or 'none'}.",
           "- A byte-mismatched re-fetch is never treated as the original. It is kept as a distinct version (`record_origin = run2_distinct_version`, "
           "relationship `version_of`), and the Run 1 original stays recorded as unrecovered.",
           f"- Transport: the Drive connector refuses file references over about 10 MB per call, so originals above 7.4 MB were split into 7,000,000-byte parts "
@@ -375,8 +391,8 @@ def completion(g, s, a):
     L += ["## 8. Acquisition infrastructure (scripts and tests)", ""]
     scripts = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "scripts", "*.py")) + glob.glob(os.path.join(ROOT, "scripts", "*.sh")))
     L += [f"{len(scripts)} scripts in `scripts/` (see README for purpose, inputs and limits): " + ", ".join(f"`{x}`" for x in scripts) + ".",
-          f"Tests: `tests/test_run2.py`, {open(os.path.join(ROOT, 'tests', 'test_run2.py')).read().count(chr(10) + 'def test_')} test functions "
-          "(parametrized cases expand further); no network access. Rebuild everything in dependency order with `bash scripts/rebuild_all.sh`.", ""]
+          f"Tests: `tests/test_run2.py`, {open(os.path.join(ROOT, 'tests', 'test_run2.py')).read().count(chr(10) + 'def test_')} test functions; "
+          f"result at report time: {pytest_result()} (no network access). Rebuild everything in dependency order with `bash scripts/rebuild_all.sh`.", ""]
 
     L += ["## 9. Acceptance checks (actual results)", ""]
     L += table(["check", "name", "status", "counts"],
@@ -393,6 +409,8 @@ def completion(g, s, a):
               f"{json.dumps(dict(s['fr_prov']))}; authenticity {json.dumps(dict(s['fr_auth']))}; association {json.dumps(dict(s['fr_assoc']))}; "
               f"metadata issues by severity {json.dumps(dict(s['fr_issue_sev']))}.",
               f"Applied corrections in sample: {json.dumps(dict(s['fr_corr']))}. Relationships: {json.dumps(dict(s['fr_rel']))}. Crosswalk: {json.dumps(dict(s['fr_cw']))}.",
+              "Documents with hash_ok = false: " + ("; ".join(f"{r.get('doc_id')} ({str(r.get('notes') or r.get('provenance'))[:160]})"
+                                                          for r in s["fr_docs"] if r.get("hash_ok") is False) or "none") + ".",
               "Actions taken on review findings are recorded as coordinator decisions (section 6) and in `run2.field_text_support`.", ""]
     else:
         L += ["Final review: not yet performed.", ""]
@@ -432,7 +450,7 @@ def completion(g, s, a):
         L.append("")
     L += ["Resume *(coordinator narrative)*:",
           "1. Read `README.md` (layout, schema changes, correction policy) and the final `LIVE_STATUS.md` in the Run 2 Drive folder.",
-          "2. Obtain the code from git branch `claude/solar-storage-research-run2-vedq66`, and the registers, logs and originals from the Run 2 Drive folder (02_registers_v2, 05_logs, 01_originals_run2). Reassemble byte-split originals with `python3 scripts/split_transport.py reassemble <manifest>`.",
+          "2. Obtain the code from git branch `claude/solar-storage-research-run2-vedq66`, and the registers, logs and originals from the Run 2 Drive folder (02_registers_v2, 05_logs, 01_originals_run2). Reassemble byte-split originals with `python3 scripts/split_transport.py reassemble <transport_manifest.json> <dir with parts> <output file>`.",
           "3. Regenerate every derived artifact with `RUN2_REG_VERSION=<next version> bash scripts/rebuild_all.sh` (add `--with-near-duplicates` to recompute text pairs).",
           "4. Retry DOC-60da2835d886 when San Bernardino Legistar responds (`scripts/refetch_verify.py`); record the result in the ledger, never substituting another rendering.",
           "5. Work the remaining proposed corrections (`decision_status = proposed` in `registers/corrections_ledger.json`) through `scripts/build_review_queue.py --scope remaining` and a fresh-context reviewer.",

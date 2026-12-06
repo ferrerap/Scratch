@@ -68,6 +68,7 @@ def run1_docs():
 
 VOCAB_FIELDS = ("document_type", "development_stage")
 VOCAB = {}
+PROJECT_IDS = set()
 
 
 def applicability(c, doc):
@@ -82,6 +83,8 @@ def applicability(c, doc):
     top = field.split(".")[0]
     cur = doc.get(top)
     if "." in field:
+        if field == "location.state" and not re.fullmatch(r"[A-Z]{2}", pv.strip()):
+            return None, "state must be a two-letter code"
         return (pv, "sub-field replacement") if isinstance(cur, dict) else (None, "parent field not a dict")
     if isinstance(cur, list):
         try:
@@ -93,8 +96,18 @@ def applicability(c, doc):
         return None, "list field but proposal is not a list literal"
     if isinstance(cur, dict):
         return None, "dict field replaced by free text"
-    if top == "project_id" and pv.lower().startswith("not_applicable"):
-        return None, "association status (companion field), project_id unchanged"
+    if top == "project_id":
+        if pv.lower().startswith("not_applicable"):
+            return None, "association status (companion field), project_id unchanged"
+        m = re.match(r"\s*(PRJ-[A-Z0-9][A-Z0-9-]*)", pv)
+        if not m:
+            return None, "project_id proposal is not a project id"
+        pid = m.group(1)
+        if PROJECT_IDS and pid not in PROJECT_IDS:
+            return None, f"project id {pid} not in the project register"
+        if pid == cur:
+            return None, "project id unchanged; qualifier recorded in ledger only"
+        return pid, ("project id applied; qualifier kept in ledger only: " + pv[m.end():].strip()[:200]) if pv[m.end():].strip() else "project id replacement"
     if top in VOCAB_FIELDS:
         vocab = VOCAB.get(top) or set()
         if pv in vocab:
@@ -116,6 +129,10 @@ def main():
     docs = run1_docs()
     for f in VOCAB_FIELDS:
         VOCAB[f] = {x.get(f) for x in docs.values() if x.get(f)}
+    pr = json.load(open(os.path.join(ROOT, "baseline_run1", "registers", "project_cluster_register.json")))
+    PROJECT_IDS.update(x["project_id"] for x in (pr["projects"] if isinstance(pr, dict) else pr))
+    for p_ in glob.glob(os.path.join(ROOT, "shared", "agents", "*", "projects.jsonl")):
+        PROJECT_IDS.update(r.get("project_id") for r in jl(p_) if r.get("project_id"))
     out = {"rule": __doc__.split("\n\n")[1], "corrections": {}, "merges": prev.get("merges", []),
            "doc_overrides": {k: v for k, v in (prev.get("doc_overrides") or {}).items() if not v.get("_auto")}}
     stats = {}
@@ -132,7 +149,9 @@ def main():
                 concur, why = True, "Rule B: fresh-context reviewer concurs: " + (rv.get("evidence") or "")[:400]
             elif verdict == "reject":
                 dec = {"decision": "rejected", "reviewer": reviewer, "review_verdict": verdict,
-                       "rationale": "Rule B: reviewer rejects: " + (rv.get("evidence") or rv.get("rationale") or "")[:400]}
+                       "rationale": "Rule B: reviewer rejects: " + (rv.get("evidence") or rv.get("rationale") or "")[:400]
+                       + (f" | reviewer suggested_value (single judgment, not applied): {str(rv.get('suggested_value'))[:300]}"
+                          if rv.get("suggested_value") else "")}
                 out["corrections"][cid] = dec
                 stats["rejected"] = stats.get("rejected", 0) + 1
                 continue

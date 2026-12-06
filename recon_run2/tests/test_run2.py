@@ -161,3 +161,14 @@ def test_crosswalk_pattern_tolerates_spacing_and_rejects_substrings():
     assert corroborate_crosswalk.pattern("Q81") is None
     rx2 = corroborate_crosswalk.pattern("09-AFC-06C")
     assert rx2.search("Docket Number: 09-AFC-06C Project") and not rx2.search("09-AFC-06CX")
+
+
+def test_applicability_project_id_strict():
+    decide_corrections.PROJECT_IDS.update({"PRJ-X", "PRJ-Y"})
+    d = _doc()
+    assert decide_corrections.applicability({"field": "project_id", "proposed_value": "PRJ-X (context) + flag multi"}, d)[0] is None
+    assert decide_corrections.applicability({"field": "project_id", "proposed_value": "PRJ-Y (per p.2)"}, d)[0] == "PRJ-Y"
+    assert decide_corrections.applicability({"field": "project_id", "proposed_value": "PRJ-NOPE"}, d)[0] is None
+    assert decide_corrections.applicability({"field": "project_id", "proposed_value": "Palen and Blythe"}, d)[0] is None
+    assert decide_corrections.applicability({"field": "location.state", "proposed_value": "Illinois"}, d)[0] is None
+    assert decide_corrections.applicability({"field": "location.state", "proposed_value": "IL"}, d)[0] == "IL"

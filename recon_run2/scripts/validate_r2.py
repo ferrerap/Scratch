@@ -137,12 +137,15 @@ def main():
 
     # V05
     pids = {p["project_id"] for p in projs}
-    unres = [d["doc_id"] for d in docs if d.get("project_id") not in pids and d.get("project_id") not in UNASSIGNED]
+    malformed = [d["doc_id"] for d in docs if d.get("project_id") not in UNASSIGNED and not re.fullmatch(r"PRJ-[A-Z0-9][A-Z0-9-]*", str(d.get("project_id")))]
+    stubs = [p["project_id"] for p in projs if p.get("record_origin") == "run2_stub"]
+    unres = [d["doc_id"] for d in docs if d.get("project_id") not in pids and d.get("project_id") not in UNASSIGNED] + malformed
     unassigned = [d["doc_id"] for d in docs if d.get("project_id") in UNASSIGNED]
     new_no_ev = [d["doc_id"] for d in docs if d.get("record_origin") == "run2_new" and d.get("project_id") not in UNASSIGNED
                  and not (d.get("why_collected") or d.get("notes") or d.get("docket_or_filing_ids"))]
     v.add("V05", "project association resolves", "PASS" if not unres and not new_no_ev else "FAIL",
-          {"unresolved_project_ids": len(unres), "explicitly_unassigned": len(unassigned), "run2_new_without_association_basis": len(new_no_ev)},
+          {"unresolved_or_malformed_project_ids": len(unres), "malformed_project_ids": len(malformed), "stub_project_records": len(stubs),
+           "explicitly_unassigned": len(unassigned), "run2_new_without_association_basis": len(new_no_ev)},
           unres + new_no_ev)
 
     # V06

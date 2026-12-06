@@ -529,6 +529,9 @@ def main():
     # documents pointing at undefined projects
     undefined = sorted({d.get("project_id") for d in docs.values() if d.get("project_id") not in projs and d.get("project_id") not in ("unknown", None, "")})
     for u in undefined:
+        if not re.fullmatch(r"PRJ-[A-Z0-9][A-Z0-9-]*", str(u)):
+            report["warnings"].append(f"MALFORMED project_id not given a stub (fix at source): {str(u)[:120]}")
+            continue
         projs[u] = {"project_id": u, "project_name": "unverified: project record not written by collecting agent",
                     "record_origin": "run2_stub", "document_ids_v2": sorted(d["doc_id"] for d in docs.values() if d.get("project_id") == u)}
         projs[u]["document_count_v2"] = len(projs[u]["document_ids_v2"])

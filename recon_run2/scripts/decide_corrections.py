@@ -71,9 +71,41 @@ VOCAB = {}
 PROJECT_IDS = set()
 
 
+ADD = re.compile(r"^\s*add:?\s*(.+?)\s*$", re.I | re.S)
+
+
+def structured_op(c, doc):
+    """Narrow, structurally safe operations for concurring proposals phrased as additions (value, how) or (None, None)."""
+    field, pv = c.get("field") or "", c.get("proposed_value")
+    if not isinstance(pv, str) or doc is None:
+        return None, None
+    cur = doc.get(field.split(".")[0])
+    m = ADD.match(pv)
+    if field == "uncertainties" and isinstance(cur, list) and m:
+        txt = m.group(1).strip().strip("'\"")
+        return (cur + [txt], "appended to uncertainties list") if txt and txt not in cur else (None, None)
+    if field == "location" and isinstance(cur, dict):
+        for parse in (json.loads, ast.literal_eval):
+            try:
+                v = parse(pv)
+            except (ValueError, SyntaxError):
+                continue
+            if isinstance(v, dict) and v and set(v) <= {"state", "county", "other"} and all(isinstance(x, str) for x in v.values()):
+                return dict(cur, **v), "structured location dict merged"
+        if m:
+            add = m.group(1).strip().strip("'\"")
+            other = str(cur.get("other") or "")
+            new_other = add if other in ("", "unknown") else other + "; " + add
+            return dict(cur, other=new_other), "appended to location.other"
+    return None, None
+
+
 def applicability(c, doc):
     """Return (applied_value or None, reason)."""
     field, pv = c.get("field") or "", c.get("proposed_value")
+    sv, how = structured_op(c, doc)
+    if sv is not None:
+        return sv, how
     if doc is None:
         return None, "target not a Run 1 record (Run 2 records are corrected at source by the collector)"
     if not isinstance(pv, str) or not pv.strip():
@@ -176,8 +208,16 @@ def main():
                                        "rationale": why + f" | not written into field: {how}"}
             stats["accepted_annotation"] = stats.get("accepted_annotation", 0) + 1
             pv = c.get("proposed_value") or ""
-            if c.get("field") == "project_id" and isinstance(pv, str) and pv.lower().startswith("not_applicable") and doc:
-                out["doc_overrides"][c["doc_id"]] = {"_auto": True, "set": {"project_association": "multi_project_dataset"},
+            assoc = None
+            if c.get("field") == "project_id" and isinstance(pv, str) and doc:
+                if pv.lower().startswith("not_applicable"):
+                    assoc = "multi_project_dataset"
+                elif pv.startswith(str(doc.get("project_id"))) and re.search(r"multi_project", pv):
+                    assoc = "multi_project_filing_context"
+                elif pv.startswith(str(doc.get("project_id"))) and re.search(r"association weak|weak", pv, re.I):
+                    assoc = "weak_filing_context_only"
+            if assoc and c["doc_id"] not in out["doc_overrides"]:
+                out["doc_overrides"][c["doc_id"]] = {"_auto": True, "set": {"project_association": assoc},
                                                      "rationale": f"{cid}: {why}", "decided_by": "coordinator"}
     out["stats"] = stats
     json.dump(out, open(OUT, "w"), indent=1, ensure_ascii=False)

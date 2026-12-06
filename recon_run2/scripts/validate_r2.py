@@ -208,8 +208,12 @@ def main():
             top = (c.get("field") or "").split(".")[0]
             if not c.get("evidence") or not c.get("reviewer") or top not in d.get("run2", {}).get("original_values", {}):
                 badc.append(c["correction_id"])
-    v.add("V10", "corrections ledger integrity", "PASS" if not badc else "FAIL",
-          {"corrections": len(corr), "by_status": dict(collections.Counter(c.get("decision_status") for c in corr)), "applied_incomplete": len(badc)}, badc)
+    over = collections.Counter((c["doc_id"], (c.get("field") or "").split(".")[0]) for c in corr if c.get("decision_status") == "applied")
+    overlaps = [f"{k[0]}:{k[1]}" for k, n in over.items() if n > 1]
+    v.add("V10", "corrections ledger integrity", "FAIL" if badc else ("WARN" if overlaps else "PASS"),
+          {"corrections": len(corr), "by_status": dict(collections.Counter(c.get("decision_status") for c in corr)), "applied_incomplete": len(badc),
+           "fields_with_multiple_applied_corrections": len(overlaps)}, badc + overlaps,
+          "WARN = several applied corrections touch the same top-level field; the later one wins - check ordering")
 
     # V11
     recomputed = {"documents_total": len(docs),

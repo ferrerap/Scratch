@@ -172,3 +172,15 @@ def test_applicability_project_id_strict():
     assert decide_corrections.applicability({"field": "project_id", "proposed_value": "Palen and Blythe"}, d)[0] is None
     assert decide_corrections.applicability({"field": "location.state", "proposed_value": "Illinois"}, d)[0] is None
     assert decide_corrections.applicability({"field": "location.state", "proposed_value": "IL"}, d)[0] == "IL"
+
+
+def test_structured_ops():
+    d = {"uncertainties": ["a"], "location": {"state": "NV", "county": "unknown", "other": "x"}}
+    v, _ = decide_corrections.applicability({"field": "uncertainties", "proposed_value": "add: 'scanned image, no text layer'"}, d)
+    assert v == ["a", "scanned image, no text layer"]
+    v, _ = decide_corrections.applicability({"field": "location", "proposed_value": '{"state": "NV", "county": "Clark", "other": "near I-15"}'}, d)
+    assert v == {"state": "NV", "county": "Clark", "other": "near I-15"}
+    v, _ = decide_corrections.applicability({"field": "location", "proposed_value": "add 'T. 6 S., R. 21 E.'"}, d)
+    assert v["other"] == "x; T. 6 S., R. 21 E." and v["state"] == "NV"
+    v, _ = decide_corrections.applicability({"field": "location", "proposed_value": "state: NY (primary); note"}, d)
+    assert v is None

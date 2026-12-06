@@ -77,6 +77,7 @@ def main():
           "(Run 1 + Run 2). Only categories that changed are listed.", "",
           "| project | Run 1 docs | Run 2 new docs | categories improved (Run 1 → v2) |", "|---|---|---|---|"]
     improved_total = collections.Counter()
+    enriched_detail = []
     for p in sorted(enriched, key=lambda x: -x["run2_new_documents"]):
         r1 = run1_only_status(docs, p["project_id"])
         ch = []
@@ -85,6 +86,11 @@ def main():
             if RANK.get(after, 0) > {"substantial": 3, "partial": 2}.get(before, 0) and after in ("substantial", "partial"):
                 ch.append(f"{c}: {before}→{after}")
                 improved_total[c] += 1
+        enriched_detail.append({"project_id": p["project_id"], "project_name": p["project_name"], "state": p.get("state"),
+                                "technology": p.get("technology"), "run1_documents": p["documents"] - p["run2_new_documents"],
+                                "run2_new_documents": p["run2_new_documents"], "categories_improved": ch,
+                                "categories_substantial_v2": p.get("categories_substantial", 0),
+                                "relationships_confirmed_run2": p.get("relationships_confirmed_run2", 0)})
         L.append(f"| {p['project_name']} (`{p['project_id']}`) | {p['documents'] - p['run2_new_documents']} | {p['run2_new_documents']} | "
                  f"{'; '.join(ch) or '—'} |")
     L += ["", "Category improvements across enriched projects: " +
@@ -109,13 +115,13 @@ def main():
 
     # gaps
     L += ["", "## Referenced but missing (documents cited by collected documents, not obtained)", ""]
-    mr = collections.Counter((m.get("project_id") or "?", m.get("reason") or m.get("status") or "unspecified") for m in miss)
+    mr = collections.Counter((m.get("project_id") or "?", m.get("search_status") or "unspecified") for m in miss)
     L.append(f"{len(miss)} missing-reference records. Reasons: " +
-             ", ".join(f"{k[1]} ({n})" for k, n in collections.Counter(k[1] for k in mr.elements()).most_common()) if miss else "none recorded")
+             ", ".join(f"{k} ({n})" for k, n in collections.Counter(k[1] for k in mr.elements()).most_common()) if miss else "none recorded")
     L += ["", "| project | referenced document | reason |", "|---|---|---|"]
     for m in miss[:40]:
         L.append(f"| {m.get('project_id', '?')} | {str(m.get('referenced_document') or m.get('description') or m.get('target') or '')[:110]} | "
-                 f"{str(m.get('reason') or m.get('status') or '')[:80]} |")
+                 f"{str(m.get('search_status') or '')[:40]}: {str(m.get('detail') or '')[:90]} |")
     if len(miss) > 40:
         L.append(f"| … | {len(miss) - 40} more in `missing_references.json` | |")
 
@@ -135,6 +141,7 @@ def main():
             "run2_new_by_stage_normalized": collections.Counter(d.get("development_stage_normalized") for d in docs if d.get("record_origin") == "run2_new"),
             "coverage_cells": dict(collections.Counter(x["status"] for x in cells)),
             "category_improvements_from_run2": dict(improved_total),
+            "enriched_projects": enriched_detail,
             "relationships": {"total": len(rels), "by_status": collections.Counter(r.get("status") for r in rels),
                               "by_relation": collections.Counter(r.get("relation") for r in rels)},
             "crosswalk": {"total": len(cw), "by_status": collections.Counter(c.get("status") for c in cw),

@@ -141,6 +141,7 @@ def main():
                           "by_type": collections.Counter(c.get("identifier_type") for c in cw)},
             "missing_references": len(miss),
             "corrections": collections.Counter(c.get("decision_status") for c in corr),
+            "field_text_support": load("field_text_support.json", {}).get("stats"),
             "near_duplicates": ({k: nd.get(k) for k in ("documents_compared", "candidate_pairs", "class_counts", "interpretation_counts")} if isinstance(nd, dict) and nd else None),
             "persistence": rep.get("persistence_status")}
     with open(os.path.join(ROOT, "reports", "register_summary_run2.json"), "w") as f:

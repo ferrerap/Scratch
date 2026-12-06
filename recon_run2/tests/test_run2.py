@@ -209,3 +209,24 @@ def test_stable_ids_seed_preserves_published_and_survives_reordering(tmp_path):
     got = {(r["agent"], r["v"]): r["rel_id"] for r in rows2}
     assert got[("A", "y")] == "RL2-00009" and got[("B", "x")] == "RL2-00007" and got[("A", "new1")] == "RL2-00010"
     assert {got[("A0", "z")], got[("B", "x2")]} == {"RL2-00011", "RL2-00012"}
+
+
+# ---------------- field text support ----------------
+def test_field_text_support_scale_and_ids():
+    import field_text_support as f
+    assert [(w, fr, u) for w, fr, u, _ in f.scale_pairs("Daggett 3 ~300 MW PV + 149.0 MWh BESS; 1,200 kW")] == \
+        [("300", "", "mw"), ("149", "", "mwh"), ("1200", "", "kw")]
+    txt = "a facility with an expected nameplate capacity rating of 80 MW (AC) and 1,200 kilowatts; storage 149 megawatt-hours"
+    assert f.scale_regex("80", "", "mw").search(txt)
+    assert f.scale_regex("1200", "", "kw").search(txt)
+    assert f.scale_regex("149", "", "mwh").search(txt)
+    assert not f.scale_regex("8", "", "mw").search(txt)          # no partial-number match
+    assert not f.scale_regex("80", "", "mwh").search(txt)        # unit family must agree
+    assert f.id_tokens("FERC ER23-182-000 (eLibrary)") == ["ER23-182-000"]
+    assert f.id_tokens("Utah PSC 14-035-86") == ["14-035-86"]
+    d = {"docket_or_filing_ids": ["PUCN 24-05041"], "project_scale": "700 MW PV + 700 MW BESS"}
+    words = " ".join(["filler"] * 200)
+    r = f.check_doc(d, words + " Docket No. 24-05___ 700 MW of solar")
+    assert r["docket_or_filing_ids"]["status"] == "none_observed"
+    assert r["project_scale"]["status"] == "all_observed"
+    assert f.check_doc(d, "too short")["project_scale"]["status"] == "text_unavailable"

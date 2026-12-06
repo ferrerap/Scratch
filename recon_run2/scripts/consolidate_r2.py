@@ -309,6 +309,12 @@ def main():
             d["run2"].setdefault("coordinator_overrides", []).append(
                 {"set": {"document_type": tn["to"]}, "rationale": tn["rationale"], "decided_by": "coordinator", "decided_at": tn.get("decided_at")})
 
+    # machine field text-support labels (does the value appear in the document's own extracted text?)
+    fts = jload(os.path.join(R, "field_text_support.json"), {}).get("documents", {})
+    for did, r in fts.items():
+        if did in docs:
+            docs[did]["run2"]["field_text_support"] = r
+
     # machine-normalized companion fields
     mc = jload(os.path.join(R, "machine_checks.json"), {"rows": []})
     for row in mc.get("rows", []):

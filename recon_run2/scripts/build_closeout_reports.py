@@ -416,7 +416,7 @@ def completion(g, s, a):
                [[k, v.get("name"), v.get("status"), json.dumps(v.get("counts"))[:260]] for k, v in sorted(s["val"].items())])
     L += ["", "Checks not machine-performed or only partly performed *(coordinator narrative)*:",
           "- Readback of every Drive item: sampled only (sections 4). Drive metadata checksums are unavailable through the connector.",
-          "- Artifact accessibility: closeout uploads verified by readback samples; links in section 14.",
+          "- Artifact accessibility: " + closeout_upload_line() + " Links in section 14.",
           "- Factual or legal verification of document content: not performed; field checks are limited to the routes in section 6.", ""]
 
     L += ["## 10. Independent provenance/association review and fact-check", ""]
@@ -474,6 +474,10 @@ def completion(g, s, a):
           "- 00:15 The deterministic identifier seeder typed bare New York queue positions as CAISO and 'NYISO SA n' as queue positions (reviewer findings CORR-R2V34-0003/-0005). Fixed with a context rule (seed ids unchanged; 19 rows retyped); 8 queue ids belonging to other projects were withdrawn by crosswalk override after concurring review.",
           "- Scheduling: the main enrichment workflow queued duplicate reviews of partitions R2E1/R2E2 (already reviewed early) ahead of the R2E3/R2E4 reviews. The duplicates were kept as a second independent review and their new findings transcribed; the R2E3/R2E4 reviews ran later than planned.", ""]
 
+    L += ["- 00:37–01:01 and 01:14–01:42 Two worker process restarts (about 24 and 28 minutes lost); a third, brief restart at 01:52 came right after the old LIVE_STATUS root was moved, and the final root was created 23 seconds later (01:52:06–01:52:29, Drive times). Local work survived both. After the first, the LIVE_STATUS root was missing for 42 seconds mid-rotation and was then re-created. "
+          "After the second, the planned 01:14 rotation did not run and the 00:35 root stayed in place. In response, closeout was brought forward to 01:09.",
+          "- 01:12 The first launch of the closeout upload workflow carried placeholder arguments instead of the file lists. It started no agent and uploaded nothing, and was relaunched at 01:13 with the lists. "
+          "One file (logs/status_notes.json) was refused because it changed after the upload plan was made; it was re-uploaded at the end.", ""]
     L += ["## 12. Resource use", ""] + resource_lines(g) + [""]
 
     L += ["## 13. Candidate routing lessons for the Master Playbook *(coordinator narrative; candidates, not conclusions)*", "",
@@ -568,6 +572,19 @@ def packet(g, s, a):
     L += ["", "## (g) Verified links and resume", "",
           "See section 14 of the completion report for Drive links (verified by readback samples at closeout) and step-by-step resume instructions.", ""]
     return "\n".join(L) + "\n"
+
+
+def closeout_upload_line():
+    """Closeout upload counts from logs/closeout_uploads.jsonl against logs/closeout_upload_plan.json (latest bytes)."""
+    led_p, plan_p = os.path.join(ROOT, "logs", "closeout_uploads.jsonl"), os.path.join(ROOT, "logs", "closeout_upload_plan.json")
+    if not (os.path.exists(led_p) and os.path.exists(plan_p)):
+        return "closeout uploads not yet recorded."
+    led = [json.loads(l) for l in open(led_p) if l.strip()]
+    plan = json.load(open(plan_p))["items"]
+    up = {r["local_path"] for r in led}
+    rb = [r for r in led if "readback_match" in r]
+    return (f"{sum(1 for i in plan if i['local_path'] in up)}/{len(plan)} planned closeout files uploaded and recorded in `logs/closeout_uploads.jsonl` "
+            f"({len(led)} upload records, including re-uploads of files regenerated at the end); readback {sum(1 for r in rb if r['readback_match'])}/{len(rb)} byte-identical (sample).")
 
 
 def main():

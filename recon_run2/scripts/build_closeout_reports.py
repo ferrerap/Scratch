@@ -181,7 +181,13 @@ def stats(g, a):
     s["rec_attempts"] = len(g["recovery"])
     s["rec_failed"] = sorted(k for k, r in rec_last.items() if r.get("status") == "failed")
     s["rec_differ"] = sorted(k for k, r in rec_last.items() if r.get("status") == "bytes_differ")
-    s["refetch"] = collections.Counter(r.get("outcome") or r.get("result") or r.get("status") for r in g["refetch"])
+    ref_last = {}
+    for r in g["refetch"]:  # latest attempt per document (the log keeps every attempt, including closeout retries)
+        if r.get("doc_id"):
+            ref_last[r["doc_id"]] = r
+    s["refetch"] = collections.Counter(r.get("outcome") or r.get("result") or r.get("status") for r in ref_last.values())
+    s["refetch_attempts"] = len(g["refetch"])
+    s["refetch_failed"] = sorted((k, r.get("host"), r.get("ts")) for k, r in ref_last.items() if r.get("status") == "failed")
     s["p_rb_ok"] = sum(1 for r in g["p_rb"] if r.get("match") in (True, "true", "match") or r.get("result") == "match")
     s["n_rb_ok"] = sum(1 for r in g["n_rb"] if r.get("match") in (True, "true", "match") or r.get("result") == "match")
     s["val"] = {c["check"]: c for c in (g["val"].get("checks") or [])}
@@ -403,6 +409,7 @@ def completion(g, s, a):
           "- Factual or legal verification of document content: not performed; field checks are limited to the routes in section 6.", ""]
 
     L += ["## 10. Independent provenance/association review and fact-check", ""]
+    fr_all = g["fr"]
     if s["fr_docs"]:
         L += [f"Declared samples: " + "; ".join(f"{x.get('sample_id')} (seed {x.get('seed')}, strata {json.dumps(x.get('strata_sizes'))})" for x in g["fs"] if x) + ".",
               f"Reviewers: {', '.join(s['fr_reviewers'])}. Documents: {len(s['fr_docs'])}; hash check {json.dumps(dict(s['fr_hash']))}; provenance "
@@ -411,7 +418,17 @@ def completion(g, s, a):
               f"Applied corrections in sample: {json.dumps(dict(s['fr_corr']))}. Relationships: {json.dumps(dict(s['fr_rel']))}. Crosswalk: {json.dumps(dict(s['fr_cw']))}.",
               "Documents with hash_ok = false: " + ("; ".join(f"{r.get('doc_id')} ({str(r.get('notes') or r.get('provenance'))[:160]})"
                                                           for r in s["fr_docs"] if r.get("hash_ok") is False) or "none") + ".",
-              "Actions taken on review findings are recorded as coordinator decisions (section 6) and in `run2.field_text_support`.", ""]
+              "", "| reviewer (sample) | documents | hash ok | re-fetched byte-identical | judged authentic | docs with material issue | docs with any issue | applied corrections correct | relationships supported | crosswalk supported |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
+        for rid in s["fr_reviewers"]:
+            D = [r for r in s["fr_docs"] if r.get("reviewer_id") == rid]
+            K = [r for r in fr_all if r.get("reviewer_id") == rid]
+            cnt = lambda kind, ok: f"{sum(1 for r in K if r.get('kind') == kind and r.get('verdict') in ok)}/{sum(1 for r in K if r.get('kind') == kind)}"
+            L.append(f"| {rid} ({(D[0].get('sample_id') if D else '')}) | {len(D)} | {sum(1 for r in D if r.get('hash_ok') is True)} | "
+                     f"{sum(1 for r in D if r.get('provenance') == 'refetch_match')} | {sum(1 for r in D if r.get('authenticity') == 'authentic_original')} | "
+                     f"{sum(1 for r in D if any(m.get('severity') == 'material' for m in r.get('metadata_issues', [])))} | "
+                     f"{sum(1 for r in D if r.get('metadata_issues'))} | {cnt('correction', ('correct',))} | {cnt('relationship', ('supported',))} | {cnt('crosswalk', ('supported',))} |")
+        L += ["", "Findings from each wave were transcribed into correction proposals (no added judgment) and decided under the same two-judgment rule by a separate fresh-context reviewer (R2FU for wave 1; R2CR-F for wave 2); wrong relationship edges and crosswalk rows became coordinator overrides with the review cited. Actions are in the corrections ledger, `coordinator_decisions.json` and `run2.field_text_support`.", ""]
     else:
         L += ["Final review: not yet performed.", ""]
     fc = g["fact"]
@@ -423,15 +440,22 @@ def completion(g, s, a):
 
     L += ["## 11. Failures, interventions and deviations *(coordinator narrative; times UTC)*", ""]
     L += ["- 22:16 Drive connector cap of about 10 MB per file reference. Adopted the byte-split transport authorized in §4; every part manifested, reassembly scripted and hash-checked.",
-          "- 22:20 onward: San Bernardino Legistar (DOC-60da2835d886 and 19 Run 1 re-fetches) unreachable. The proxy tunnel opened, but the upstream dropped TLS and the web API returned HTTP 500. Retried at closeout (section 13). No workaround around access controls.",
-          "- WI PSC ERF is behind a Cloudflare challenge. It was not bypassed; records were verified from the Run 1 Drive copies.",
+          "- 22:20 onward: Legistar-hosted originals (San Bernardino County and City of Columbus tenants: DOC-60da2835d886 plus the Run 1 re-fetch failures) unreachable. The proxy tunnel opened, but the upstream gave empty replies and the Legistar web API returned HTTP 500 (a server-side database error). "
+          + (f"Latest attempts: {len(s['refetch_failed'])} re-fetches still failing (last attempt {max((t or '') for _, _, t in s['refetch_failed'])[:16]}Z; hosts {json.dumps(dict(collections.Counter(h for _, h, _ in s['refetch_failed'])))}). " if s['refetch_failed'] else "All re-fetches succeeded on retry. ")
+          + "No workaround around access controls; the Run 1 Drive copies remain the durable originals for the re-fetch failures.",
+          "- WI PSC ERF refuses non-browser clients (HTTP 403) but serves public pages to a browser without any challenge or login. Verification agents and the final reviewers treated the 403 as a stop point and used the Run 1 Drive copies; collector R2E3 (and its reviewer, for 4 re-fetches) used a headless browser session, as Run 1 agent D had, to retrieve 42 public documents. No CAPTCHA, login, rate limit or access control was defeated. The inconsistent interpretation is disclosed and put to the owner (OD-13); the 42 originals are kept and flagged.",
           "- 22:46 A unit test caught a date-normalization bug (multi-date strings collapsed to the first date). Fixed, and 13 ambiguous normalizations were withdrawn.",
           "- A local test run of the LIVE_STATUS generator produced an extra local checkpoint. It was removed and the published version restored.",
           "- A correction wrote a malformed project id (CORR-R2V2A-0025), and a consolidation stub hid it from the validator. Added a strict project-id guard, created stubs only for well-formed ids, and strengthened V05; tests added.",
           "- Owner item OD-09 first cited the wrong document. Corrected to DOC-00305d92a8f9 → distinct version DOC-687a5d38fddf.",
           "- 23:19 Final review found RL2-00808 reversed. A structural sweep showed collector R2E1 had recorded all 15 of its transmittal → agreement `attachment_of` links against the register convention. All 15 were reversed by coordinator decision, with the originals kept.",
           "- Derived outputs (coverage matrix, report summary) were briefly stale against the latest consolidation. Added `scripts/rebuild_all.sh` to rebuild in dependency order.",
-          "- Superseded attempt artifact DOC-05d5de582b2d (a FERC HTML shell) is excluded from the registers (consolidation warning).", ""]
+          "- Superseded attempt artifact DOC-05d5de582b2d (a FERC HTML shell) is excluded from the registers (consolidation warning).",
+          "- 23:21–23:43 Coordinator decision records were first stamped with times later than the actual decisions; corrected to the actual times. Decision times are now taken from the clock at the moment of decision.",
+          "- 23:57 Collectors R2E3/R2E4 assigned 13 documents types outside the Run 1 vocabulary (V12 FAIL). Fixed by coordinator type normalizations to Run 1 terms, with agent values kept in `run2.original_values` and the extensions put to the owner (OD-05); no vocabulary change in Run 2.",
+          "- 00:10 Two concurring relationship corrections had been written into a non-existent document field ('relationship') instead of the relationship register (V10 WARN). Fixed in `decide_corrections.py` (relationship and unknown fields are never written into document records) with a regression test; the corrections now act as relationship overrides.",
+          "- 00:15 The deterministic identifier seeder typed bare New York queue positions as CAISO and 'NYISO SA n' as queue positions (reviewer findings CORR-R2V34-0003/-0005). Fixed with a context rule (seed ids unchanged; 19 rows retyped); 8 queue ids belonging to other projects were withdrawn by crosswalk override after concurring review.",
+          "- Scheduling: the main enrichment workflow queued duplicate reviews of partitions R2E1/R2E2 (already reviewed early) ahead of the R2E3/R2E4 reviews. The duplicates were kept as a second independent review and their new findings transcribed; the R2E3/R2E4 reviews ran later than planned.", ""]
 
     L += ["## 12. Resource use", ""] + resource_lines(g) + [""]
 
@@ -442,7 +466,8 @@ def completion(g, s, a):
           "4. Collectors import identifiers and capacities from metadata and companion documents. Require field-level provenance at capture (text-observed vs metadata vs derived), and keep a deterministic text-support check as a backstop.",
           "5. Multi-agent append-only registers need stable ids (agent + ordinal) and one ordered rebuild script. Otherwise ids shift and derived reports go stale.",
           "6. Work in small workflows per phase (at most 2 concurrent agents each) under a global cap tracked by the coordinator. This kept 4–5 agents busy without recursion; reviewers must get frozen queue files, not live registers.",
-          "7. Source routing: FERC eLibrary was the main route to public commercial documents (LGIAs, shared-facilities and co-tenancy agreements, PPAs filed as exhibits, MBR applications). State PSC portals vary; Cloudflare- or JavaScript-only portals are stop points.", ""]
+          "7. Source routing: FERC eLibrary was the main route to public commercial documents (LGIAs, shared-facilities and co-tenancy agreements, PPAs filed as exhibits, MBR applications). State PSC portals vary. Briefs must state the access rule for bot-managed portals explicitly (here agents disagreed on whether a browser session for a portal that refuses curl is acceptable; OD-13), and JavaScript-only or challenge-protected portals remain stop points.",
+          "8. Do not queue duplicate work behind a long collector in the same workflow: separate collection and review workflows let reviews start as soon as each partition finishes.", ""]
 
     L += ["## 14. Links and resume steps", ""]
     if links:
@@ -498,26 +523,31 @@ def packet(g, s, a):
           f"- Metadata: {led.get('proposed', 0)} proposals pending; values with a non-text basis are labelled (field text support) but not adjudicated.",
           f"- Persistence: " + (", ".join(f"{k} {v}" for k, v in s["persist"].items() if not str(k).startswith("drive_")) or "none") +
           "; Drive readback is sampled, and connector checksums are unavailable.",
-          f"- Rights and personal information: {s['usage_flags']} records mention personal information in usage notes; confidentiality markings and "
-          "third-party copyright are flagged (OD-01–OD-03). No redistribution.", ""]
-    miss = s["miss_status"]
+          f"- Rights and personal information: {s['usage_flags']} records mention personal information in their usage_rights text "
+          f"({s['val'].get('V09', {}).get('counts', {}).get('records_with_personal_information_mention', 'n/a')} by the validator's broader V09 pattern over usage_rights, notes and uncertainties); "
+          "confidentiality markings, third-party copyright, corporate bank details, CEII-designated drawings and private landowner names are flagged "
+          "(OD-01–OD-03, OD-10–OD-12). Originals are never altered; no redistribution.", ""]
+    miss = collections.Counter("collected later in Run 2" if str(k).startswith("collected:") else k for k, v in s["miss_status"].items() for _ in range(v))
     L += ["## (e) Remaining public-document gaps", "",
           f"- Coverage cells: {json.dumps(summ.get('coverage_cells'))}. `not_assessed` means no observation was made, not that the document is absent.",
           f"- Referenced but missing: {len(g['miss'])} ({', '.join(f'{k} {v}' for k, v in miss.most_common())}). Further collection is likely to help for "
           "the `not_searched` and docket-held items; it is unlikely to help for EPC contracts, financing documents and independent-engineer reports, "
           "which are rarely public.",
-          f"- Blocked routes: San Bernardino Legistar (source outage), WI PSC ERF (Cloudflare), JavaScript-only portals; negative results are recorded "
+          f"- Blocked or contested routes: Legistar (San Bernardino County and City of Columbus tenants; source outage), WI PSC ERF (refuses non-browser clients; method put to the owner in OD-13), JavaScript-only portals; negative results are recorded "
           f"({len(g['attempts'])} attempts).", ""]
     L += ["## (f) Candidate next priorities and alternatives (no corpus selected)", "",
           "1. **Close referenced-but-missing items** in the existing enriched clusters (FERC and state dockets). This is the lowest cost and highest certainty.",
           "2. **Extend the two-judgment field verification** beyond the sampled routes to all records for the material fields (project identity, dates, capacity, parties).",
           "3. **Full Drive readback** of all Run 2 items if stronger durability evidence is wanted (one download per item).",
           "4. **Vocabulary governance (OD-05)** before further extraction, so new commercial types are first-class rather than normalized to Run 1 terms.",
-          "5. *Alternative*: pause collection and accept v2.0 as is; the registers and scripts are reproducible and resumable.", ""]
+          "5. **Handling policy for sensitive public content (OD-01–OD-03, OD-10–OD-12)** before any sharing or downstream use: personal information, confidentiality markings, corporate bank details and CEII-designated drawings.",
+          "6. *Alternative*: pause collection and accept v2.0 as is; the registers and scripts are reproducible and resumable.", ""]
     L += ["## Owner decision items", ""]
-    L += table(["id", "topic", "item", "options", "default applied now", "raised by"],
-               [[i.get("id"), i.get("topic"), str(i.get("item"))[:300], "; ".join(i.get("options", [])), i.get("default_applied"), i.get("raised_by")]
-                for i in (g["od"].get("items") or [])])
+    for i in (g["od"].get("items") or []):
+        L += [f"### {i.get('id')} — {i.get('topic')}", "", str(i.get("item")) + ".", "",
+              "- Options: " + "; ".join(i.get("options", [])) + ".",
+              f"- Default applied now: {i.get('default_applied')}.",
+              f"- Raised by: {i.get('raised_by')}.", ""]
     L += ["", "## (g) Verified links and resume", "",
           "See section 14 of the completion report for Drive links (verified by readback samples at closeout) and step-by-step resume instructions.", ""]
     return "\n".join(L) + "\n"

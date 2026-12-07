@@ -96,7 +96,7 @@ See `scripts/decide_corrections.py`.
 | `fact_check_numbers.py` | independent recomputation of the reports' headline numbers from the registers |
 | `merge_fact_check.py` | merge agent fact-checks and the numeric check into `reports/fact_check_run2.json` |
 | `plan_closeout_uploads.py` | closeout upload plan (registers, reports, scripts, logs, agent-records archive) and upload ledger |
-| `live_status_r2.py`, `log_upload.py` | LIVE_STATUS generation with checkpoints; Drive upload log |
+| `live_status_r2.py`, `log_upload.py` | LIVE_STATUS generation with checkpoints; Drive upload log. Drive publication is creation-only: each update is a new `LIVE_STATUS_<UTC>.md` in the Run 2 root (newest timestamp is current); existing Drive files are never renamed, moved, updated or deleted |
 | `resource_usage.py` | per-agent token and tool-call accounting from local transcripts |
 
 Private Drive folder ids are read from `config/drive_ids.json`, which is git-ignored and is not committed.

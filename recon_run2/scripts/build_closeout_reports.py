@@ -477,7 +477,11 @@ def completion(g, s, a):
     L += ["- 00:37–01:01 and 01:14–01:42 Two worker process restarts (about 24 and 28 minutes lost); a third, brief restart at 01:52 came right after the old LIVE_STATUS root was moved, and the final root was created 23 seconds later (01:52:06–01:52:29, Drive times). Local work survived both. After the first, the LIVE_STATUS root was missing for 42 seconds mid-rotation and was then re-created. "
           "After the second, the planned 01:14 rotation did not run and the 00:35 root stayed in place. In response, closeout was brought forward to 01:09.",
           "- 01:12 The first launch of the closeout upload workflow carried placeholder arguments instead of the file lists. It started no agent and uploaded nothing, and was relaunched at 01:13 with the lists. "
-          "One file (logs/status_notes.json) was refused because it changed after the upload plan was made; it was re-uploaded at the end.", ""]
+          "One file (logs/status_notes.json) was refused because it changed after the upload plan was made; it was re-uploaded at the end.",
+          "- After the 02:12:37 hard ceiling (record-keeping only; no research work): a fourth worker restart delayed moving the superseded 01:52 LIVE_STATUS root to 00_checkpoints until 02:25:25 (Drive time). "
+          "From 01:53:17 to 02:25:25 the Run 2 root held two LIVE_STATUS.md files; the current one was the 01:53 version. "
+          "The owner then instructed creation-only Drive publication (no renaming, moving, updating or deleting of existing Drive files; defer anything needing further permission). "
+          "From then on, LIVE_STATUS updates and this report were published as new timestamped files.", ""]
     L += ["## 12. Resource use", ""] + resource_lines(g) + [""]
 
     L += ["## 13. Candidate routing lessons for the Master Playbook *(coordinator narrative; candidates, not conclusions)*", "",
@@ -495,7 +499,7 @@ def completion(g, s, a):
         L += table(["artifact", "link"], [[k, v] for k, v in links.items()])
         L.append("")
     L += ["Resume *(coordinator narrative)*:",
-          "1. Read `README.md` (layout, schema changes, correction policy) and the final `LIVE_STATUS.md` in the Run 2 Drive folder.",
+          "1. Read `README.md` (layout, schema changes, correction policy) and the newest `LIVE_STATUS_<UTC>.md` in the Run 2 Drive folder (from 02:3x UTC, updates are new timestamped files; the untimestamped `LIVE_STATUS.md` is the frozen 01:53 version).",
           "2. Obtain the code from git branch `claude/solar-storage-research-run2-vedq66`, and the registers, logs and originals from the Run 2 Drive folder (02_registers_v2, 05_logs, 01_originals_run2). Reassemble byte-split originals with `python3 scripts/split_transport.py reassemble <transport_manifest.json> <dir with parts> <output file>`.",
           "3. Regenerate every derived artifact with `RUN2_REG_VERSION=<next version> bash scripts/rebuild_all.sh` (add `--with-near-duplicates` to recompute text pairs).",
           "4. Retry DOC-60da2835d886 when San Bernardino Legistar responds (`scripts/refetch_verify.py`); record the result in the ledger, never substituting another rendering.",

@@ -4,6 +4,11 @@ plus coordinator-maintained notes in logs/status_notes.json ({phase, milestones[
 
   python3 live_status_r2.py            -> writes LIVE_STATUS.md and checkpoints/LIVE_STATUS_<UTC>.md (local)
 Counts are derived from files at generation time; anything an agent has only reported is labelled as such.
+
+Drive publication (owner instruction, 2026-12-07 02:2xZ): file creation only. Each update is published as a NEW file
+titled LIVE_STATUS_<UTC>.md in the Run 2 root folder; the newest timestamp is current. Existing Drive files are never
+renamed, moved, updated or deleted (the untimestamped LIVE_STATUS.md created at 01:53Z is frozen). Record each upload
+with scripts/log_upload.py and point logs/live_status_pointer.json at the newest file.
 """
 import collections
 import glob

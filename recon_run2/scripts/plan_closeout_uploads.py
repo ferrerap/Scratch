@@ -4,6 +4,7 @@
   plan     python3 plan_closeout_uploads.py plan      -> logs/closeout_upload_plan.json (+ builds logs/agent_records_run2.tar.gz)
   record   python3 plan_closeout_uploads.py record --file <abs path> --drive-id <id> [--readback-sha256 <hex>]
   status   python3 plan_closeout_uploads.py status
+  links    python3 plan_closeout_uploads.py links      -> logs/closeout_links.json (for build_closeout_reports.py --links)
 
 Folder keys refer to config/drive_ids.json (git-ignored): run2_registers_v2, run2_reports, run2_scripts_and_tests, run2_logs.
 Files over 7,400,000 bytes are byte-split with scripts/split_transport.py (none expected). The agent-records archive
@@ -96,6 +97,31 @@ def status():
                       "readbacks": len(rb), "readback_matches": sum(1 for r in rb if r["readback_match"])}))
 
 
+def links():
+    """logs/closeout_links.json: Run 2 Drive folders, key uploaded files (latest upload whose bytes match the current file) and git branch."""
+    ids = json.load(open(os.path.join(ROOT, "config", "drive_ids.json")))
+    folder = lambda k: f"https://drive.google.com/drive/folders/{ids[k]}" if ids.get(k) else None
+    out = {"Run 2 Drive folder": folder("run2_root"), "00_checkpoints (LIVE_STATUS history)": folder("run2_checkpoints"),
+           "01_originals_run2": folder("run2_originals"), "02_registers_v2": folder("run2_registers_v2"), "03_reports": folder("run2_reports"),
+           "04_scripts_and_tests": folder("run2_scripts_and_tests"), "05_logs": folder("run2_logs")}
+    led = [json.loads(l) for l in open(LEDGER)] if os.path.exists(LEDGER) else []
+    for rel in ("registers/document_register_v2.json", "registers/document_register_v2.csv", "registers/project_cluster_register_v2.json",
+                "registers/corrections_ledger.json", "registers/document_relationships.json", "registers/identifier_crosswalk.json",
+                "registers/project_coverage_matrix.csv", "registers/storage_manifest.json", "reports/validation_report_run2.json",
+                "reports/coverage_report_run2.md", "reports/acquisition_strategy_run2.md", "logs/agent_records_run2.tar.gz"):
+        p = os.path.join(ROOT, rel)
+        cur = sha(p) if os.path.exists(p) else None
+        hit = [r for r in led if r["local_path"] == rel and r["sha256"] == cur]
+        if hit:
+            out[rel] = f"https://drive.google.com/file/d/{hit[-1]['drive_id']}/view"
+    pointer = os.path.join(ROOT, "logs", "live_status_pointer.json")
+    if os.path.exists(pointer):
+        out["LIVE_STATUS.md (Run 2 root)"] = f"https://drive.google.com/file/d/{json.load(open(pointer))['live_status_root_id']}/view"
+    out["code (git branch)"] = "branch claude/solar-storage-research-run2-vedq66 of the project repository (code and documentation only)"
+    json.dump({k: v for k, v in out.items() if v}, open(os.path.join(ROOT, "logs", "closeout_links.json"), "w"), indent=1)
+    print(json.dumps({"links": len(out)}))
+
+
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -105,8 +131,9 @@ def main():
     r.add_argument("--drive-id", required=True)
     r.add_argument("--readback-sha256")
     sp.add_parser("status")
+    sp.add_parser("links")
     a = ap.parse_args()
-    {"plan": lambda: plan(), "record": lambda: record(a), "status": lambda: status()}[a.cmd]()
+    {"plan": lambda: plan(), "record": lambda: record(a), "status": lambda: status(), "links": lambda: links()}[a.cmd]()
 
 
 if __name__ == "__main__":

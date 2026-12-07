@@ -93,6 +93,9 @@ See `scripts/decide_corrections.py`.
 | `build_final_sample.py` | declared, seeded stratified samples for independent final review |
 | `build_closeout_reports.py` | completion report and owner decision packet (all counts from registers) |
 | `rebuild_all.sh` | rebuild every derived register and report in dependency order, then validate and test |
+| `fact_check_numbers.py` | independent recomputation of the reports' headline numbers from the registers |
+| `merge_fact_check.py` | merge agent fact-checks and the numeric check into `reports/fact_check_run2.json` |
+| `plan_closeout_uploads.py` | closeout upload plan (registers, reports, scripts, logs, agent-records archive) and upload ledger |
 | `live_status_r2.py`, `log_upload.py` | LIVE_STATUS generation with checkpoints; Drive upload log |
 | `resource_usage.py` | per-agent token and tool-call accounting from local transcripts |
 
@@ -109,6 +112,8 @@ RUN2_REG_VERSION=run2-v2.0 bash scripts/rebuild_all.sh --with-near-duplicates
 #   = decide_corrections -> consolidate -> near_duplicates -> corroborate_crosswalk -> field_text_support
 #     -> consolidate -> build_coverage -> build_reports -> validate_r2 -> pytest
 python3 -I scripts/build_closeout_reports.py --stop-reason "<reason>" --links logs/closeout_links.json
+python3 -I scripts/fact_check_numbers.py && python3 -I scripts/merge_fact_check.py   # then re-run build_closeout_reports.py
+python3 -I scripts/plan_closeout_uploads.py plan     # upload plan; record each upload with "record", check with "status"
 # reassemble any byte-split original from its Drive parts:
 python3 scripts/split_transport.py reassemble <transport_manifest.json> <dir with parts> <output file>
 ```

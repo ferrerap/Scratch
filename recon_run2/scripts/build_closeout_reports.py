@@ -286,7 +286,8 @@ def completion(g, s, a):
     L += ["", "Agent roles *(coordinator narrative)*: persistence agent (P0 transport, readback, Run 1 Drive inventory, new-collection uploads); "
           "R2E1–R2E4 enrichment collectors by region, each followed by a fresh-context reviewer; R2V1 (adjudication of the Run 1 flags); R2V2A/B "
           "(field verification of declared sample R2-VS-1); R2V34 (crosswalk and relationships across clusters); R2FU (follow-ups on verifier flags); "
-          "R2CR-A..D (fresh-context review of correction proposals); R2FR-* (independent final review of declared samples).", ""]
+          "R2CR-A..D, R2CR-E1/E2, R2CR-F, R2CR-G3/G4 (fresh-context review of correction proposals); R2RT transcribers (turned reviewers' written findings into "
+          "proposals without adding judgment); R2FR-1/R2FR-2 (independent final review of declared samples); R2BI (read-only Run 1 baseline re-check on Drive).", ""]
 
     L += ["## 3. Baseline reconciliation (Run 1 immutable)", ""]
     L += [f"Source: `registers/baseline_manifest.json` (snapshot {g['base'].get('snapshot_utc')}). Reported claims against observed register counts:", ""]
@@ -303,7 +304,13 @@ def completion(g, s, a):
     im = g["immut"] or {}
     L += ["", f"Immutability: {V.get('V08', {}).get('counts', {})}. Run 1 Drive corpus inventory: "
           f"{g['base'].get('corpus_inventory_note', 'n/a')}. Run 1 artifacts were never moved, renamed, overwritten or deleted; the Run 1 LIVE_STATUS.md was not touched.",
-          f"Last immutability check record: {json.dumps({k: im.get(k) for k in list(im)[:6]})[:400] if im else 'n/a'}.", ""]
+          (lambda r2: (f"Drive re-download checks (`logs/baseline_immutability_check.json`): first check {im.get('checked_at', 'n/a')} "
+                       f"({sum(1 for c in im.get('checks', [])[:6] if c.get('match'))}/6 artifacts matched); re-check {r2.get('checked_at')} by read-only agent R2BI: "
+                       f"{sum(1 for c in r2.get('artifact_checks', []) if c.get('match'))}/{len(r2.get('artifact_checks', []))} Run 1 artifacts and "
+                       f"{sum(1 for c in r2.get('original_checks', []) if c.get('match'))}/{len(r2.get('original_checks', []))} Run 1 originals (one per source) "
+                       f"matched by SHA-256; {sum(1 for c in r2.get('metadata_only', []) if c.get('match'))}/{len(r2.get('metadata_only', []))} more artifacts "
+                       f"matched on Drive modifiedTime and size (no snapshot hash, or over 1.5 MB).") if r2 else
+                      f"Drive re-download checks: {len(im.get('checks', []))} (`logs/baseline_immutability_check.json`).")(im.get("recheck_2") or {}), ""]
 
     L += ["## 4. P0 — recovery of missing originals and persistence", ""]
     L += [f"- Run 1 not-persisted originals: 37 (`baseline_run1` not_persisted manifest). Final outcome per document (`logs/recovery_log.jsonl`, {s['rec_attempts']} attempt records): "
@@ -317,7 +324,7 @@ def completion(g, s, a):
           f"{s['n_rb_ok']}/{len(g['n_rb'])}.",
           "- Integrity basis: local SHA-256 (all local originals, V02), Drive readback SHA-256 (sampled; above), and Drive metadata checksum "
           "**unavailable** (the connector exposes no checksum field; probe logged in `logs/drive_checksum_probe.json`). "
-          "Run 1 whole files on Drive were inventoried by name and size and are not readback-verified here except for the 6 baseline artifacts.",
+          "Run 1 whole files on Drive were inventoried by name and size; a sample of 12 Run 1 originals (one per source) was re-downloaded and hash-matched (section 3).",
           f"- Source re-verification of Run 1 originals (`logs/refetch_log.jsonl`): " + ", ".join(f"{k} {v}" for k, v in s["refetch"].most_common()) + ".",
           f"- Storage status by record (`registers/storage_manifest.json`): " + ", ".join(f"{k} {v}" for k, v in s["persist"].most_common()) + ".", ""]
 
@@ -433,8 +440,14 @@ def completion(g, s, a):
         L += ["Final review: not yet performed.", ""]
     fc = g["fact"]
     if fc:
-        L += [f"Fact-check of report claims against structured evidence (`reports/fact_check_run2.json`): "
-              f"{json.dumps(fc.get('summary') or {k: fc.get(k) for k in ('claims_checked', 'supported', 'corrected', 'unsupported')})[:600]}.", ""]
+        sm = fc.get("summary") or {}
+        L += [f"Bounded fact-check of report claims against structured evidence and document text (`reports/fact_check_run2.json`, merged {fc.get('merged_at')}): "
+              f"{sm.get('claims_checked')} claims checked; verdicts {json.dumps(sm.get('by_verdict'))}; non-supported claims corrected in the reports or registers: "
+              f"{sm.get('non_supported_with_action')}; still open: {sm.get('non_supported_open')}" + (f" ({', '.join(sm.get('open_ids', []))})" if sm.get('open_ids') else "") + ".", ""]
+        L += table(["checker", "scope", "checked at", "summary"],
+                   [[p.get("checker"), str(p.get("scope"))[:160], p.get("checked_at"), json.dumps(p.get("summary"))[:200]] for p in fc.get("parts", [])])
+        L += ["", "Scope limits: the agent checks covered all owner decision items, the acquisition routing table, the section 5 per-cluster counts with a sample of 25 agent-reported statements, and section 11; "
+              "the numeric check recomputed the headline counts from the registers. Other narrative text was not fact-checked claim by claim.", ""]
     else:
         L += ["Fact-check of report claims: not yet performed.", ""]
 

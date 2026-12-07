@@ -246,3 +246,12 @@ def test_relationship_override_parsing():
     assert ro["match"]["target"] == "MISSING:Oberon II REC/RA agreement"
     assert f({"original_value": "free text", "proposed_value": "withdraw"}, "c", "w") is None
     assert f({"original_value": "DOC-b1e1423abacd references DOC-2c0f150bbd9b", "proposed_value": "status=bogus"}, "c", "w") is None
+
+
+def test_relationship_correction_never_written_into_document_field():
+    c = {"field": "relationship", "proposed_value": "relation=references",
+         "original_value": "DOC-faa6d6009cac approval_of MISSING:x [confirmed]"}
+    val, how = decide_corrections.applicability(c, {"doc_id": "DOC-faa6d6009cac", "relationships": []})
+    assert val is None and "relationship register" in how
+    val, how = decide_corrections.applicability({"field": "no_such_field", "proposed_value": "x"}, {"doc_id": "D"})
+    assert val is None and "schema" in how

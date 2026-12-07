@@ -160,6 +160,10 @@ def applicability(c, doc):
     if INSTR.match(pv):
         return None, "proposal is an editing instruction, not a replacement value"
     top = field.split(".")[0]
+    if top in ("relationship", "relationships"):
+        return None, "relationship corrections act on the relationship register, not a document field"
+    if top not in doc:
+        return None, f"field '{top}' is not part of the document record schema"
     cur = doc.get(top)
     if "." in field:
         if field == "location.state" and not re.fullmatch(r"[A-Z]{2}", pv.strip()):

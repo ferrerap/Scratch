@@ -349,6 +349,10 @@ def completion(g, s, a):
           f"Referenced-but-missing documents (`registers/missing_references.json`, {len(g['miss'])}): "
           + ", ".join(f"{k} {v}" for k, v in s["miss_status"].most_common()) + ". `not_found` (searched, not located) is kept "
           "separate from `non_existent` (a source states the document does not exist).", ""]
+    s5 = [c for c in ((g["fact"] or {}).get("claims") or []) if str(c.get("id", "")).startswith("FC-B:S5") and c.get("verdict") in ("partly_supported", "unsupported")]
+    if s5:
+        L += ["Fact-check corrections to the agent-reported reasons above (FC-B; the agents' own wording is kept in the table):", ""]
+        L += [f"- {c['id'].split(':', 1)[1]}: {str(c.get('correction') or c.get('evidence'))[:400]}" for c in s5] + [""]
 
     L += ["## 6. Verification, entity resolution and relationships", ""]
     L += ["### Field-level review coverage (denominators)", ""]
@@ -453,9 +457,9 @@ def completion(g, s, a):
 
     L += ["## 11. Failures, interventions and deviations *(coordinator narrative; times UTC)*", ""]
     L += ["- 22:16 Drive connector cap of about 10 MB per file reference. Adopted the byte-split transport authorized in §4; every part manifested, reassembly scripted and hash-checked.",
-          "- 22:20 onward: Legistar-hosted originals (San Bernardino County and City of Columbus tenants: DOC-60da2835d886 plus the Run 1 re-fetch failures) unreachable. The proxy tunnel opened, but the upstream gave empty replies and the Legistar web API returned HTTP 500 (a server-side database error). "
+          "- 22:20 onward: Legistar-hosted originals (San Bernardino County and City of Columbus tenants: the Run 1 re-fetch failures, including the unrecovered DOC-60da2835d886) unreachable. The proxy tunnel opened, but the upstream gave empty replies and the Legistar web API returned HTTP 500 (a server-side database error). "
           + (f"Latest attempts: {len(s['refetch_failed'])} re-fetches still failing (last attempt {max((t or '') for _, _, t in s['refetch_failed'])[:16]}Z; hosts {json.dumps(dict(collections.Counter(h for _, h, _ in s['refetch_failed'])))}). " if s['refetch_failed'] else "All re-fetches succeeded on retry. ")
-          + "No workaround around access controls; the Run 1 Drive copies remain the durable originals for the re-fetch failures.",
+          + "No workaround around access controls. The Run 1 Drive copies remain the durable originals for all re-fetch failures except DOC-60da2835d886, which has no durable copy (OD-08).",
           "- WI PSC ERF refuses non-browser clients (HTTP 403) but serves public pages to a browser without any challenge or login. Verification agents and the final reviewers treated the 403 as a stop point and used the Run 1 Drive copies; collector R2E3 (and its reviewer, for 4 re-fetches) used a headless browser session, as Run 1 agent D had, to retrieve 42 public documents. No CAPTCHA, login, rate limit or access control was defeated. The inconsistent interpretation is disclosed and put to the owner (OD-13); the 42 originals are kept and flagged.",
           "- 22:46 A unit test caught a date-normalization bug (multi-date strings collapsed to the first date). Fixed, and 13 ambiguous normalizations were withdrawn.",
           "- A local test run of the LIVE_STATUS generator produced an extra local checkpoint. It was removed and the published version restored.",
@@ -465,7 +469,7 @@ def completion(g, s, a):
           "- Derived outputs (coverage matrix, report summary) were briefly stale against the latest consolidation. Added `scripts/rebuild_all.sh` to rebuild in dependency order.",
           "- Superseded attempt artifact DOC-05d5de582b2d (a FERC HTML shell) is excluded from the registers (consolidation warning).",
           "- 23:21–23:43 Coordinator decision records were first stamped with times later than the actual decisions; corrected to the actual times. Decision times are now taken from the clock at the moment of decision.",
-          "- 23:57 Collectors R2E3/R2E4 assigned 13 documents types outside the Run 1 vocabulary (V12 FAIL). Fixed by coordinator type normalizations to Run 1 terms, with agent values kept in `run2.original_values` and the extensions put to the owner (OD-05); no vocabulary change in Run 2.",
+          "- 23:23–23:58 Collectors assigned 19 documents types outside the Run 1 vocabulary (V12 FAIL at 23:57). 17 were re-typed by collector R2E4's own patches (prior values in each record's `patch_history`; 4 to the declared Run 2 extension `financing_document`) and 2 by coordinator type normalization (prior values in `run2.original_values`). The candidate types are put to the owner (OD-05); no vocabulary change in Run 2. A coordinator normalization recorded for `financing_record` matched no record after the collector's patch and was removed after the fact-check found it.",
           "- 00:10 Two concurring relationship corrections had been written into a non-existent document field ('relationship') instead of the relationship register (V10 WARN). Fixed in `decide_corrections.py` (relationship and unknown fields are never written into document records) with a regression test; the corrections now act as relationship overrides.",
           "- 00:15 The deterministic identifier seeder typed bare New York queue positions as CAISO and 'NYISO SA n' as queue positions (reviewer findings CORR-R2V34-0003/-0005). Fixed with a context rule (seed ids unchanged; 19 rows retyped); 8 queue ids belonging to other projects were withdrawn by crosswalk override after concurring review.",
           "- Scheduling: the main enrichment workflow queued duplicate reviews of partitions R2E1/R2E2 (already reviewed early) ahead of the R2E3/R2E4 reviews. The duplicates were kept as a second independent review and their new findings transcribed; the R2E3/R2E4 reviews ran later than planned.", ""]

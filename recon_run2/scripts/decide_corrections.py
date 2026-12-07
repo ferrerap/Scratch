@@ -222,7 +222,8 @@ def main():
            "project_overrides": prev.get("project_overrides", {}), "deferred_to_owner": prev.get("deferred_to_owner", []),
            "relationship_overrides": [x for x in prev.get("relationship_overrides", []) if not x.get("_auto")],
            "type_normalizations": prev.get("type_normalizations", {}),
-           "crosswalk_overrides": prev.get("crosswalk_overrides", [])}
+           "crosswalk_overrides": prev.get("crosswalk_overrides", []),
+           "correction_supersessions": prev.get("correction_supersessions", {})}
     stats = {}
     for c in corrections():
         cid, doc = c["correction_id"], docs.get(c.get("doc_id"))
@@ -252,6 +253,12 @@ def main():
             out["corrections"][cid] = {"decision": "proposed", "reviewer": "", "review_verdict": "",
                                        "rationale": "single judgment; not independently confirmed in Run 2"}
             stats["proposed"] = stats.get("proposed", 0) + 1
+            continue
+        sup = (prev.get("correction_supersessions") or {}).get(cid)
+        if sup:  # coordinator: same finding concurred twice; only the more specific correction is written into the field
+            out["corrections"][cid] = {"decision": "accepted_annotation", "reviewer": reviewer, "review_verdict": verdict,
+                                       "rationale": why + f" | not written into field: superseded by {sup.get('by')} ({sup.get('why')})"}
+            stats["accepted_annotation"] = stats.get("accepted_annotation", 0) + 1
             continue
         val, how = applicability(c, doc)
         if val is not None:

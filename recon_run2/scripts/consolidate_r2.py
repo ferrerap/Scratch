@@ -572,6 +572,21 @@ def main():
         x = cw[-1]
         pending.append((ak, _ck(x["recorded_by"], x["entity_id"], x["identifier_type"], x["identifier_value"], x["evidence"]), x, "crosswalk_id"))
     ids.resolve("crosswalk", "CW2", pending, floor=len(cw))
+    # coordinator crosswalk overrides (two concurring judgments recorded in the rationale); rows are kept, never deleted
+    cwi = {x["crosswalk_id"]: x for x in cw}
+    for ov in decisions.get("crosswalk_overrides") or []:
+        for xid in ov.get("crosswalk_ids", []):
+            x = cwi.get(xid)
+            if x is None:
+                report["warnings"].append(f"crosswalk override for unknown id {xid} ignored")
+                continue
+            x.setdefault("run2_original", {k: x.get(k) for k in ("identifier_type", "status")})
+            if ov.get("action") == "withdraw":
+                x["status"] = "withdrawn_after_review"
+            for k, v in (ov.get("set") or {}).items():
+                if k in ("identifier_type", "status", "notes"):
+                    x[k] = v
+            x["coordinator_override"] = {k: ov.get(k) for k in ("action", "correction_id", "rationale", "decided_at")}
     # corroboration: same (entity, type, value) seen in seed and agent record
     keyc = collections.Counter((x["entity_id"], str(x["identifier_type"]).split(":")[0], str(x["identifier_value"]).upper().replace(" ", "")) for x in cw)
     for x in cw:

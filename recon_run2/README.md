@@ -65,7 +65,7 @@ Run 1 is an immutable baseline. Run 2 reads it in place, keeps a local read-only
    
    Otherwise the correction is recorded as `accepted_annotation`.
 4. Projects are never merged on name, developer, location or capacity alone.
-5. Coordinator decisions in `coordinator_decisions.json` also need two concurring judgments and carry a rationale: `doc_overrides` and `project_overrides` (reattribution, retyping), `relationship_overrides` (for example direction reversal after a reviewer finding plus a structural check), and `type_normalizations` (an agent `document_type` outside the Run 1 vocabulary mapped to a Run 1 term, with the agent value kept in `run2.original_values` and the extension proposed to the owner).
+5. Coordinator decisions in `coordinator_decisions.json` also need two concurring judgments and carry a rationale: `doc_overrides` and `project_overrides` (reattribution, retyping), `relationship_overrides` (for example direction reversal after a reviewer finding plus a structural check), and `type_normalizations` (an agent `document_type` outside the Run 1 vocabulary mapped to a Run 1 term, with the agent value kept in `run2.original_values` and the extension proposed to the owner), and `crosswalk_overrides` (crosswalk rows withdrawn or retyped after a concurring review; rows are kept with status `withdrawn_after_review` and their prior values in `run2_original`). Seed identifier typing is context-aware (`build_seeds.refine_type`): a bare `Q<n>` is a NYISO queue position for New York projects or NYISO text, and `NYISO SA <n>` is a service agreement.
 
 See `scripts/decide_corrections.py`.
 

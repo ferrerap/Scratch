@@ -255,3 +255,13 @@ def test_relationship_correction_never_written_into_document_field():
     assert val is None and "relationship register" in how
     val, how = decide_corrections.applicability({"field": "no_such_field", "proposed_value": "x"}, {"doc_id": "D"})
     assert val is None and "schema" in how
+
+
+def test_seed_type_refinement_nyiso_context():
+    import build_seeds
+    f = build_seeds.refine_type
+    assert f("PRJ-NY-CIDER-SOLAR", "caiso_queue_id", "Q811", "NYISO Q811") == "nyiso_queue_id"
+    assert f("PRJ-CA-X", "caiso_queue_id", "CAISO Q294", "CAISO Q294") == "caiso_queue_id"
+    assert f("PRJ-CA-X", "caiso_queue_id", "Q1313", "TOT811 (Q1313)") == "caiso_queue_id"
+    assert f("PRJ-NY-CIDER-SOLAR", "nyiso_queue_id", "NYISO SA 2773", "NYISO SA 2773") == "service_agreement"
+    assert f("PRJ-NY-X", "nyiso_queue_id", "NYISO Queue 721", "NYISO Queue 721") == "nyiso_queue_id"

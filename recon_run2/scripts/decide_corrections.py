@@ -221,7 +221,8 @@ def main():
            "doc_overrides": {k: v for k, v in (prev.get("doc_overrides") or {}).items() if not v.get("_auto")},
            "project_overrides": prev.get("project_overrides", {}), "deferred_to_owner": prev.get("deferred_to_owner", []),
            "relationship_overrides": [x for x in prev.get("relationship_overrides", []) if not x.get("_auto")],
-           "type_normalizations": prev.get("type_normalizations", {})}
+           "type_normalizations": prev.get("type_normalizations", {}),
+           "crosswalk_overrides": prev.get("crosswalk_overrides", [])}
     stats = {}
     for c in corrections():
         cid, doc = c["correction_id"], docs.get(c.get("doc_id"))

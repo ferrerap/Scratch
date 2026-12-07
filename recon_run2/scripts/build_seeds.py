@@ -35,6 +35,18 @@ RULES = [
 ]
 
 
+def refine_type(entity, t, val, raw):
+    """Context fixes for generic patterns (Run 2 review findings CORR-R2V34-0003/-0005): a bare 'Q<nnn>' is a NYISO
+    queue position when the project is in New York or the text names NYISO; 'NYISO SA <n>' is a service agreement,
+    not a queue position. Only the type changes, so seed ids and values stay the same."""
+    if t == "caiso_queue_id" and not re.search(r"\bCAISO\b", raw, re.I) and (
+            str(entity).startswith("PRJ-NY-") or re.search(r"\bNYISO\b", raw, re.I)):
+        return "nyiso_queue_id"
+    if t == "nyiso_queue_id" and re.search(r"\bS(?:ervice\s+)?A(?:greement)?\.?\s*(?:No\.\s*)?\d{3,5}\b", val, re.I):
+        return "service_agreement"
+    return t
+
+
 def classify(s):
     hits = []
     for t, rx in RULES:
@@ -50,6 +62,7 @@ def main():
     seen = set()
 
     def add(entity, t, val, prov, raw, doc=None):
+        t = refine_type(entity, t, val, raw)
         key = (entity, t, val.upper())
         if key in seen:
             return

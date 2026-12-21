@@ -1,0 +1,29 @@
+topic,study,year,setting,identification,outcome,effect,unit,verification
+access_rent,Blanes i Vidal-Draca-Fons-Rosen,2012,US Senate staff-turned-lobbyists,event: senator exit,lobbying revenue,-24,percent,V1 abstract
+access_rent,Acemoglu et al. (Geithner),2013,US financial firms Nov 2008,event study,cumulative abnormal return day1/day10,6/12,percent,V1 abstract
+access_rent,Chen-Kung,2019,China land 2004-2016,spatial matching,price discount to Politburo-linked firms,55.4-59.9,percent,V1 abstract
+access_rent,Chen-Kung,2019,China post-2012 crackdown,spatial matching,reduction in discount,31.5-42.6,percent,V1 abstract
+money_null,Fowler-Garro-Spenkuch,2020,US corporate PACs,close-election RD,firm value effect upper bound,0.3,percent of firm value,V1 abstract
+money_null,Baumgartner et al.,2009,98 US federal issues,observational,variance in success explained by resources,<5,percent,V1 synopsis
+money_null,Baumgartner et al.,2009,98 US federal issues,observational,lobbying campaigns failing to change policy,60,percent,V1 synopsis
+lobbying,Kang,2016,US energy bills 110th Congress,structural,average return to lobbying spend,>130,percent,V1 abstract
+lobbying,Bertrand-Bombardini-Fisman-Trebbi,2020,US corporate foundations,committee assignment/exit,share of corporate charity politically motivated,6.3,percent,V1 abstract
+regulators,Agarwal-Lucca-Seru-Trebbi,2014,US state-chartered banks,legally fixed supervisor rotation,federal vs state downgrade frequency,~2,ratio,V1 abstract
+audits,Olken,2007,Indonesia 600+ village roads,RCT audit prob 4% to 100%,missing expenditures,-8,percentage points,V1 abstract
+audits,Avis-Ferraz-Finan,2018,Brazil municipalities,random audit lottery,future corruption,-8,percent,V1 abstract
+audits,Avis-Ferraz-Finan,2018,Brazil municipalities,random audit lottery,subsequent legal action,+20,percent,V1 abstract
+audits,Zamboni-Litschig,2018,Brazil,RCT audit risk +20pp,share of audited procurement resources involved in corruption,-10,percentage points,V1 abstract
+accountability,Ferraz-Finan,2011,Brazil mayors,term-limit comparison,misappropriated resources,-27,percent,V1 abstract
+procurement,Bandiera-Prat-Valletti,2009,Italy public bodies,policy experiment (Consip),share of waste that is passive,83,percent,V1 abstract
+procurement,Bandiera-Best-Khan-Prat,2021,Punjab Pakistan 600 officers,RCT autonomy,prices paid,-9,percent,V1 abstract
+procurement,Best-Hjort-Szakonyi,2023,Russia 16m purchases,mover design,price variation due to bureaucrats+organisations,39,percent,V1 abstract
+campaign_finance,Klumpp-Mialon-Williams,2016,US states post Citizens United,DiD,Republican state house win probability,+4,percentage points,V1 abstract
+campaign_finance,Griffith-Noonen,2022,Seattle vouchers,DiD vs WA/CA cities,unique donors,+350,percent,V1 abstract
+campaign_finance,Griffith-Noonen,2022,Seattle vouchers,DiD vs WA/CA cities,total contributions,+53,percent,V1 abstract
+campaign_finance,Griffith-Noonen,2022,Seattle vouchers,DiD vs WA/CA cities,number of candidates,+86,percent,V1 abstract
+campaign_finance,Papich,2024,Seattle vouchers,DiD,voter turnout,+4.9,percentage points,V1 abstract
+institutions,Acemoglu-Naidu-Restrepo-Robinson,2014,country panel,dynamic panel/IV,long-run GDP per capita after democratisation,+20,percent,V1 abstract
+institutions,Albouy,2008,AJR sample,data audit,countries with imputed settler mortality,36 of 64,count,V1 abstract
+privatisation,Independent Water Commission,2025,England & Wales WASCs 1991-2009,descriptive,gearing,4 to 72,percent,V1 full text
+sandbox,Cornelli et al.,2024,UK FCA sandbox,staggered entry,capital raised post-entry,+15,percent,V1 abstract
+transparency,Collin-Hollenbach-Szakonyi,2023,UK property,event/announcement,UK real estate still held via tax-haven companies,44-76,GBP billion,V1 abstract

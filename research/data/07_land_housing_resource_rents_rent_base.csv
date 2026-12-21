@@ -1,0 +1,12 @@
+item,year,value_usd_trillion,gdp_usd_trillion,pct_of_gdp,implied_rent_3pct_usd_tn,implied_rent_5pct_usd_tn,label,source
+"US land, lower 48 + DC, all owners (Larson, BEA WP2015-3)",2009,23.0,14.5,159,0.69,1.15,V1 (value); V1 (GDP figure quoted in Hsieh-Moretti 2019),https://www.bea.gov/sites/default/files/papers/WP2015-3.pdf
+"of which federal government land (Larson)",2009,1.8,14.5,12,0.05,0.09,V1,https://www.bea.gov/sites/default/files/papers/WP2015-3.pdf
+"US land, lower 48 (Larson) pre-crisis peak",2006,26.2,13.8,190,0.79,1.31,V1 (value); M (GDP),https://www.bea.gov/sites/default/files/papers/WP2015-3.pdf
+"US private land, contiguous US (Wentland-Cornwall-Moulton, BEA WP2023-4)",2015,24.1,18.2,132,0.72,1.21,V1 (value); M (GDP),https://www.bea.gov/sites/default/files/papers/BEA-WP2023-4.pdf
+"US private land (Wentland et al.) trough",2011,17.8,15.6,114,0.53,0.89,V1 (value); M (GDP),https://www.bea.gov/sites/default/files/papers/BEA-WP2023-4.pdf
+"US private land (Wentland et al.) peak",2006,27.27,13.8,198,0.82,1.36,V1 (value); M (GDP),https://www.bea.gov/sites/default/files/papers/BEA-WP2023-4.pdf
+"US urban land (Albouy-Ehrlich-Shin 2018): 'more than two times GDP'",2006,,13.8,>200,,,V1 (abstract),https://ideas.repec.org/a/tpr/restat/v100y2018i3p454-466.html
+"Global carbon pricing revenue (World Bank State & Trends 2025)",2024,0.10,,,,,V1 (press release: 'exceeded $100 billion'),https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets
+"FCC spectrum auctions cumulative since 1994 ('over $233.5 billion')",1994-2024,0.2335,,,,,V2 (FCC budget document quoted in search result; fcc.gov returned 403),https://www.fcc.gov/auctions/about-auctions
+"Alaska PFD total disbursed 2024 ($1,702 x 624,489 paid)",2024,0.00106,,,,,V1,https://pfd.alaska.gov/Division-Info/summary-of-dividend-applications-payments
+"Norway GPFG market value NOK 22,014bn (end Q3 2026)",2026,,,,,,V1 (NOK figure; no USD conversion made),https://www.nbim.no/en/the-fund/Market-Value/

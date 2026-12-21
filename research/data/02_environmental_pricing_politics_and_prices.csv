@@ -1,0 +1,18 @@
+item,jurisdiction,date,value,units,note,source_url,label
+Global GHG covered by direct carbon pricing,World,2026 report,29 (just over),percent,World Bank State and Trends 2026 press release,https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions,V1
+Average direct carbon price,World,2026 report,21 (nearly),USD per tCO2e,same,https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions,V1
+Carbon pricing revenue,World,2025,107 (more than),USD billion,same; <$30bn in 2016,https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions,V1
+Share of GHG priced (incl. fuel excise) in 72 countries,OECD+G20 sample,2021,42,percent,OECD Effective Carbon Rates 2023 brochure,https://www.oecd.org/tax/tax-policy/effective-carbon-rates-2023-brochure.pdf,V1
+Share of GHG priced >= EUR 30/t,72 countries,2021,16,percent,same,https://www.oecd.org/tax/tax-policy/effective-carbon-rates-2023-brochure.pdf,V1
+Share of GHG priced > EUR 60/t,72 countries,2021,7,percent,same,https://www.oecd.org/tax/tax-policy/effective-carbon-rates-2023-brochure.pdf,V1
+Social cost of CO2 (Rennert et al.),World,2022,185 (5-95%: 44-413),2020 USD per tCO2,2% near-term discount rate,https://www.nature.com/articles/s41586-022-05224-9,V1
+Social cost of CO2 (EPA 2023) 2020 emissions,US,2023,120 / 190 / 340,2020 USD per tCO2,2.5% / 2.0% / 1.5% discount; from EPA staff deck hosted by Vermont,https://outside.vermont.gov/agency/anr/climatecouncil/Shared%20Documents/SCGHG_VTClimateCouncil_final_20240424.pdf,V2
+Washington I-732 (revenue-neutral carbon tax),Washington,Nov 2016,40.75 yes / 59.25 no,percent,failed,https://ballotpedia.org/Washington_Carbon_Emission_Tax_and_Sales_Tax_Reduction,_Initiative_732_(2016),V2
+Washington I-1631 (carbon fee funding green spending),Washington,Nov 2018,43.44 yes / 56.56 no,percent,failed,https://ballotpedia.org/Washington_Initiative_1631,_Carbon_Emissions_Fee_Measure_(2018),V2
+Washington I-2117 (repeal cap-and-invest),Washington,Nov 2024,38.05 yes / 61.95 no,percent,repeal failed; program survives,https://ballotpedia.org/Washington_I-2117,_Prohibit_Carbon_Tax_Credit_Trading_Initiative_(2024),V2
+Canada federal consumer fuel charge,Canada,1 Apr 2025,removed by regulation; large-emitter pricing retained,event,final rebate from 22 Apr 2025,https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html,V1 (via WebFetch)
+Australia carbon price,Australia,Jul 2012 - Jul 2014,repealed after 2 years,event,,https://ageconsearch.umn.edu/record/249493/files/ccep1411.pdf,V1 (operation dates) / M (repeal)
+EU ETS2 (buildings + road fuels),EU,decided late 2025,start postponed 2027 -> 1 Jan 2028,event,,https://icapcarbonaction.com/en/news/eu-officially-adopts-2040-climate-target-postpones-ets-2-one-year,V2 (search summary)
+Stockholm charge public support,Stockholm,2005 -> 2011+,"from hostile majority to >2/3 support",share,trial then referendum,https://www.transportportal.se/swopec/CTS2014-7.pdf,V1
+NYC congestion pricing net revenue,New York City,2025,550 (over),USD million,official,https://www.governor.ny.gov/news/less-traffic-better-transit-its-first-anniversary-governor-hochul-celebrates-transformational,V1 (official claim)
+Montreal Protocol ODS phase-out,World,2022 assessment,99 (nearly),percent of banned ODS,Kigali avoids 0.3-0.5C by 2100,https://wmo.int/media/press-release/ozone-layer-recovery-track-helping-avoid-global-warming-05degc,V1

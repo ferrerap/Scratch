@@ -1,0 +1,50 @@
+metric,unit,group_or_country,value,year_or_period,source,label
+GDP per hour worked,2015 PPP USD,Nordic avg,72,2019,Mogstad-Salvanes-Torsvik 2025 Table 1 (OECD),V1
+GDP per hour worked,2015 PPP USD,Denmark,74,2019,MST 2025 Table 1,V1
+GDP per hour worked,2015 PPP USD,Norway,83,2019,MST 2025 Table 1,V1
+GDP per hour worked,2015 PPP USD,Sweden,71,2019,MST 2025 Table 1,V1
+GDP per hour worked,2015 PPP USD,Finland,62,2019,MST 2025 Table 1,V1
+GDP per hour worked,2015 PPP USD,United Kingdom,59,2019,MST 2025 Table 1,V1
+GDP per hour worked,2015 PPP USD,United States,72,2019,MST 2025 Table 1,V1
+GDP per hour worked,2015 PPP USD,OECD avg,52,2019,MST 2025 Table 1,V1
+Hours per worker,hours/yr,Nordic avg,1446,2019,MST 2025 Table 1,V1
+Hours per worker,hours/yr,United States,1742,2019,MST 2025 Table 1,V1
+Gini disposable income (18-64),index,Nordic avg,0.27,2019,MST 2025 Table 3,V1
+Gini disposable income (18-64),index,United States,0.39,2019,MST 2025 Table 3,V1
+Gini market income (18-64),index,Nordic avg,0.39,2019,MST 2025 Table 3,V1
+Gini market income (18-64),index,United States,0.47,2019,MST 2025 Table 3,V1
+Variance of log earnings,index,Nordic avg,0.23,PIAAC 2012,MST 2025 Table 3,V1
+Variance of log earnings,index,United States,0.58,PIAAC 2012,MST 2025 Table 3,V1
+Skill premium (log wage per SD numeracy),coef,Denmark/Sweden,0.11,PIAAC,MST 2025 Table 9,V1
+Skill premium (log wage per SD numeracy),coef,United States,0.25,PIAAC,MST 2025 Table 9,V1
+Bottom-50% pretax income growth,% per year,Northern Europe,1.5,1980-2017,Blanchet-Chancel-Gethin Table IV,V1
+Bottom-50% pretax income growth,% per year,Western Europe,0.7,1980-2017,BCG Table IV,V1
+Bottom-50% pretax income growth,% per year,United States,-0.1,1980-2017,BCG Table IV,V1
+Average pretax income growth,% per year,Northern Europe,1.8,1980-2017,BCG Table IV,V1
+Average pretax income growth,% per year,United States,1.4,1980-2017,BCG Table IV,V1
+Bottom-50% average pretax income,EUR PPP,Northern Europe,21600,2017,BCG Table III,V1
+Bottom-50% average pretax income,EUR PPP,United States,12300,2017,BCG Table III,V1
+Net transfer to bottom 50%,% national income,United States,6,2017,BCG text,V1
+Net transfer to bottom 50%,% national income,W+N Europe,4,2017,BCG text,V1
+EU-US GDP per capita gap (PPP),%,EU vs US,34,2023,Draghi report Part A,V1
+Share of gap from productivity,%,EU vs US,70,2023,Draghi report Part A,V1
+Productivity growth excl. main ICT sectors,% per year,United States,0.8,2000-2019,Draghi Part A Box 2,V1
+Productivity growth excl. main ICT sectors,% per year,EU,0.6,2000-2019,Draghi Part A Box 2,V1
+IGE gross income excl transfers,elasticity,Denmark,0.352,,Heckman-Landerso 2016 Table 1,V1
+IGE gross income excl transfers,elasticity,United States,0.312,,Heckman-Landerso 2016 Table 1,V1
+IGE wage earnings,elasticity,Denmark,0.083,,Heckman-Landerso 2016 Table 1,V1
+IGE wage earnings,elasticity,United States,0.289,,Heckman-Landerso 2016 Table 1,V1
+Rank-rank slope,slope,United States,0.341,1980-82 cohorts,Chetty et al 2014,V1
+Rank-rank slope,slope,Denmark,0.180,,Chetty et al 2014,V1
+P(top quintile | bottom quintile parents),%,Charlotte CZ,4.4,,Chetty et al 2014,V1
+P(top quintile | bottom quintile parents),%,San Jose CZ,12.9,,Chetty et al 2014,V1
+Absolute mobility,% earning more than parents,US 1940 cohort,90,,Chetty et al 2017,V1
+Absolute mobility,% earning more than parents,US 1980s cohort,50,,Chetty et al 2017,V1
+Korea HCI: P(revealed comparative advantage),pp,targeted vs non-targeted,10.6,post-1973,Lane 2025,V1
+China TFP growth,% per year,China,3.1,2000-2009,Brandt et al 2022 (PWT 10.0),V1
+China TFP growth,% per year,China,1.1,2010-2019,Brandt et al 2022 (PWT 10.0),V1
+Russia offshore wealth,% national income,Russia,85,2015,Novokmet-Piketty-Zucman 2018,V1
+GDP per capita ratio 2024/1990,ratio (PPP const),Poland,3.52,1990-2024,World Bank WDI via OWID (own calc),V1
+GDP per capita ratio 2024/1990,ratio (PPP const),Russia,1.41,1990-2024,World Bank WDI via OWID (own calc),V1
+Ireland GNI* / GDP,%,Ireland,57.1,2024,CSO Annual National Accounts 2024,V1
+Elasticity of patents to net-of-tax rate (state macro),elasticity,US states,0.6-0.7,20th century,Akcigit et al 2018 WP,V1

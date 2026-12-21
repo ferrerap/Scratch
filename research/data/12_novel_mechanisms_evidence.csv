@@ -1,0 +1,38 @@
+mechanism,tier,metric,value,unit,period,source,url,label
+FCC incentive auction,proven_at_scale,gross forward proceeds,19768437378,USD,2016-17,FCC Public Reporting System,https://auctiondata.fcc.gov/public/projects/1000,V1
+FCC incentive auction,proven_at_scale,clearing cost paid to broadcasters,10054676822,USD,2016-17,FCC Public Reporting System,https://auctiondata.fcc.gov/public/projects/1000,V1
+False Claims Act,proven_at_scale,settlements and judgments,6.8,USD bn,FY2025,US DOJ,https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025,V1
+False Claims Act,proven_at_scale,qui tam suits filed,1297,count,FY2025,US DOJ,https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025,V1
+False Claims Act,proven_at_scale,recoveries from qui tam suits,5.3,USD bn,FY2025,US DOJ,https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025,V1
+False Claims Act,proven_at_scale,cumulative recoveries since 1986,85,USD bn,1986-2025,US DOJ,https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025,V1
+SEC whistleblower,proven_at_scale,awards,255,USD m,FY2024,SEC OWB annual report,https://www.sec.gov/files/fy24-annual-whistleblower-report.pdf,V1
+SEC whistleblower,proven_at_scale,cumulative awards,2.2,USD bn,2011-2024,SEC OWB annual report,https://www.sec.gov/files/fy24-annual-whistleblower-report.pdf,V1
+SEC whistleblower,proven_at_scale,tips received,24980,count,FY2024,SEC OWB annual report,https://www.sec.gov/files/fy24-annual-whistleblower-report.pdf,V1
+SEC whistleblower,proven_at_scale,tips from two individuals,14000,count (over),FY2024,SEC OWB annual report,https://www.sec.gov/files/fy24-annual-whistleblower-report.pdf,V1
+Quadratic funding (Gitcoin),pilot,estimated sybil incidence,6.4,percent of users,GR11 Sep 2021,BlockScience,https://hackmd.io/@bsci-gitcoin/r11-report,V1
+Quadratic funding (Gitcoin),pilot,fraud tax,0.61,percent of matching,GR11 Sep 2021,BlockScience,https://hackmd.io/@bsci-gitcoin/r11-report,V1
+Quadratic funding (Gitcoin),pilot,contributors flagged sybil,16073,of 44886,GR14 Jun 2022,Gitcoin FDD,https://gov.gitcoin.co/t/gr14-governance-brief/11050,V1
+Quadratic funding (Gitcoin),pilot,fraud tax mitigated,25.4,percent (USD 879k),GR14 Jun 2022,Gitcoin FDD,https://gov.gitcoin.co/t/gr14-governance-brief/11050,V1
+RetroPGF 3,pilot,recipients,501,count,2023-24,Optimism,https://www.optimism.io/blog/retropgf-3-learnings-reflections,V1
+RetroPGF 3,pilot,applications excluded,967,count,2023,Optimism,https://www.optimism.io/blog/retropgf-3-learnings-reflections,V1
+RetroPGF 3,pilot,top-1pct vs median reward,6,ratio,2023-24,Optimism,https://www.optimism.io/blog/retropgf-3-learnings-reflections,V1
+Retro Funding S7,pilot,TVL change of funded projects excl. two,-235,USD m,Jan-Jun 2025,Optimism forum,https://gov.optimism.io/t/season-7-retro-funding-early-evidence-on-onchain-builders-impact/10163,V1
+SEED OK,proven_for_asset_holding,mean 529 assets treatment,4373,USD,end 2021,WashU CSD,https://csd.wustl.edu/?p=24709,V1
+SEED OK,proven_for_asset_holding,value of 1000 USD seed,2300,USD (approx),end 2021,WashU CSD,https://csd.wustl.edu/?p=24709,V1
+UK Child Trust Fund,proven_with_take_up_failure,accounts matured,3043000,count,Sep 2020-Apr 2025,HMRC,https://www.gov.uk/government/statistics/annual-savings-statistics-2025/commentary-for-annual-savings-statistics-september-2025,V1
+UK Child Trust Fund,proven_with_take_up_failure,matured accounts unclaimed,758000,count,Apr 2025,HMRC,https://www.gov.uk/government/statistics/annual-savings-statistics-2025/commentary-for-annual-savings-statistics-september-2025,V1
+UK Child Trust Fund,proven_with_take_up_failure,mean value unclaimed matured account,1980,GBP,Apr 2025,HMRC,https://www.gov.uk/government/statistics/annual-savings-statistics-2025/commentary-for-annual-savings-statistics-september-2025,V1
+CT Baby Bonds,early,children enrolled,33000,count (over),Jul 2025,CT Treasurer,https://portal.ct.gov/ott/newsroom/news/news-releases/ct-baby-bonds-turns-two-over-33000-children-now-eligible,V1
+Frontier AMC,pilot,dollars contracted,763,USD m,Dec 2026,Frontier,https://frontierclimate.com/progress,V1
+Frontier AMC,pilot,tonnes contracted,2006198,tCO2,Dec 2026,Frontier,https://frontierclimate.com/progress,V1
+Frontier AMC,pilot,tonnes delivered,98271,tCO2,Dec 2026,Frontier,https://frontierclimate.com/progress,V1
+Swedish wage-earner funds,failed,share of stock exchange value,2.6,percent,end 1991,Westerberg 2022,https://doi.org/10.1017/eso.2022.23,V1
+Swedish wage-earner funds,failed,net worth,20.1,SEK bn,end 1991,Westerberg 2022,https://doi.org/10.1017/eso.2022.23,V1
+Alaska PFD,proven_at_scale,part-time work effect,1.8,percentage points,1982 onward (CPS; end year not verified),Jones & Marinescu 2022,https://doi.org/10.1257/pol.20190299,V1-abstract
+Preston CWB,promising_n1,employment effect,4,percent (95% CI 2.4-5.7),2016-19 vs 2011-15,JECH,https://pmc.ncbi.nlm.nih.gov/articles/PMC12418530,V1
+Pix,proven_at_scale,adult adoption,67,percent,Nov 2020-early 2022,BIS Bulletin 52,https://www.bis.org/publ/bisbull52.htm,V1
+Peru interoperability,counter-example,deposit concentration change,2,percent (approx),2023-,IDB,https://doi.org/10.18235/0013871,V1-abstract
+Prize-linked savings (Mexico RCT),promising,accounts opened,40,percent increase,lottery months,NBER w31529,https://doi.org/10.3386/w31529,V1-abstract
+Catch shares,proven_at_scale,over-exploited stocks: catch shares / fleet quota / effort control,9 / 13 / 41,percent,345 stocks,Melnychuk et al. 2011,https://doi.org/10.1111/j.1467-2979.2011.00429.x,V1-abstract
+Taiwan declared land value,failed_analogue,declared value as share of market,50,percent (approx),1990s,Lam & Tsui 1998,https://www.lincolninst.edu/app/uploads/2024/04/144_lamtsui98.pdf,V1
+Polymarket,proven_for_forecasting,share of markets resolving No,78.6,percent,to Dec 2026,Polymarket,https://polymarket.com/accuracy,V1

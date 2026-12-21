@@ -1,0 +1,247 @@
+N policies: 108 | baseline sample: 95 | restricted: 59 | with CI: 103
+
+Overall:
+ n                       108.000
+median_mvpf               1.180
+p25                       0.744
+p75                      11.827
+share_ge5_or_inf          0.287
+share_inf                 0.167
+share_lt1                 0.435
+share_netcost_neg         0.176
+median_netcost_per_$      0.988
+median_wtp_per_$          1.169
+n_with_ci               103.000
+share_ci_above1           0.194
+share_ci_below1           0.204
+share_ci_lower_ge5        0.078
+share_wide_ci             0.417
+median_age               25.500
+
+== (a) by fine category (all 108) ==
+                      n  median_mvpf    p25    p75  share_ge5_or_inf  share_inf  share_lt1  share_netcost_neg  median_netcost_per_$  median_wtp_per_$  n_with_ci  share_ci_above1  share_ci_below1  share_ci_lower_ge5  share_wide_ci  median_age
+prog_type                                                                                                                                                                                                                                       
+Neighborhoods      3.0          inf  -3.55    inf              0.67       0.67       0.33               0.67                 -2.44             18.40        3.0             0.33             0.00                0.33           0.67       10.46
+Health Child       4.0          inf  10.24    inf              1.00       0.75       0.00               0.75                 -0.64              4.95        4.0             0.25             0.00                0.25           0.75        9.00
+Child Education   10.0        27.75   1.32    inf              0.60       0.40       0.20               0.50                 -0.01              2.43       10.0             0.50             0.00                0.30           0.40        4.00
+College Adult     18.0         8.40  -0.02    inf              0.56       0.28       0.33               0.28                  0.48              4.00       18.0             0.00             0.00                0.00           1.00       25.00
+College Child     22.0         3.24   1.39  22.98              0.32       0.14       0.14               0.14                  1.00              3.38       22.0             0.36             0.00                0.14           0.50       20.00
+Top Taxes          5.0         1.85   1.37  44.27              0.40       0.20       0.00               0.20                  0.54              1.00        5.0             0.40             0.00                0.00           0.20       49.00
+Nutrition          4.0         0.98   0.89   1.38              0.00       0.00       0.50               0.00                  1.00              1.01        4.0             0.25             0.50                0.00           0.25       50.48
+Health Adult       6.0         0.97   0.80   1.16              0.00       0.00       0.50               0.00                  1.24              1.00        3.0             0.33             0.00                0.00           0.00       44.40
+Cash Transfers     7.0         0.92   0.81   1.12              0.00       0.00       0.71               0.00                  1.09              1.00        7.0             0.14             0.43                0.00           0.14       29.92
+Housing Vouchers   3.0         0.91   0.65   1.42              0.00       0.00       0.67               0.00                  1.10              1.00        3.0             0.00             0.67                0.00           0.00       30.70
+Disability Ins.    4.0         0.87   0.74   0.96              0.00       0.00       1.00               0.00                  1.17              1.00        4.0             0.00             1.00                0.00           0.00       48.90
+Supp. Sec. Inc.    2.0         0.75   0.74   0.76              0.00       0.00       1.00               0.00                  1.33              1.00        2.0             0.00             0.50                0.00           0.00       33.00
+Unemp. Ins.       10.0         0.71   0.45   0.84              0.00       0.00       0.90               0.00                  1.65              1.17       10.0             0.00             0.60                0.00           0.00       39.25
+Job Training      10.0         0.52   0.20   0.78              0.00       0.00       0.80               0.00                  0.84              0.44        8.0             0.00             0.38                0.00           0.25       27.00
+
+== by broad group ==
+                       n  median_mvpf   p25    p75  share_ge5_or_inf  share_inf  share_lt1  share_netcost_neg  median_netcost_per_$  median_wtp_per_$  n_with_ci  share_ci_above1  share_ci_below1  share_ci_lower_ge5  share_wide_ci  median_age
+group                                                                                                                                                                                                                                           
+Education          60.0         2.27  0.72  29.46              0.38       0.20       0.32               0.22                  0.83              2.09       58.0             0.22             0.05                0.10           0.60       20.00
+In Kind Transfers  10.0         0.98  0.89   1.42              0.20       0.20       0.50               0.20                  1.00              1.05       10.0             0.20             0.40                0.10           0.30       31.42
+Social Insurance   26.0         0.83  0.74   1.09              0.15       0.12       0.69               0.12                  1.30              1.17       23.0             0.09             0.48                0.04           0.13       41.50
+Taxes              12.0         1.14  0.91   1.85              0.17       0.08       0.42               0.08                  0.88              1.00       12.0             0.25             0.25                0.00           0.17       35.00
+
+== (a) by beneficiary age bin ==
+             n  median_mvpf    p25    p75  share_ge5_or_inf  share_inf  share_lt1  share_netcost_neg  median_netcost_per_$  median_wtp_per_$  n_with_ci  share_ci_above1  share_ci_below1  share_ci_lower_ge5  share_wide_ci  median_age
+age_bin                                                                                                                                                                                                                                
+0-5       7.0        43.61   2.41    inf              0.71       0.43       0.14               0.43                  0.08              2.62        7.0             0.71             0.00                0.43           0.29        4.00
+6-17      9.0          inf  10.24    inf              0.78       0.67       0.11               0.78                 -1.03              4.15        9.0             0.22             0.00                0.22           0.67        9.00
+18-24    36.0         3.24   0.84  29.46              0.39       0.19       0.25               0.19                  0.92              4.09       36.0             0.22             0.08                0.08           0.56       20.00
+25-44    34.0         0.90   0.68   1.16              0.06       0.00       0.62               0.00                  1.14              1.12       29.0             0.10             0.38                0.00           0.21       33.80
+45-64    18.0         0.78  -0.02   1.37              0.17       0.11       0.67               0.11                  1.14              1.00       18.0             0.11             0.28                0.00           0.50       50.35
+65+       4.0         0.90   0.40   1.63              0.00       0.00       0.75               0.00                  1.11              0.96        4.0             0.00             0.50                0.00           0.00       72.09
+
+== authors' own category averages (group_average==1 rows) ==
+        prog_type  age_benef  mvpf  mvpf_l  mvpf_u  c_on_pc  w_on_pc  mvpf_pbc  mvpf_rob_d7  mvpf_rob_d10
+  Cash Transfers      31.08  0.74    0.36    1.47     1.16     0.86      0.76         0.82          0.86
+ Child Education       5.38   inf   17.83     inf    -0.21     4.82  99999.00         2.63          0.89
+   College Child      19.93   inf    4.18     inf    -0.36     8.79  99999.00         6.10          2.81
+ Disability Ins.      49.47  0.85    0.82    0.88     1.18     1.00      0.85         0.85          0.85
+    Health Adult      64.89  0.89    0.56    1.57     1.67     1.49      1.11         0.89          0.89
+    Health Child       7.25   inf   24.82     inf    -0.78     6.10  99999.00         6.66          2.57
+    Job Training      22.13  0.44  -19.57    0.91     0.83     0.36      0.37         0.41          0.39
+ Supp. Sec. Inc.      33.00  0.75    0.64    0.85     1.33     1.00      0.75         0.75          0.75
+       Top Taxes      49.00  3.03    1.35     inf     0.33     1.00      2.31         3.03          3.03
+     Unemp. Ins.      38.15  0.61    0.53    0.74     1.95     1.20      0.70         0.61          0.61
+   College Adult      38.50 -5.59    -inf     inf     0.48    -2.68     -7.90         5.50           inf
+Housing Vouchers      30.66  0.77    0.74    0.81     1.19     0.91      0.77         0.77          0.77
+
+== (b) median MVPF by category under alternative samples/assumptions ==
+ spec              all108  baseline95  restricted59  drop_wide_ci  ci_only  pubbias_corrected  disc7  disc10  disc1  tax10  tax30  rct_only  post1990
+prog_type                                                                                                                                           
+Cash Transfers      0.92        0.92          0.92          0.96     0.92               0.93   0.92    0.92   0.96   0.96   0.91      0.49      0.92
+Child Education    27.75         inf           inf           inf    27.75              23.81   0.97    0.43    inf  11.13    inf      7.15      2.41
+College Adult       8.40        8.40           NaN           NaN     8.40               2.23   2.10    1.18    inf   5.39    inf       NaN     10.05
+College Child       3.24        4.00           inf          7.42     3.24               3.04   1.22    1.05   7.43   2.70   4.28      1.86      2.49
+Disability Ins.     0.87        0.87          0.87          0.87     0.87               0.87   0.87    0.87   0.87   0.88   0.85      0.96      0.87
+Health Adult        0.97        0.97          0.97          1.16     1.16               0.97   0.97    0.97   0.97   0.97   0.97      0.97      0.85
+Health Child         inf         inf           inf           inf      inf                inf   8.51    2.50    inf    inf    inf       inf       inf
+Housing Vouchers    0.91        0.78           NaN          0.91     0.91               0.91   0.91    0.91   0.91   0.90   0.89      0.91      0.91
+Job Training        0.52        0.52          0.52          0.31     0.51               0.44   0.52    0.51   0.53   0.53   0.47      0.52      0.43
+Neighborhoods        inf         inf           inf           inf      inf                inf   4.86    1.06    inf    inf    inf       inf       inf
+Nutrition           0.98        0.92          0.92          0.92     0.98               1.13   0.90    0.90   1.34   1.00   0.90      0.90      0.90
+Supp. Sec. Inc.     0.75        0.75          0.75          0.75     0.75               0.75   0.75    0.75   0.75   0.74   0.68      0.75      0.75
+Top Taxes           1.85        1.85          1.85          1.61     1.85               1.77   1.85    1.85   1.85    NaN    NaN       NaN      1.37
+Unemp. Ins.         0.71        0.71          0.71          0.71     0.71               0.78   0.71    0.71   0.71   0.71   0.71       NaN      0.68
+
+   n per cell:
+ spec              all108  baseline95  restricted59  drop_wide_ci  ci_only  pubbias_corrected  disc7  disc10  disc1  tax10  tax30  rct_only  post1990
+prog_type                                                                                                                                           
+Cash Transfers         7           7             7             6        7                  7      7       7      7      7      7         2         5
+Child Education       10           4             4             6       10                 10      9       9      9      9      9         4         3
+College Adult         18          18             0             0       18                 18     18      18     18     18     18         0        17
+College Child         22          19             4            11       22                 22     22      22     22     22     22        13        21
+Disability Ins.        4           4             4             4        4                  4      4       4      4      4      4         1         4
+Health Adult           6           6             6             3        3                  6      6       6      6      6      6         4         5
+Health Child           4           4             3             1        4                  4      4       4      4      4      4         1         1
+Housing Vouchers       3           2             0             3        3                  3      3       3      3      3      3         3         3
+Job Training          10          10            10             6        8                 10     10      10     10     10     10        10         3
+Neighborhoods          3           1             1             1        3                  3      3       3      3      3      3         3         3
+Nutrition              4           3             3             3        4                  4      4       4      4      4      4         2         2
+Supp. Sec. Inc.        2           2             2             2        2                  2      2       2      2      2      2         2         2
+Top Taxes              5           5             5             4        5                  5      5       5      5      0      0         0         3
+Unemp. Ins.           10          10            10            10       10                 10     10      10     10     10     10         0         5
+
+== child-targeted vs adult-targeted categories ==
+              spec                                                    group  n  median  share_ge5_or_inf  share_inf  share_lt1
+           all108 child-targeted (Child Educ, Health Child, College Child) 36   4.446             0.472      0.278      0.139
+           all108                               adult-targeted (all other) 72   0.909             0.194      0.111      0.583
+       baseline95 child-targeted (Child Educ, Health Child, College Child) 27  10.236             0.556      0.296      0.111
+       baseline95                               adult-targeted (all other) 68   0.900             0.191      0.103      0.603
+     restricted59 child-targeted (Child Educ, Health Child, College Child) 11     inf             0.909      0.636      0.091
+     restricted59                               adult-targeted (all other) 48   0.841             0.062      0.042      0.688
+     drop_wide_ci child-targeted (Child Educ, Health Child, College Child) 18  33.295             0.611      0.389      0.167
+     drop_wide_ci                               adult-targeted (all other) 42   0.889             0.048      0.024      0.690
+          ci_only child-targeted (Child Educ, Health Child, College Child) 36   4.446             0.472      0.278      0.139
+          ci_only                               adult-targeted (all other) 67   0.920             0.209      0.119      0.567
+pubbias_corrected child-targeted (Child Educ, Health Child, College Child) 36   3.786             0.389      0.250      0.222
+pubbias_corrected                               adult-targeted (all other) 72   0.889             0.167      0.111      0.597
+            disc7 child-targeted (Child Educ, Health Child, College Child) 35   1.308             0.257      0.086      0.229
+            disc7                               adult-targeted (all other) 72   0.889             0.111      0.083      0.597
+           disc10 child-targeted (Child Educ, Health Child, College Child) 35   1.013             0.114      0.086      0.486
+           disc10                               adult-targeted (all other) 72   0.889             0.097      0.056      0.611
+            disc1 child-targeted (Child Educ, Health Child, College Child) 35  10.777             0.629      0.429      0.086
+            disc1                               adult-targeted (all other) 72   0.914             0.208      0.167      0.583
+            tax10 child-targeted (Child Educ, Health Child, College Child) 35   3.599             0.429      0.229      0.143
+            tax10                               adult-targeted (all other) 67   0.893             0.179      0.090      0.612
+            tax30 child-targeted (Child Educ, Health Child, College Child) 35   7.534             0.571      0.400      0.143
+            tax30                               adult-targeted (all other) 67   0.858             0.179      0.164      0.642
+         rct_only child-targeted (Child Educ, Health Child, College Child) 18   2.263             0.389      0.222      0.222
+         rct_only                               adult-targeted (all other) 27   0.800             0.074      0.074      0.741
+         post1990 child-targeted (Child Educ, Health Child, College Child) 25   2.490             0.360      0.200      0.160
+         post1990                               adult-targeted (all other) 52   0.909             0.231      0.135      0.615/home/user/Scratch/research/code/Q2_mvpf_hsk2020.py:229: RuntimeWarning: All-NaN axis encountered
+  r["loo_min"], r["loo_max"] = np.nanmin(loo), np.nanmax(loo)
+
+
+== CI anatomy by category (policies with CI) ==
+                   n_ci  n_wide  n_ci_above1  n_ci_below1  n_ci_lower_inf
+prog_type                                                               
+Cash Transfers       7       1            1            3               0
+Child Education     10       4            5            0               2
+College Adult       18      18            0            0               0
+College Child       22      11            8            0               2
+Disability Ins.      4       0            0            4               0
+Health Adult         3       0            1            0               0
+Health Child         4       3            1            0               1
+Housing Vouchers     3       0            0            2               0
+Job Training         8       2            0            3               0
+Neighborhoods        3       2            1            0               1
+Nutrition            4       1            1            2               0
+Supp. Sec. Inc.      2       0            0            1               0
+Top Taxes            5       1            2            0               0
+Unemp. Ins.         10       0            0            6               0
+
+Policies whose 95% CI lower bound is itself infinite (robust 'pays for itself'): ['cpc_preschool', 'fiu', 'k12_spend', 'mc_preg_women', 'mto_young', 'texas_pell']
+Policies with CI lower bound >= 5: ['cal_grant_gpa', 'cpc_preschool', 'fiu', 'head_start', 'k12_spend', 'mc_preg_women', 'mto_young', 'texas_pell']
+Point-estimate MVPF>=5/inf but CI includes values < 1: 18 of 31
+
+Spearman rho(age, MVPF rank), all 108: -0.474 (p=2.1e-07)
+  baseline95: rho=-0.459 p=3e-06 n=95
+  restricted59: rho=-0.137 p=0.3 n=59
+  drop_wide_ci: rho=-0.278 p=0.032 n=60
+  excl College Adult: rho=-0.397 p=0.00011 n=90
+LPM ge5 ~ age/10: b=-0.118 (se 0.022), const=0.638, n=108
+LPM lt1 ~ age/10: b=0.126 (se 0.026), const=0.061, n=108
+LPM net_cost_neg ~ age/10: b=-0.082 (se 0.022), const=0.420, n=108
+LPM ge5 ~ age + rct + year + log income:
+              Coef.  Std.Err.      z  P>|z|  [0.025  0.975]
+const       -0.095     0.504 -0.188  0.851  -1.083   0.893
+age_decades -0.145     0.023 -6.287  0.000  -0.191  -0.100
+rct         -0.163     0.089 -1.837  0.066  -0.336   0.011
+year         0.023     0.029  0.800  0.424  -0.034   0.080
+log_inc      0.084     0.048  1.740  0.082  -0.011   0.179
+
+MVPF by research design (RCT/lottery/RD = y):
+           n  median_mvpf  share_ge5_or_inf  share_lt1  share_wide_ci
+rct                                                                 
+False  63.0        1.376             0.349      0.365          0.476
+True   45.0        0.961             0.200      0.533          0.325
+
+Within child-targeted categories, by design:
+                           n  median_mvpf  share_ge5_or_inf  share_lt1
+prog_type       rct                                                  
+Child Education False   6.0          inf             0.667      0.167
+                True    4.0        7.148             0.500      0.250
+College Child   False   9.0        4.004             0.333      0.000
+                True   13.0        1.855             0.308      0.231
+Health Child    False   3.0          inf             1.000      0.000
+                True    1.0          inf             1.000      0.000
+
+Fiscal offset (1 - net cost/programme cost), median by category:
+ prog_type
+Neighborhoods       3.44
+Health Child        1.64
+Child Education     1.01
+College Adult       0.52
+Top Taxes           0.46
+Job Training        0.16
+College Child       0.00
+Nutrition           0.00
+Cash Transfers     -0.09
+Housing Vouchers   -0.10
+Disability Ins.    -0.17
+Health Adult       -0.24
+Supp. Sec. Inc.    -0.33
+Unemp. Ins.        -0.65
+
+== publication-bias-corrected point estimates: counts of infinite / >=5 ==
+                    n  inf_base  inf_pbc  ge5_base  ge5_pbc
+prog_type                                                 
+Cash Transfers     7         0        0         0        0
+Child Education   10         4        4         6        5
+College Adult     18         5        5        10        8
+College Child     22         3        3         7        7
+Disability Ins.    4         0        0         0        0
+Health Adult       6         0        0         0        0
+Health Child       4         3        2         4        2
+Housing Vouchers   3         0        0         0        0
+Job Training      10         0        0         0        0
+Neighborhoods      3         2        2         2        2
+Nutrition          4         0        0         0        0
+Supp. Sec. Inc.    2         0        0         0        0
+Top Taxes          5         1        1         2        2
+Unemp. Ins.       10         0        0         0        0
+Totals: {'n': 108, 'inf_base': 18, 'inf_pbc': 17, 'ge5_base': 31, 'ge5_pbc': 26}
+
+wrote outputs to /home/user/Scratch/research/data/
+
+== pooled category MVPF (baseline sample), leave-one-out, drop-wide-CI, discount-rate variants ==
+                    n  mean_wtp  mean_netcost  pooled_mvpf  loo_min  loo_max loo_min_dropped  n_not_wide  pooled_drop_wide_ci  pooled_rob_d5  mean_netcost_rob_d5  pooled_rob_d7  mean_netcost_rob_d7  pooled_rob_d10  mean_netcost_rob_d10  n_rct  pooled_rct_only
+prog_type                                                                                                                                                                                                                                                         
+Neighborhoods      1     18.40         -2.44          inf      NaN      NaN                           0                  NaN            inf                -0.13           4.86                 0.93            1.06                  1.55      1              inf
+Health Child       4      6.10         -0.78          inf      inf      inf           mc_83           1                  inf            inf                -0.02           6.66                 0.34            2.57                  0.58      1              inf
+College Child     19      8.73         -0.33          inf     7.18      inf      texas_pell          10                  inf          17.25                 0.34           5.76                 0.73            2.68                  1.05     10              inf
+Child Education    4      4.82         -0.21          inf    54.13      inf       k12_spend           3                  inf           9.85                 0.29           2.63                 0.59            0.89                  0.80      2            20.27
+Top Taxes          5      1.00          0.33         3.03     1.85     5.10        erta81_s           4                 1.85           3.03                 0.33           3.03                 0.33            3.03                  0.33      0              NaN
+College Adult     18      2.33          0.49         4.75     1.78    21.35       aotc_s_lk           0                  NaN           2.70                 0.63           1.88                 0.71            1.34                  0.77      0              NaN
+Job Training      10      0.43          0.83         0.51     0.42     0.61      jtpa_adult           6                 0.43           0.50                 0.83           0.49                 0.83            0.48                  0.84     10             0.51
+Nutrition          3      0.97          1.02         0.95     0.90     0.98      snap_intro           2                 0.90           0.86                 1.04           0.82                 1.04            0.79                  1.05      2             0.90
+Cash Transfers     7      0.86          1.16         0.74     0.69     0.98         eitc_86           6                 0.98           0.79                 1.12           0.82                 1.09            0.86                  1.07      2             0.33
+Disability Ins.    4      1.00          1.18         0.85     0.82     0.89   di_benefit_rk           4                 0.85           0.85                 1.18           0.85                 1.18            0.85                  1.18      1             0.96
+Housing Vouchers   2      0.91          1.19         0.77     0.65     0.91   hous_vou_afdc           2                 0.77           0.77                 1.19           0.77                 1.19            0.77                  1.19      2             0.77
+Supp. Sec. Inc.    2      1.00          1.33         0.75     0.74     0.76      ssi_review           2                 0.75           0.75                 1.33           0.75                 1.33            0.75                  1.33      2             0.75
+Health Adult       6      1.24          1.39         0.89     0.77     1.11  medicare_intro           3                 0.89           0.89                 1.39           0.89                 1.39            0.89                  1.39      4             0.97
+Unemp. Ins.       10      1.20          1.95         0.61     0.59     0.65      ui_b_solon          10                 0.61           0.61                 1.95           0.61                 1.95            0.61                  1.95      0              NaN

@@ -1,0 +1,40 @@
+instrument,key_study,sample_period,identification,headline_effect,verification,main_weakness
+Private vs social return (firm R&D),Bloom-Schankerman-Van Reenen 2013 (CEP DP675),US Compustat firms 1981-2001,Tech vs product-market distance; R&D tax-credit IV,Gross social return 55% vs private 20.7% (gap 34.3pp),V1 full text,Listed firms only; smaller firms generate lower social returns
+Private vs social return (update),Lucking-Bloom-Van Reenen 2018 (NBER w24622),US firms to 2015,Same as BSV,Social/private ratio rose from ~3 to ~4,V1 abstract,Same
+Economy-wide social return,Jones-Summers 2020,US aggregate,Accounting calculation (not causal),Baseline $13.3 per $1; $4.9 with 20y lag; conservative ~$5,V1 full text,Attributes all productivity growth to innovation spending; average not marginal
+Innovator appropriation,Nordhaus 2004,US non-farm business 1948-2001,Calibrated accounting,Innovators capture ~2.2% of surplus ('minuscule fraction' in abstract),Abstract V1; 2.2% figure search-snippet only,Model-dependent; excludes rents captured as wages
+Ideas harder to find,Bloom-Jones-Van Reenen-Webb 2020,US 1930s-2014 + case studies,Descriptive accounting,Aggregate research productivity -5.1%/yr (factor 41); Moore's law needs 18x researchers,V1 full text,Assumes constant exponential growth = constant idea output; stock-flow critique (Alston-Pardey)
+R&D tax credit,Dechezlepretre et al. 2016 (NBER w22405),UK firms 2006-11,RDD at SME asset threshold,R&D tax-price elasticity ~2.6; aggregate R&D ~10% lower without scheme,V1 abstract,Local to small financially constrained firms
+R&D tax credit (gaming),Chen-Liu-Suarez Serrato-Xu 2018,China admin tax data,Notch bunching + structural,24.2% of reported R&D is relabeling,V1 abstract,China-specific notch design
+R&D tax credit (consensus),Bloom-Van Reenen-Williams 2019 JEP,Review,Review,10% lower R&D tax price -> >=10% more R&D long run; evidence quality High,V1 full text,GE wage effects (Goolsbee: estimates 30-50% too high)
+Direct grants (small firms),Howell 2017 AER,DOE SBIR ranked applicants,RDD on rank,Phase I roughly doubles P(VC); Phase II no measurable effect,V1 abstract; Phase II via secondary,One agency; energy startups
+Direct grants (spillovers),Myers-Lanahan 2022 AER,DOE SBIR,State match policy variation,3 additional patents by others per grantee patent; 60% within US,V1 abstract,Patents as outcome
+Public basic research,Azoulay et al. 2015 (NBER w20889),NIH 1980-2005,Peer-review funding rule rigidities,$10M NIH -> 2.3 net private patents,V1 abstract,Patent counts; value uncertain
+Public R&D (macro),Fieldhouse-Mertens 2023,US postwar appropriations,Narrative shocks + local projections,Nondefense gov R&D implied returns 150-300%; ~1/4 of TFP growth,V1 abstract,Macro time series; few shocks; defense R&D differs
+Public R&D (mission),Kantor-Whalley 2023,US space race,US-Soviet rivalry windfall,Only modest economic effects of NASA R&D,V1 abstract,Local/sector outcomes
+Defense R&D crowd-in,Moretti-Steinwender-Van Reenen 2019,OECD industries + French firms,Predicted defense R&D IV,10% more gov R&D -> 5-6% more private R&D,V1 abstract,Defense-specific
+Grant design (people not projects),Azoulay-Graff Zivin-Manso 2009,HHMI vs NIH investigators,Propensity weighting + DiD,HHMI produce high-impact papers at much higher rate,V1 abstract,Selection on unobservables
+NIH grant marginal effect,Jacob-Lefgren 2007,NIH applicants 1980-2000,RDD,R01 -> ~1 extra publication in 5 years (+7%),V1 abstract,Losers get other funding (displacement)
+Advance market commitment,Kremer-Levin-Snyder 2020,Pneumococcal AMC $1.5bn,Descriptive,3 vaccines; >150M children immunized; est. 700k lives saved,V1 abstract,No counterfactual; attribution
+AMC (independent evaluation),Gavi 2nd outcomes & impact evaluation,PCV AMC pilot,Comparison with other Gavi vaccines,No evidence AMC accelerated new product R&D; did scale supply; early shortages,V1 Gavi summary page,Commissioned by Gavi
+Capacity pull (pandemic),Castillo et al. 2021 Science (preprint),COVID-19,Simulation,3bn courses capacity worth $17.4tn = $5800/course vs prices $6-40/course,V1 full text preprint,Model-based
+Patents: follow-on (genome),Williams 2010/2013,Celera vs HGP genes,Timing of re-sequencing,Celera IP reduced follow-on research/products 20-30%,V1 abstract,Contract IP not patents
+Patents: follow-on (gene patents),Sampat-Williams 2015/2019,USPTO gene applications,Examiner leniency + rejected applications,No quantitatively important effect on follow-on,V1 abstract,Genes only
+Patents: follow-on (courts),Galasso-Schankerman 2014/2015,Federal Circuit invalidations,Random judge assignment,Invalidation -> +50% citations; in computers/electronics/med instruments not drugs/chemicals,V1 abstract,Litigated patents only
+Compulsory licensing,Moser-Voena 2012 AER,US chemicals post-WWI,DiD (TWEA),Domestic invention +20%,V1 abstract,Wartime; one-off
+Compulsory licensing,Watzinger et al. (Bell Labs 1956),Bell patents,DiD,Citations +7% (WP version); patenting in affected subclasses +17%,V1 abstract (WP),Single firm
+Patent value to startups,Farre-Mensa-Hegde-Ljungqvist 2019 JF,US first-time applicants 2001+,Examiner leniency,Patent grant -> +55% employment growth; +80% sales growth at 5 years,V1 abstract,Private value; may be business stealing
+Stronger patents,Sakakibara-Branstetter 2001,307 Japanese firms; 1988 reform,Before/after,No increase in R&D or innovative output,V1 abstract,One reform
+Patents in poor countries,Kyle-McGahan 2012 REStat,Countries x diseases around TRIPS,Timing x disease burden,Patents in developing countries not followed by more R&D on their diseases,V1 abstract,Association
+Patent trolls,Cohen-Gurun-Kominers 2019 MS,US NPE suits,Cash shocks unrelated to infringement,1 SD more cash roughly doubles P(targeted); targets cut innovation after settling,V1 abstract,Selection of targets
+Patent trolls (two-sided),Abrams-Akcigit-Oz-Pearce 2019,Proprietary NPE data,Model + descriptive,NPEs encourage upstream but discourage downstream innovation; net ambiguous,V1 abstract,Data from large NPEs
+Evergreening,Feldman 2018 JLB,All US drugs 2005-2015,Descriptive count,78% of drugs associated with new patents were existing drugs,V1 abstract,Counts not welfare; definition disputed
+Short-horizon bias,Budish-Roin-Williams 2015,US cancer trials 1973-2011,Survival time vs R&D; surrogate endpoints,"890,000 life-years lost per 2003 cohort; $89bn (95% CI $7bn-$172bn)",V1 full text (conference draft),Authors: 'rough at best'
+Missing novelty,Krieger-Li-Papanikolaou 2018,US pharma firms,Medicare Part D net-worth shock,Cash windfall -> more novel candidates (risk aversion),V1 abstract,Indirect
+Market size -> innovation,Dubois et al. 2015 RAND,Global pharma,IV,Elasticity 0.23; $2.5bn revenue per new chemical entity,V1 abstract,Average not marginal quality
+Neglected diseases,Pedrique et al. 2013 Lancet GH,New products 2000-2011,Systematic count,37 of 850 (4%) products; 4 of 336 NCEs (1%) for neglected diseases,V1 abstract,Descriptive
+Priority review vouchers,GAO-20-251,US PRV programs,Literature review + interviews,Few studies; little or no effect on drug development,V1 via WebFetch summary of GAO page,Few studies
+Antibiotics,Wells-Nguyen-Harbarth 2024,Achaogen/plazomicin,Financial case study,Every SME sponsor of FDA-approved antibacterial since 2010 went bankrupt or exited at a loss (citing Outterson 2021),V1 full text,Case study
+Prizes,Brunt-Lerner-Nicholas 2012,RASE prizes 1839-1939,Rotation-scheme variation,Large entry effects; patents up; medals > money,V1 abstract,19th-century agriculture
+Lost Einsteins,Bell et al. 2017/2019,1.2M US inventors linked to tax data,Descriptive + movers design,Top-1% children 10x as likely to invent as below-median; exposure is causal,V1 abstract,Patents as invention; intervention evidence thin
+Open vs conventional procurement,Howell-Rathje-Van Reenen-Wong 2021,US Air Force SBIR,RDD on rank,Open topics raise innovation & adoption; conventional has no positive effect,V1 abstract,One service

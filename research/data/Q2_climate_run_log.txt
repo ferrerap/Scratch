@@ -1,0 +1,116 @@
+policies: 100 | with MVPF at SCC193: 96 | baseline US sample (not extended/international/regulation): 61
+broad_category
+Subsidies               40
+Revenue Raisers         31
+International           14
+Marketing and Nudges    11
+Regulation               4
+
+== (c) by broad category, SCC $193, all policies with an MVPF ==
+                         n  median    min     max  share_ge5  share_gt1  share_lt1
+broad_category                                                                    
+International         14.0    4.80  -2.28  323.45       0.50       0.64       0.36
+Marketing and Nudges  11.0    1.60   0.28    7.02       0.09       0.82       0.18
+Regulation             0.0     NaN    NaN     NaN        NaN        NaN        NaN
+Revenue Raisers       31.0    0.65 -29.29    3.05       0.00       0.10       0.90
+Subsidies             40.0    1.37   0.86    9.15       0.20       0.88       0.12
+
+== baseline US sample only ==
+                         n  median   min   max  share_ge5  share_gt1  share_lt1
+broad_category                                                                 
+Marketing and Nudges  10.0    1.37  0.28  3.01       0.00       0.80       0.20
+Revenue Raisers       19.0    0.67 -0.67  0.95       0.00       0.00       1.00
+Subsidies             32.0    1.25  0.86  7.55       0.09       0.84       0.16
+
+== baseline US sample by policy group ==
+                                                  n  median   min   max  share_ge5  share_gt1  share_lt1
+broad_category       group_label                                                                       
+Marketing and Nudges Home Energy Reports       4.0    2.07  0.45  3.01       0.00       0.75       0.25
+                     Other Nudges              6.0    1.10  0.28  2.12       0.00       0.83       0.17
+Revenue Raisers      Cap and Trade             2.0    0.14 -0.67  0.94       0.00       0.00       1.00
+                     Gasoline Taxes           12.0    0.64  0.44  0.95       0.00       0.00       1.00
+                     Other Fuel Taxes          2.0    0.80  0.75  0.84       0.00       0.00       1.00
+                     Other Revenue Raisers     3.0    0.72  0.46  0.78       0.00       0.00       1.00
+Subsidies            Appliance Rebates         8.0    1.09  0.96  1.41       0.00       0.88       0.12
+                     Electric Vehicles         3.0    1.47  1.30  1.56       0.00       1.00       0.00
+                     Hybrid Vehicles           3.0    1.01  1.00  1.03       0.00       1.00       0.00
+                     Other Subsidies           2.0    2.49  2.41  2.57       0.00       1.00       0.00
+                     Residential Solar         5.0    3.82  1.63  5.06       0.20       1.00       0.00
+                     Vehicle Retirement        3.0    1.04  1.03  1.07       0.00       1.00       0.00
+                     Weatherization            5.0    0.92  0.86  1.21       0.00       0.20       0.80
+                     Wind Production Credits   3.0    5.30  4.63  7.55       0.67       1.00       0.00
+
+== median MVPF by group under alternative assumptions (baseline US sample) ==
+                                               mvpf_scc76  mvpf_scc193  mvpf_scc337  mvpf_no_lbd  mvpf_incontext  mvpf_noprofits  mvpf_us_only  mvpf_us_present_only   n  median_RoW_share_of_WTP  us_only_is_exact
+broad_category       group_label                                                                                                                                                                                  
+Marketing and Nudges Home Energy Reports            1.24         2.07         3.14         2.07            2.36            2.33          0.45                  0.09   4                     0.84              True
+                     Other Nudges                   0.81         1.10         1.82         1.10            0.67            1.54          0.39                  0.15   6                     0.80              True
+Revenue Raisers      Cap and Trade                  0.36         0.14        -0.14         0.14            0.20            0.14          0.46                  0.51   2                     0.41              True
+                     Gasoline Taxes                 0.80         0.64         0.43         0.64            0.84            0.56          0.87                  0.91  12                    -0.37              True
+                     Other Fuel Taxes               0.91         0.80         0.65         0.80            0.92            0.77          0.96                  0.99   2                    -0.22              True
+                     Other Revenue Raisers          0.80         0.72         0.53         0.72            0.76            0.86          0.81                  0.82   3                    -0.17              True
+Subsidies            Appliance Rebates              0.99         1.09         1.28         1.09            1.08            1.11          0.93                  0.91   8                     0.21              True
+                     Electric Vehicles              1.36         1.47         1.63         0.96            0.87            1.54          0.61                  0.56   3                     0.37             False
+                     Hybrid Vehicles                1.00         1.01         1.02         1.00            0.77            1.01          0.97                  0.97   3                     0.03             False
+                     Other Subsidies                1.71         2.49         3.48         2.49            1.70            2.65          1.38                  1.21   2                     0.44              True
+                     Residential Solar              2.89         3.82         5.54         1.31            1.87            4.23          0.50                  0.37   5                     0.63             False
+                     Vehicle Retirement             0.92         1.04         1.19         1.04            1.02            1.10          0.87                  0.84   3                     0.17              True
+                     Weatherization                 0.79         0.92         1.11         0.92            0.96            1.02          0.76                  0.74   5                     0.24              True
+                     Wind Production Credits        3.20         5.30         8.43         3.71            6.43            5.30          1.27                  0.85   3                     0.66             False
+
+== by broad category ==
+                       mvpf_scc76  mvpf_scc193  mvpf_scc337  mvpf_no_lbd  mvpf_incontext  mvpf_noprofits  mvpf_us_only  mvpf_us_present_only   n
+broad_category                                                                                                                                 
+Marketing and Nudges        0.82         1.37         2.07         1.37            0.98            1.76          0.41                  0.13  10
+Revenue Raisers             0.81         0.67         0.49         0.67            0.83            0.62          0.88                  0.91  19
+Subsidies                   1.01         1.25         1.47         1.06            1.03            1.32          0.86                  0.79  32
+Subsidies mvpf_scc76: n=32 share>1=0.50 share>=2=0.22 share>=5=0.00
+Subsidies mvpf_scc193: n=32 share>1=0.84 share>=2=0.28 share>=5=0.09
+Subsidies mvpf_scc337: n=32 share>1=0.91 share>=2=0.34 share>=5=0.19
+Subsidies mvpf_no_lbd: n=32 share>1=0.66 share>=2=0.16 share>=5=0.00
+Subsidies mvpf_incontext: n=32 share>1=0.56 share>=2=0.25 share>=5=0.09
+Subsidies mvpf_noprofits: n=32 share>1=0.94 share>=2=0.31 share>=5=0.12
+Subsidies mvpf_us_only: n=32 share>1=0.22 share>=2=0.00 share>=5=0.00
+Subsidies mvpf_us_present_only: n=32 share>1=0.06 share>=2=0.00 share>=5=0.00
+
+Revenue raisers (MVPF of the tax *cut*; <1 means raising $1 costs society <$1):
+                       mvpf_scc76  mvpf_scc193  mvpf_scc337  mvpf_us_only
+group_label                                                              
+Cap and Trade                0.15        -0.49        -1.26         -0.13
+Gasoline Taxes               0.79         0.61         0.39          0.87
+Other Fuel Taxes             0.99         0.97         0.94          1.02
+Other Revenue Raisers        0.80         0.72         0.53          0.81
+gas taxes n: 18 range at SCC193: 0.44 0.95
+
+Nudges:
+       program_label_short         group_label  mvpf_scc76  mvpf_scc193  mvpf_scc337  mvpf_no_lbd  mvpf_us_only
+            HER (17 RCTs) Home Energy Reports        1.34         3.01         5.22         3.01          0.49
+  Opower Elec. (166 RCTs) Home Energy Reports        1.14         2.55         4.39         2.55          0.41
+                      PER Home Energy Reports        1.37         1.60         1.89         1.60          1.28
+Opower Nat. Gas (52 RCTs) Home Energy Reports       -0.03         0.45         1.06         0.45         -0.24
+              Audit Nudge        Other Nudges        0.94         2.12         3.63         2.12          0.41
+                 Solarize        Other Nudges        0.82         1.81         3.01         1.81          0.37
+          ES (WH) + Nudge        Other Nudges        0.33         1.14         2.24         1.14         -0.02
+        IHWAP + Nudge (H)        Other Nudges        0.81         1.07         1.40         1.07          0.70
+        IHWAP + Nudge (L)        Other Nudges        0.81         1.06         1.39         1.06          0.71
+              WAP + Nudge        Other Nudges        0.04         0.28         0.60         0.28         -0.07
+              Food Labels        Other Nudges        2.57         7.02        13.64         7.02          0.94
+
+International:
+  program_label_short           group_label  mvpf_scc76  mvpf_scc193  mvpf_scc337  mvpf_no_lbd  mvpf_us_only
+   Cookstove (Kenya)            Cookstoves       36.93       323.45          inf       323.45         36.65
+   Cookstove (India)            Cookstoves       -0.61        -2.28        -4.20        -2.28         -0.37
+          REDD+ (SL)         Deforestation       19.63       119.44          inf       119.44         15.93
+   Deforest (Uganda)         Deforestation        4.63         5.44         6.71         5.44          0.66
+               REDD+         Deforestation        2.18         4.16         6.80         4.16          0.42
+   Deforest (Mexico)         Deforestation        6.03         1.71         2.68         1.71          0.10
+ India PES (Upfront)          Rice Burning        5.65        14.66        30.69        14.66          1.79
+India PES (Standard)          Rice Burning        4.41        10.75        20.90        10.75          1.29
+      Offset (India)           Wind Offset        3.30         7.64        14.10         7.64          0.90
+     Fridge (Mexico) International Rebates        0.79         0.85         0.93         0.85          0.01
+         AC (Mexico) International Rebates        0.72         0.67         0.62         0.67         -0.01
+        WAP (Mexico) International Rebates        0.47         0.42         0.36         0.42         -0.01
+       Nudge (Qatar)  International Nudges        2.40         6.53        12.60         6.53          0.87
+     Nudge (Germany)  International Nudges        0.13         0.32         0.57         0.32          0.04
+
+wrote outputs to /home/user/Scratch/research/data/

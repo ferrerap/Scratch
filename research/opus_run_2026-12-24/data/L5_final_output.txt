@@ -1,0 +1,61 @@
+reader agreement 0.96
+kind  other  spending_price  split  target_behaviour  welfare
+src                                                          
+L4       10               8     10               140       69
+L5       15              35      5                65       18
+audit agrees 87 of 90
+effect           improved  no_clear_change  worse
+effect_rec                                       
+improved               52                0      0
+no_clear_change         2               27      1
+worse                   0                0      8
+                         study                                               outcome       effect_rec    effect                                                                                    comment
+id                                                                                                                                                                                                        
+SL2-029          battiston2026  risk-adjusted return of existing clients' portfolios  no_clear_change  improved  Natural experiment in one firm. Abstract says portfolio efficiency, not risk-adjusted ...
+SL3-061              duflo2018             plant compliance with pollution standards  no_clear_change  improved  Authors' wording: slight or marginal increase and a weak effect. Significance level no...
+SL1-105  AshrafBandieraLee2014                          health trainees' exam scores  no_clear_change     worse  Public comparison arm against control: -0.379 (SE 0.145). No significant difference fr...
+nulls precise? {'no': 14, 'unknown': 10, 'yes': 3} credible {'yes': 66, 'weak': 27}
+F1 MAIN both lines, recorded: target 0.57 (n=133, worse 0.07) welfare 0.58 (n=66, worse 0.10) gap 0.01 [-0.12,0.14] p=0.8738
+   F2 same studies n=25: target 0.60 welfare 0.38; welfare lower in 8, higher in 2
+  Line 4, recorded: target 0.56 (n=94, worse 0.05) welfare 0.66 (n=49, worse 0.03) gap 0.10 [-0.04,0.24] p=0.1794
+   F2 same studies n=13: target 0.54 welfare 0.42; welfare lower in 3, higher in 1
+  Line 5, recorded: target 0.60 (n=39, worse 0.12) welfare 0.35 (n=17, worse 0.29) gap -0.25 [-0.50,0.02] p=0.0584
+   F2 same studies n=12: target 0.67 welfare 0.33; welfare lower in 5, higher in 1
+F1 MAIN both lines, with audited effects: target 0.58 (n=133, worse 0.07) welfare 0.59 (n=66, worse 0.11) gap 0.01 [-0.12,0.14] p=0.8768
+   F2 same studies n=25: target 0.64 welfare 0.38; welfare lower in 9, higher in 2
+  Line 4, with audited effects: target 0.57 (n=94, worse 0.05) welfare 0.67 (n=49, worse 0.04) gap 0.10 [-0.04,0.25] p=0.1712
+   F2 same studies n=13: target 0.62 welfare 0.42; welfare lower in 4, higher in 1
+  Line 5, with audited effects: target 0.60 (n=39, worse 0.12) welfare 0.35 (n=17, worse 0.29) gap -0.25 [-0.51,0.01] p=0.0566
+   F2 same studies n=12: target 0.67 welfare 0.33; welfare lower in 5, higher in 1
+F3 all, health: target 0.58 (n=69, worse 0.06) welfare 0.41 (n=25, worse 0.20) gap -0.17 [-0.37,0.03] p=0.0846
+   F2 same studies n=12: target 0.58 welfare 0.25; welfare lower in 6, higher in 1
+F3 Line 5, health: target 0.59 (n=22, worse 0.15) welfare 0.12 (n=8, worse 0.50) gap -0.46 [-0.70,-0.14] p=0.0086
+   F2 same studies n=6: target 0.50 welfare 0.17; welfare lower in 3, higher in 1
+F3 all, other sectors: target 0.57 (n=64, worse 0.08) welfare 0.70 (n=41, worse 0.05) gap 0.12 [-0.05,0.29] p=0.1680
+   F2 same studies n=13: target 0.69 welfare 0.50; welfare lower in 3, higher in 1
+F3 Line 5, other sectors: target 0.63 (n=17, worse 0.08) welfare 0.56 (n=9, worse 0.11) gap -0.07 [-0.44,0.31] p=0.7788
+   F2 same studies n=6: target 0.83 welfare 0.50; welfare lower in 2, higher in 0
+                               study                     fix                                    sector                                                            outcome           effect              aud
+id                                                                                                                                                                                                         
+SR2-056             Moran-nd-florida        redirect_revenue                                  policing                                                  Traffic accidents            worse            worse
+SR1-091        Brekke-2020-salaryffs             flatten_pay                              primary care       Emergency hospital admission shortly after a GP consultation            worse            worse
+SR2-008            Domino-2004-jails             flatten_pay                    health / mental health                                            Probability of jail use            worse            worse
+SR2-049      McDonald-2024-newmexico        redirect_revenue                                  policing                                                         Crime rate  no_clear_change  no_clear_change
+SR2-027          BVI-2023-inducement             ban_payment                          financial advice                               Quarterly household portfolio return  no_clear_change  no_clear_change
+SR2-029      Sebastian-2023-oecdbans             ban_payment                          financial advice                                  Annual return on household wealth         improved         improved
+SR2-032    Agarwal-2012-loanofficers             flatten_pay                  lending / small business                                           Default within 12 months         improved         improved
+SR1-082        Echevin-2025-mixedpay             flatten_pay                      hospital specialists                                   Rehospitalisation within 30 days            worse            worse
+SR2-019           Meyer-2023-flatfee             flatten_pay                          financial advice                          Portfolio performance and diversification         improved         improved
+SR1-080  Chatterji-2017-mealsstatins             ban_payment                        statin prescribing                           Consumer surplus if payments were banned         improved         improved
+SR2-054        Mughan-2023-citations        redirect_revenue                         policing / courts                                         Outcomes for Black drivers  no_clear_change  no_clear_change
+SR1-062       Muller-2023-rentspills             split_roles                   office-based physicians                                                     Patient health  no_clear_change  no_clear_change
+SR2-001        Lin-2024-auditcentral  independent_assignment                environment / public audit                                      Carbon productivity of cities         improved         improved
+SR1-083        Echevin-2025-mixedpay             flatten_pay                      hospital specialists                         Death within one year after discharge home            worse            worse
+SR1-033          Duflo-2013-auditors  independent_assignment  environmental audit of industrial plants                                          Plant pollution emissions         improved         improved
+SR1-055      Fang-2021-induceddemand             ban_payment                          public hospitals                                                   Readmission rate  no_clear_change  no_clear_change
+SR1-097   Brocklehurst-2020-nidental             flatten_pay                             NHS dentistry                         Patient-rated outcomes and quality of care  no_clear_change  no_clear_change
+SR1-064      Swanson-2013-pohcardiac             split_roles                     cardiac hospital care  90-day mortality of cardiac patients at physician-owned hospitals            worse            worse
+spending/price aud  improved  no_clear_change  worse
+src                                  
+L4          4                4      0
+L5         16                8     11

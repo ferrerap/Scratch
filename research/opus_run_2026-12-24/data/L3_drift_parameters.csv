@@ -1,0 +1,8 @@
+parameter,value,set_date,role,real_change_cpi,change_vs_production_wage,source
+"Truck liability insurance minimum, ordinary freight","$750,000",1985-01-01,aligns private cost with harm,-0.6865,-0.7380,https://www.law.cornell.edu/cfr/text/49/387.9
+Federal gasoline tax (18.3c + 0.1c),18.4 cents,1993-10-01,prices road use and pollution,-0.5682,-0.6613,https://www.law.cornell.edu/uscode/text/26/4081
+Federal minimum wage,$7.25,2009-07-01,wage floor,-0.3632,-0.4343,https://fred.stlouisfed.org/series/FEDMINNFRWG
+"SSI asset limit, individual","$2,000",1989-01-01,eligibility,-0.6406,-0.7063,https://www.law.cornell.edu/uscode/text/42/1382
+Capital-loss deduction limit,"$3,000",1978-01-01,loss offset,-0.8141,-0.8278,https://www.law.cornell.edu/uscode/text/26/1211
+"Home-sale gain exclusion, single","$250,000",1997-05-01,tax preference,-0.5258,-0.6217,https://www.law.cornell.edu/uscode/text/26/121
+"Social Security benefit tax threshold, single","$25,000",1984-01-01,tax threshold (drift raises tax),-0.6972,-0.7450,https://www.law.cornell.edu/uscode/text/26/86

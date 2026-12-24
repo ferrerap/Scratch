@@ -13,7 +13,7 @@ Phase: open-ended inquiry on the 2-3 most consequential unresolved lines, ending
 
 ## Actual configuration (observed)
 - Source: session metadata, read 2026-12-24 about 06:39 UTC.
-- Configured and last-served model: claude-opus-5-6. Effort: high. UltraCode flag: active. Permission mode: auto.
+- Configured and last-served model: see the Drive copy of this record. Effort: high. UltraCode flag: active. Permission mode: auto.
 - Session created 2026-12-24T06:38:58Z. So: ceiling 13:38Z, closeout trigger 13:05Z at the latest.
 - Environment: Claude cloud container (Linux). Work done locally, copied to Drive and to the git branch.
 

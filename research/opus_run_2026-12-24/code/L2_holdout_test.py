@@ -11,6 +11,7 @@ def prep(d,C):
     d['unpaid']=f('enforced','no'); d['unmeas']=f('measured','no'); d['neglect']=f('gain_from_neglect','yes')
     d['recog']=(X('A').recognised=='yes').values|(X('B').recognised=='yes').values; d['harm']=(d.effect_sign=='harm').astype(float); return d
 C={k:rd(f'L2_holdout_codes_{k}.csv').assign(rid=lambda x:x.bid.map(key)).set_index('rid') for k in 'AB'}
+h=h[h.cand!='h171']  # suspected synthetic paper, dropped before coding
 h=h.rename(columns={'row_id':'rid','study_key':'study'}); fl={'benefit':'harm','harm':'benefit','null':'null'}; w=h.treatment_direction=='weakens'; h.loc[w,'effect_sign']=h.loc[w,'effect_sign'].map(fl); h=prep(h[h.effect_sign.isin(fl)].reset_index(drop=True),C)
 for q in ('payer','enforced','measured','user_judge','gain_from_neglect','forecast','recognised'):
     a,b=C['A'][q],C['B'][q].reindex(C['A'].index); po=(a==b).mean(); pe=sum((a==v).mean()*(b==v).mean() for v in set(a)|set(b)); print('agreement',q,round(po,2),'kappa',round((po-pe)/(1-pe),2) if pe<1 else None)
@@ -28,7 +29,7 @@ def test(d,lab):
         print(f'  {k:14} balanced accuracy {o:.3f} [{lo:.2f},{hi:.2f}] p={(c+1)/2001:.4f}  harm where predicted {hp:.2f}, not predicted {hn:.2f}')
 def cell(d,a,b):
     for (x,y),g in d[(d[a]!=.5)&(d[b]!=.5)].groupby([a,b]): w=1/g.groupby('study').rid.transform('size'); print(f'   {a}={x:.0f} {b}={y:.0f}: harm {np.average(g.harm,weights=w):.2f} benefit {np.average(g.effect_sign=="benefit",weights=w):.2f} rows {len(g)} studies {g.study.nunique()}')
-n=h[h.is_cost!='yes']; test(n[~n.recog],'MAIN: holdout, unrecognised, no cost rows'); test(n,'holdout, all, no cost rows'); test(n[(~n.recog)&(n.access=='fulltext')],'holdout, unrecognised, full text')
+n=h[h.is_cost!='yes']; test(n[~n.recog],'MAIN: holdout, unrecognised, no cost rows'); test(n[(~n.recog)&(n.borderline!='True')],'holdout, unrecognised, without borderline studies'); test(n,'holdout, all, no cost rows'); test(n[(~n.recog)&(n.access=='fulltext')],'holdout, unrecognised, full text')
 u=n[~n.recog]; print('H3'); cell(u,'unpaid','unmeas'); cell(u,'unpaid','neglect')
 for t,g in u.groupby('treatment_type'):
     if g.study.nunique()>=6 and g.harm.nunique()==2: test(g,'type '+t)

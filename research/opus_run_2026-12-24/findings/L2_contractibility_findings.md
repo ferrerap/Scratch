@@ -37,7 +37,7 @@ Rule A passed its bar in the first round. But coders recognised most of those st
 - It holds for each coder alone (0.71 and 0.67), without any one treatment type (0.66 to 0.71), and without China and Kazakhstan (0.70).
 - It holds for quality outcomes such as deaths, complications and test scores (0.65, p = 0.002). It is stronger for volume-type outcomes (0.79), where the finding is less surprising.
 - It adds information beyond the coders' own guess.
-- An independent reader agreed with all 48 result codes sampled from the first set. A similar check of the holdout is under way.
+- Independent readers agreed with 48 of 48 result codes sampled from the first set and 39 of 40 from the holdout. Using the reader's codes instead gives 0.67. For 7 of the 40 the reader found it unclear whether the reform strengthened the incentive; without them the result is 0.68.
 
 ## What this changes
 1. **Profit incentives are not generally harmful to what is left out of the contract.** Where no conflict exists, unpaid outcomes improved in 62% of cases and got worse in 11%.
@@ -53,4 +53,4 @@ Rule A passed its bar in the first round. But coders recognised most of those st
 - H3 compares different settings. Whether *adding* disclosure or penalties helps is a separate question, now being tested (06_L4_SAFEGUARDS_PLAN.md).
 
 ## Files
-Plans: 02, 03 and 05. Data: L2_studies_*.csv, L2_codes_*.csv, L2_test_results.csv, L2_sign_audit.csv, L2_holdout_studies.csv, L2_holdout_codes_*.csv, L2_holdout_output.txt. Code: L2_contractibility_test.py, L2_decompose.py, L2_holdout_test.py, L2_holdout_stress.py.
+Plans: 02, 03 and 05. Data: L2_studies_*.csv, L2_codes_*.csv, L2_test_results.csv, L2_sign_audit.csv, L2_holdout_sign_audit.csv, L2_holdout_studies.csv, L2_holdout_codes_*.csv, L2_holdout_output.txt. Code: L2_contractibility_test.py, L2_decompose.py, L2_holdout_test.py, L2_holdout_stress.py.

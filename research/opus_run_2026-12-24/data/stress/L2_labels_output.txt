@@ -1,0 +1,13 @@
+reader agreement kind 0.97 final_harm 0.98
+MAIN quality or harm, pooled: 88 studies 213 rows | nq 0.658 [0.60,0.72] p=0.0007 | Rule A 0.535 [0.47,0.61] p=0.1799 | yes: harm 0.43 benefit 0.22 no: harm 0.14 benefit 0.46
+  holdout: 60 studies 151 rows | nq 0.614 [0.53,0.70] p=0.0180 | Rule A 0.545 [0.48,0.62] p=0.1619 | yes: harm 0.33 benefit 0.23 no: harm 0.14 benefit 0.47
+  third: 28 studies 62 rows | nq 0.744 [0.65,0.84] p=0.0007 | Rule A 0.574 [0.44,0.70] p=0.1659 | yes: harm 0.67 benefit 0.19 no: harm 0.15 benefit 0.46
+activity or money, pooled: 58 studies 98 rows | nq 0.802 [0.72,0.88] p=0.0007 | Rule A 0.604 [0.53,0.68] p=0.0153 | yes: harm 0.77 benefit 0.06 no: harm 0.11 benefit 0.66
+  holdout: 45 studies 79 rows | nq 0.818 [0.74,0.91] p=0.0007 | Rule A 0.504 [0.42,0.58] p=0.4550 | yes: harm 0.77 benefit 0.07 no: harm 0.10 benefit 0.64
+  third: 13 studies 19 rows | nq 0.728 [0.43,0.96] p=0.0520 | Rule A 0.950 [0.90,1.00] p=0.0013 | yes: harm 0.77 benefit 0.00 no: harm 0.14 benefit 0.73
+final harm, pooled: 49 studies 99 rows | nq 0.620 [0.52,0.72] p=0.0233 | Rule A 0.499 [0.40,0.61] p=0.5037 | yes: harm 0.36 benefit 0.23 no: harm 0.15 benefit 0.30
+  holdout: 35 studies 75 rows | nq 0.537 [0.41,0.68] p=0.3005 | Rule A 0.597 [0.54,0.66] p=0.0167 | yes: harm 0.25 benefit 0.23 no: harm 0.18 benefit 0.28
+  third: 14 studies 24 rows | nq 0.816 [0.67,0.95] p=0.0073 | Rule A 0.410 [0.25,0.55] p=0.8448 | yes: harm 0.71 benefit 0.24 no: harm 0.11 benefit 0.34
+quality, rated and no wording hint: 34 studies 74 rows | nq 0.692 [0.59,0.82] p=0.0033 | Rule A 0.627 [0.51,0.75] p=0.0266 | yes: harm 0.60 benefit 0.23 no: harm 0.20 benefit 0.41
+quality, full text: 54 studies 140 rows | nq 0.624 [0.53,0.72] p=0.0266 | Rule A 0.550 [0.46,0.64] p=0.1939 | yes: harm 0.27 benefit 0.24 no: harm 0.10 benefit 0.48
+all outcomes, pooled: 120 studies 319 rows | nq 0.717 [0.67,0.76] p=0.0007 | Rule A 0.552 [0.50,0.61] p=0.0520 | yes: harm 0.53 benefit 0.19 no: harm 0.13 benefit 0.55

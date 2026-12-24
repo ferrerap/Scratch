@@ -20,3 +20,6 @@ Verdict: "confirmed outside health" if both hold; "not confirmed" if balanced ac
 - C3. Inside single studies, sign test.
 - C4. Rule A and Rule B, for comparison.
 - C5. The coders' own forecasts as a yardstick.
+
+## Note on the frame (08:21 UTC, before screening)
+The first attempt lost 10 queries to the search service's rate limit. The same queries were rerun until all returned. No query was changed and no candidate had been read.

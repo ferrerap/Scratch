@@ -1,5 +1,5 @@
 """Candidate frame, non-health confirmation sample. Usage: L2_confirm_frame.py OUT_CSV BATCH_DIR USED_CSV..."""
-import urllib.request,urllib.parse,json,csv,sys,re,time,random
+import os,urllib.request,urllib.parse,json,csv,sys,re,time,random
 from concurrent.futures import ThreadPoolExecutor
 Q=["teacher performance pay student outcomes causal","school voucher private school causal effect students","charter school management organization for-profit student outcomes","for-profit college acquisition students causal","school accountability incentives untested subjects","private equity acquisition firm workers safety causal","private equity rental housing tenants causal","private equity restaurants retail consumers causal","newspaper ownership acquisition local news quality causal","privatization state-owned enterprises workers service quality difference-in-differences","water utility privatization households causal","electricity distribution privatization reliability causal","prison privatization outcomes causal","outsourcing public services contract quality causal","procurement auction price competition contract performance causal","sales commission mis-selling consumers causal","financial adviser commission incentives client outcomes causal","mortgage broker lender incentives borrower outcomes causal","loan officer incentive pay default experiment","credit rating agency issuer pays competition rating quality causal","auditor fees competition audit quality causal","emissions testing or certification private inspectors leniency causal","piece rate pay quality workers field experiment","bonus incentives effort multitasking firm experiment","tax collector incentive pay experiment","police fines revenue incentive enforcement causal","bureaucrat performance pay public service experiment","employment services contracted pay for results job seekers causal","public transport tendering competition service quality causal","airline competition on-time performance safety causal","ride-hailing driver pay incentives safety causal","delivery couriers incentive accidents causal","online platform seller incentives fake reviews quality causal","food producers price premium quality adulteration experiment","agricultural contract farming price incentive quality experiment","fisheries quotas property rights outcomes causal","payment for ecosystem services deforestation experiment","carbon offset developers over-crediting causal","mining or oil firm ownership safety environment causal","insurance company claims handling incentives consumers causal","executive stock option pay product safety misconduct causal","hedge fund activism workers safety pollution causal","bank competition consumer outcomes misconduct causal","broadband competition quality prices causal","childcare for-profit providers quality causal","legal aid lawyers fixed fee payment defendants outcomes causal","journalists pay per click content quality experiment","crowdworkers incentive quality experiment"]
 D=re.compile(r'difference-in-difference|differences-in-differences|diff-in-diff|random(?:ly|i[sz]ed)|lotter|instrumental|discontinuity|event[- ]study|quasi-experiment|natural experiment|synthetic control|staggered|field experiment',re.I)
@@ -10,12 +10,13 @@ for f in sys.argv[3:]:
     for r in csv.DictReader(open(f)): used.add(n(r.get('title') or '')); used.add(n(r.get('citation') or ''))
 used.discard(''); blob=' '.join(used)
 def get(q):
+    c=f"{sys.argv[2]}/cache/{n(q)}.json"
+    if os.path.exists(c): return q,json.load(open(c))
     u='https://api.openalex.org/works?'+urllib.parse.urlencode({'search':q,'filter':'from_publication_date:2022-01-01,cited_by_count:<40,has_abstract:true,language:en,type:article|preprint','per-page':50,'select':'id,doi,title,publication_date,cited_by_count,abstract_inverted_index,primary_location'})
-    for t in range(4):
-        try: return q,json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'research-script'}),timeout=20))['results']
-        except Exception as e: err=e; time.sleep(2*(t+1))
-    print('FAILED',q,err); return q,[]
-with ThreadPoolExecutor(5) as ex: R=list(ex.map(get,Q))
+    try: r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'research-script'}),timeout=20))['results']; json.dump(r,open(c,'w')); time.sleep(.5); return q,r
+    except Exception as e: print('FAILED',q,e); time.sleep(3); return q,None
+R=[get(q) for q in Q]; miss=[q for q,r in R if r is None]
+if miss: sys.exit(f'{len(miss)} queries missing, run again')
 seen={}; per={}
 for q,rs in R:
     k=0

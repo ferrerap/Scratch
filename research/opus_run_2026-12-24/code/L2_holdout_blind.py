@@ -10,5 +10,5 @@ u=rng.permutation(d.study_key.unique()); d['o']=d.study_key.map({s:i for i,s in 
 out=[]
 for o,g in d.groupby('o'):
     for s,h in g.groupby('setting_neutral',sort=False):
-        out.append('SETTING: '+s); out+=[f'  {r.bid} | outcome: {r.outcome_neutral} | good direction: {r.good_direction}' for r in h.itertuples()]; out.append('')
+        out.append('SETTING: '+s); out+=['  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)'] if h.treatment_direction.iloc[0]=='weakens' else []; out+=[f'  {r.bid} | outcome: {r.outcome_neutral} | good direction: {r.good_direction}' for r in h.itertuples()]; out.append('')
 open(f'{R}/blind_holdout.txt','w').write('\n'.join(out)); print(len(d),'rows blinded')

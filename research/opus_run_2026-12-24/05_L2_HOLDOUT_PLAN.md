@@ -21,3 +21,6 @@ OpenAlex search with fixed queries, published 2024-07-01 or later, fewer than 25
 - H4: the rule works for pay-for-performance and outsourcing but adds little for private equity and for-profit ownership.
 Verdict: "predictive" if H1 holds; "descriptive only" if balanced accuracy is below 0.55; "undecided" in between or if fewer than 40 unrecognised studies remain.
 Also reported: the same test pooled with the unrecognised rows of the first set, and the coders' own forecasts as a yardstick.
+
+## Clarification (07:36 UTC, after collection, before any coding)
+Signs are flipped for studies where the reform weakened the incentive. Coders are told to code those settings for the reverse change (incentive made stronger), so codes and signs point the same way. The first round left this open. Assemblers flagged some borderline studies; a sensitivity run without them is reported.

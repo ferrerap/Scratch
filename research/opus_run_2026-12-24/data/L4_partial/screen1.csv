@@ -1,0 +1,98 @@
+cand,keep,reason
+s001,yes,Clinic overuse; insurer-owned clinic entry weakens incentive; staggered DiD
+s004,yes,Schools; randomised report cards; disclosure
+s007,yes,Officials; randomised top-down audits
+s010,yes,Polluters and local officials; central inspections; staggered DiD
+s013,no,Monetary policy; no provider safeguard
+s016,yes,Physicians; randomised audit and feedback
+s019,yes,CFO pay disclosure; reporting quality; DiD
+s022,yes,Nursing homes; randomised feedback reports
+s025,yes,Doctors; pay-for-performance on antibiotics; DiD
+s028,yes,Managers; clawback provisions; instrument-based GMM (weak design)
+s031,no,Review
+s034,yes,Shopkeepers; private versus public feedback; cluster RCT
+s037,yes,Newspapers; staggered entry of an advertising rival; DiD
+s040,no,Board diversity is not a listed safeguard
+s043,no,Outcome is housing market not a provider outcome
+s046,yes,Banks; randomised disclosure to cardholders
+s049,no,Sales outcome matters to firm only
+s052,yes,Store managers; randomised 360-degree feedback; nonfinancial outcomes
+s055,yes,Residents; randomised audit and feedback
+s058,yes,Emergency prescribers; randomised feedback pilot
+s061,no,Review of trials
+s064,no,Preference prompt is not a listed safeguard
+s067,no,Survey association
+s070,no,Financial performance matters to firm only
+s073,no,Measurement paper; no safeguard effect
+s076,no,Patient education; no provider safeguard
+s079,yes,Physicians; randomised stronger benchmark in feedback
+s082,no,Housing prices; no safeguard
+s085,yes,Nursing assistants; randomised formal supervision with feedback
+s088,no,Teacher training; not a listed safeguard
+s091,no,Targets households not a provider firm or worker
+s094,no,Staffing level as input; no staffing rule tested
+s097,no,Descriptive legal paper
+s100,no,Methods case study; no safeguard
+s103,no,Training; post-test only
+s106,no,Payment technology; no safeguard
+s109,yes,Paediatricians; randomised expert feedback (vignettes)
+s112,yes,Officials; randomised notice with deterrence and norms
+s115,yes,Health teams; randomised performance incentives
+s118,no,Student and staff puzzle tasks; no user outcome
+s121,yes,Teachers; randomised incentives and grants
+s124,yes,Firms; randomised audit-threat letters on tax compliance
+s127,yes,Polluters and officials; central inspections; DiD
+s130,no,Protocol
+s133,yes,Teachers; randomised test-score incentives
+s136,no,Worker productivity matters to firm only
+s139,yes,Firms; central inspections; green innovation; staggered DiD
+s142,yes,Physicians; randomised feedback bundle
+s145,yes,Listed firms; random regulatory inspections; staggered DiD
+s148,no,Methods discussion
+s151,no,Unconditional gifts; productivity outcome only
+s154,yes,Prescribers; randomised league tables and feedback letters
+s157,no,Protocol
+s160,yes,Physicians; randomised strengthened feedback
+s163,no,Survey association on investor choices
+s166,yes,Polluting groups; penalties; stacked DiD
+s169,no,Change of owner is not a listed safeguard
+s172,yes,Home health agencies; randomised value-based purchasing
+s175,no,Decision support only; not a listed safeguard
+s178,yes,Family physicians; randomised audit and feedback
+s181,yes,Water committees; randomised community monitoring
+s184,yes,Extension agents; randomised pay versus recognition
+s187,yes,Advisers; randomised conflict-of-interest disclosure (partly scenarios)
+s190,yes,Elderly care; privatisation and competition; triple difference
+s193,no,Output growth outcome; no user or social outcome
+s196,no,Patient exercise programme; no provider safeguard
+s199,no,Survey association
+s202,yes,Clinicians; randomised peer comparison and justification
+s205,no,Staffing level as input; no staffing rule tested
+s208,no,Review
+s211,yes,Nursing homes; public ratings; DiD and instruments
+s214,no,Welfare peer effects; no provider
+s217,no,Conceptual paper
+s220,no,Nonrandomised; comparison group lacks baseline; authors disclaim causality
+s223,no,Qualitative interviews
+s226,no,Outcome is opening reports not care
+s229,yes,Auditors and firms; litigation reform; DiD
+s232,no,Review
+s235,no,Hypothetical advice choice; no safeguard
+s238,no,Methods guide
+s241,no,Protocol
+s244,yes,Surgeons; randomised peer or guideline feedback
+s247,no,Ethics discussion
+s250,no,Patient reminders; no provider safeguard
+s253,yes,Nursing homes; union election discontinuity; worker control
+s256,yes,Clinicians; randomised individual feedback added to clinic feedback
+s259,no,Protocol
+s262,no,Rivalry is among banks not neglecting borrower firms
+s265,no,Online community; no listed safeguard
+s268,no,Productivity and favouritism; firm outcome only
+s271,yes,Community health workers; randomised performance pay
+s274,yes,Clinicians; randomised peer comparison; side outcome
+s277,yes,Clinicians; randomised opioid feedback
+s280,no,Label promotion to tourists; no controlled provider outcome
+s283,yes,Advisers; flat fee replaces commission; matched DiD
+s286,no,Patient exercise programme
+s289,yes,Restaurants; platform entry adds information and rivals; event study

@@ -1,0 +1,97 @@
+cand,keep,reason
+s002,no,buyer insurance; sales outcomes; no seller conduct outcome
+s005,no,hypothetical tax return game with small payoffs; no control group
+s008,yes,payment change; staffing outcome; difference-in-differences
+s011,no,bonus started for all agents at once; no comparison group
+s014,yes,peer feedback letters; randomised
+s017,no,outcome is citizen trust; not the neglected conduct
+s020,no,training add-on; monitoring versus usual is before-after only
+s023,yes,stronger feedback to hospitals; cluster randomised
+s026,yes,manager accountability reform; staggered difference-in-differences
+s029,no,study protocol
+s032,yes,teacher incentives; randomised
+s035,no,hypothetical vignette survey on liability judgements
+s038,yes,community monitoring of clinics; randomised
+s041,yes,hygiene rating display; natural experiment
+s044,yes,randomly assigned safety inspections; first stage on fatal risk
+s047,yes,opioid report cards; difference-in-differences
+s050,no,protocol; adding community health workers is not a safeguard
+s053,no,methods review
+s056,no,text classification study; no safeguard
+s059,yes,school test scores disclosed; randomised
+s062,yes,mandatory calorie posting; difference-in-differences
+s065,no,study protocol
+s068,yes,stronger feedback delivery on unsafe prescribing; cluster randomised
+s071,no,group prenatal care model; not a safeguard
+s074,no,survey experiment on patient trust; no safeguard
+s077,no,protocol; pupil behaviour programme
+s080,no,vouchers and cash for patients; not a provider safeguard
+s083,no,outcome is principal pay and turnover; not school quality
+s086,yes,waiter bonus for volume; field experiment
+s089,yes,peer letters with review notice; randomised
+s092,yes,community engagement with clinics; randomised
+s095,no,tests email wording for a feedback tool; not a safeguard
+s098,no,effect of holding office on careers; no safeguard
+s101,no,physician education only; not a safeguard class
+s104,no,surprise recognition for data entry; not a safeguard class
+s107,no,executive influence association; no safeguard added
+s110,no,pupil writing exercise; no provider
+s113,no,one health plan over time; no comparison group
+s116,yes,inspection staff furlough; natural experiment
+s119,no,credit score shown to borrowers; no provider conduct
+s122,yes,commission reform for advisors; natural experiment
+s125,yes,feedback within accreditation; cluster randomised
+s128,no,innovation contest rules; no neglected user outcome
+s131,yes,minimum staffing standards; difference-in-differences
+s134,no,resident hygiene education; no control group
+s137,yes,audit and feedback with peer review; cluster randomised
+s140,no,hypothetical scenario on reporting intentions
+s143,no,auction theory model
+s146,yes,monitoring and attendance pay for teachers; randomised
+s149,yes,regulator letters to online shops; randomised
+s152,no,market opening; not a listed safeguard class
+s155,no,before and after cohorts; no comparison group
+s158,no,one farm before and after; outcome is own output
+s161,yes,community accountability forums; cluster randomised
+s164,no,feedback to pupils and parents; not to providers
+s167,no,two hospital comparison; not causal; midwifery not a safeguard
+s170,no,literature review
+s173,yes,stakeholder statutes; staggered difference-in-differences; creditor outcome
+s176,no,hypothetical choice survey on advice demand
+s179,yes,random environmental inspection; difference-in-differences
+s182,no,review article
+s185,no,voting experiment; no provider
+s188,yes,randomised municipal audits
+s191,yes,community score card; cluster randomised
+s194,no,voucher users against non-users; simple association
+s197,yes,calorie labels on menus; randomised
+s200,no,outcome is market share between hospitals; not quality
+s203,no,qualitative process evaluation
+s206,no,institutional shareholding and innovation; not a listed safeguard
+s209,no,licensing spillovers on pay elsewhere; not the at-risk outcome
+s212,no,scholarships for pupils; not a provider safeguard
+s215,no,leadership training; not a safeguard class
+s218,yes,parent meetings and school information; randomised
+s221,no,rewards for pupils; no provider
+s224,no,patient telehealth education; no control group
+s227,no,study protocol
+s230,yes,platform endorsement badge; synthetic control
+s233,yes,fixed wage replaced by loan commission; difference-in-differences
+s236,no,mapping of evaluation practice; no effect estimate
+s239,yes,peer comparison for doctors; cluster randomised
+s242,yes,public or private citizen appeals; randomised
+s245,no,voluntary hiring of social workers; no rule or mandate
+s248,yes,tax oversight information system; staggered difference-in-differences
+s251,yes,quantity bonus against flat pay; field experiment
+s254,yes,central environmental inspection; staggered difference-in-differences
+s257,no,reader study of AI advice; not a safeguard
+s260,no,cash benefit for disabled people; no provider
+s263,yes,personal prescribing feedback; cluster randomised
+s266,yes,audits and letters to firms; randomised
+s269,yes,star ratings of agencies; discontinuity
+s272,yes,personalised report card; randomised
+s275,no,clinical decolonisation treatment; not a safeguard
+s278,no,outcome is psychologist listings; not neglected quality
+s281,yes,tort immunity; difference-in-differences
+s284,yes,written feedback to physicians; randomised
+s287,no,survey perceptions of tax authority; no safeguard change

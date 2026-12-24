@@ -1,0 +1,97 @@
+cand,keep,reason
+s003,yes,sellers can overcharge; price disclosure; difference-in-differences
+s006,no,price-matching guarantee is seller marketing; outcome is ratings not neglect
+s009,yes,physicians can skimp on test conversations; peer comparison; randomised
+s012,no,children's board games; no provider or safeguard
+s015,yes,hospital quality; public reporting by competition; difference-in-differences
+s018,no,outcome is bank profit; not a user or social outcome
+s021,no,energy subsidy; not a safeguard class
+s024,yes,schools can neglect learning; diagnostic feedback to schools; randomised
+s027,yes,restaurants can neglect hygiene; public grading; randomised rollout
+s030,yes,firms gain by not registering for tax; threat letters; randomised
+s033,no,health education by volunteers; exposed versus unexposed association
+s036,yes,agents can shirk outreach; incentive pay; randomised
+s039,no,outcome is firm sales; not a user or social outcome
+s042,no,training and support; no comparison group
+s045,yes,authorities can breach procurement rules; government audits; difference-in-differences
+s048,yes,advisers can neglect clients; client portability; staggered difference-in-differences
+s051,yes,officials gain from corruption; randomised audits; local business outcomes
+s054,no,study protocol
+s057,no,outcome is executive pay design; not the neglected outcome
+s060,no,video game ownership; no provider or safeguard
+s063,no,outcome is technology adoption; mostly cross-sectional association
+s066,yes,primary care can neglect stroke prevention; audit and feedback; randomised
+s069,no,jobseeker clicks; firm conduct after disclosure not causally estimated
+s072,no,cross-sectional association with controls; no causal design
+s075,no,spiritual care; no safeguard
+s078,no,patient self-management website; no safeguard
+s081,no,care programme; no safeguard class
+s084,yes,plants gain by polluting; central inspections; staggered difference-in-differences
+s087,no,outcome is craftsmen's income; not a neglected outcome
+s090,yes,physician care intensity; malpractice standard weakened; controlled before-after
+s093,yes,physician quality; capitation replaces fee-for-service; difference-in-differences
+s096,yes,auditors can neglect audit quality; liability; lender-side outcomes; difference-in-differences
+s099,no,water pricing for users; not a safeguard class
+s102,no,breach shock not a safeguard; matched comparison
+s105,yes,endoscopists can skimp on quality; audit and feedback; randomised
+s108,yes,managers can withhold information; derivative litigation weakened; difference-in-differences
+s111,no,outcome is salon numbers; not a neglected outcome
+s114,yes,workers can neglect quality; piece rate versus fixed wage; field experiments
+s117,yes,physicians can overprescribe; stewardship with audit and feedback; randomised
+s120,no,kindergarten curriculum; no safeguard
+s123,no,website design and physician education; no safeguard effect
+s126,no,pays students not providers; no safeguard on a provider
+s129,yes,nursing homes can neglect quality; pay-for-performance; randomised and difference-in-differences
+s132,no,descriptive comparison of patients and vignettes; no safeguard
+s135,no,methods review
+s138,no,mass media on domestic violence; no provider
+s141,yes,clinicians can overprescribe; peer comparison; controlled before-after
+s144,yes,teachers; individual performance pay; difference-in-differences
+s147,yes,banks profit from inertia; disclosure to savers; randomised
+s150,yes,taxpayers gain by underreporting; penalty and enforcement message; randomised
+s153,no,interrupted time series without comparison group
+s156,no,provider training and community education; not a safeguard class
+s159,yes,agents gain from bad advice; commission disclosure; natural experiment
+s162,no,small questionnaire on hypothetical intentions; no provider conduct
+s165,yes,hospitals can neglect medication safety; public reporting; regression discontinuity
+s168,yes,owners can neglect staff wellbeing; ownership conversion; staggered difference-in-differences
+s171,yes,officials gain from corruption; randomised audits; child mortality
+s174,no,before-after without comparison group
+s177,yes,officials gain from corruption; repeated random audits compared
+s180,yes,doctors can overprescribe; public reporting; matched control hospitals
+s183,yes,buyers can favour firms; open auction rule; regression discontinuity
+s186,yes,advisers can neglect issuers; fiduciary duty; difference-in-differences
+s189,no,study protocol
+s192,no,same safeguard delivered two ways; no arm without it
+s195,yes,plants gain by polluting; extra inspections; randomised
+s198,no,marketing survey; no safeguard
+s201,yes,physicians can overprescribe opioids; own data with peer norms; randomised
+s204,yes,teachers can be absent; monitoring and pay arms; randomised trial
+s207,yes,polluters and local officials; monitoring stations; quasi-experimental
+s210,no,review
+s213,no,board composition not a listed class; mainly regression association
+s216,no,book review
+s219,no,methods paper
+s222,yes,local governments can hide pollution information; public rating; randomised
+s225,no,outcome is executive pay design; not the neglected outcome
+s228,no,platform revenue feature; not a safeguard on neglected outcome
+s231,yes,schools can neglect learning; score disclosure; regression discontinuity
+s234,no,clinical drug trial
+s237,yes,nursing homes can select or downcode; public reporting; difference-in-differences
+s240,yes,physicians can overuse CT; audit and feedback; randomised
+s243,yes,schools can neglect value added; disclosure to households; randomised
+s246,no,demand voucher cost-effectiveness model; not a safeguard class
+s249,no,review of several experiments
+s252,no,legal essay; no causal estimate
+s255,yes,firms gain by polluting; central inspections; difference-in-differences
+s258,no,outcome is store profit; not a user or social outcome
+s261,yes,owners can neglect residents; private equity acquisition; difference-in-differences
+s264,yes,schools can cream-skim; choice and competition reform; difference-in-differences
+s267,yes,teachers can shirk; unconditional pay rise; randomised
+s270,no,household tax credit; no provider
+s273,yes,employers gain by hiding wages; random audits; randomised
+s276,no,insurance coverage and clinic use; no safeguard
+s279,yes,auditors gain by false reports; independent assignment and payment; randomised
+s282,yes,finance professionals; fixed pay and risk culture; randomised; not students
+s285,yes,doctors can overprescribe; public reporting; difference-in-differences
+s288,no,voter advice tool; no provider safeguard

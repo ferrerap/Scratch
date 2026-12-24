@@ -1,0 +1,361 @@
+id,stratum,sec,heading,amount,first,last,sec_index_word
+d001,other,/us/usc/t25/s2007,Allotment formula,"$8,000",2002,2002,False
+d002,tax,/us/usc/t26/s535,Accumulated taxable income,"$250,000",1954,2017,False
+d003,tax,/us/usc/t26/s404,Deduction for contributions of an employer to an employees’ trust or annuity plan and compensation under a deferred-payment plan,"$200,000",1954,2014,True
+d004,other,/us/usc/t22/s6207,Limits on grants for Radio Free Europe and Radio Liberty,"$85,000,000",1994,2023,False
+d005,other,/us/usc/t36/s153510,Statement required in audit report,"$10,000",1998,1998,False
+d006,tax,/us/usc/t26/s457,Deferred compensation plans of State and local governments and tax-exempt organizations,$500,1978,2022,True
+d007,tax,/us/usc/t26/s4980B,Failure to satisfy continuation coverage requirements of group health plans,$100,1988,2018,True
+d008,tax,/us/usc/t26/s7463,"Disputes involving $50,000 or less","$50,000,",1969,2015,False
+d009,tax,/us/usc/t26/s6045,Returns of brokers,"$250,000",1954,2021,False
+d010,tax,/us/usc/t26/s4982,Excise tax on undistributed income of regulated investment companies,"$250,000",1986,2014,False
+d011,tax,/us/usc/t26/s5687,Penalty for offenses not specifically covered,"$1,000,",1958,1958,False
+d012,tax,/us/usc/t26/s25B,Elective deferrals and IRA contributions by certain individuals,"$2,000",2001,2025,True
+d013,other,/us/usc/t8/s1811,Fee relating to renewal and extension of employment authorization for aliens granted temporary protected status,$10,2025,2025,True
+d014,other,/us/usc/t16/s583j–3,Administrative services and support,"$500,000,",1990,2018,False
+d015,other,/us/usc/t7/s6802,Definitions,"$750,000",1993,1993,False
+d016,other,/us/usc/t7/s608d,Books and records,"$1,000",1933,1999,False
+d017,tax,/us/usc/t26/s137,Adoption assistance programs,"$10,000",1996,2021,True
+d018,other,/us/usc/t22/s9633,Maximum contingent liability,"$205,000,000,000",2018,2025,False
+d019,other,/us/usc/t22/s4864,Increased participation of United States contractors in local guard contracts abroad under diplomatic security program,"$250,000",1990,2016,False
+d020,other,/us/usc/t54/s312507,Assistance to Secretary by Federal agencies responsible for construction projects,"$50,000",2014,2014,False
+d021,other,/us/usc/t12/s5905,Supervision and enforcement with respect to Federal qualified payment stablecoin issuers and subsidiaries of insured depository institutions,"$100,000",2025,2025,False
+d022,other,/us/usc/t42/s19174,NIST engagement with rural communities,"$5,000,000",2022,2022,False
+d023,tax,/us/usc/t26/s1394,Tax-exempt enterprise zone facility bonds,"$20,000,000",1993,2018,False
+d024,other,/us/usc/t42/s300u–14,"Healthy aging, living well; evaluation of community-based prevention and wellness programs for Medicare beneficiaries","$50,000,000",2010,2010,False
+d025,other,/us/usc/t29/s3006,Projects of national significance,"$49,000,000",2004,2022,False
+d026,tax,/us/usc/t26/s5041,Imposition and rate of tax,$3.40,1958,2020,False
+d027,other,/us/usc/t49/s14905,Penalties for violations of rules relating to loading and unloading motor vehicles,"$10,000",1995,1995,False
+d028,other,/us/usc/t5/s8909,Employees Health Benefits Fund,"$66,000,000,",1966,2025,False
+d029,other,/us/usc/t42/s5193,Amount of assistance,"$5,000,000",1988,1988,False
+d030,other,/us/usc/t15/s19,Interlocking directorates and officers,"$10,000,000",1914,1993,False
+d031,other,/us/usc/t2/s5322,Lyndon Baines Johnson congressional interns,"$1,000,",1974,1996,False
+d032,other,/us/usc/t49/s47112,Carrying out airport development projects,"$2,000",1994,2018,False
+d033,other,/us/usc/t42/s16232,Bioenergy program,"$100,000,000",2005,2007,False
+d034,tax,/us/usc/t26/s6038,Information reporting with respect to certain foreign corporations and partnerships,"$10,000",1960,2017,False
+d035,tax,/us/usc/t26/s6686,Failure to file returns or supply information by DISC or former FSC,"$1,000",1971,2007,False
+d036,other,/us/usc/t42/s1320a–7b,Criminal penalties for acts involving Federal health care programs,"$100,000",1935,2022,False
+d037,other,/us/usc/t10/s342,Regional Centers for Security Studies,"$1,000,000",2000,2025,False
+d038,other,/us/usc/t42/s5420,Failure to report violations; penalties,"$1,000",1974,1974,False
+d039,other,/us/usc/t42/s1395ww,Payments to hospitals for inpatient hospital services,"$10,000",1935,2026,True
+d040,other,/us/usc/t45/s1321,Rail service obligations,"$1,400,000,000",1986,1989,False
+d041,other,/us/usc/t2/s6576,Senate Gift Shop,"$300,000",1992,2007,False
+d042,tax,/us/usc/t26/s4612,Definitions and special rules,"$1,000,000,000",1980,2018,False
+d043,other,/us/usc/t20/s10001,Allocations,"$14,000,000",2009,2009,False
+d044,other,/us/usc/t15/s634,General powers,$300,1958,2021,False
+d045,other,/us/usc/t18/s443,War contracts,"$25,000",1948,1994,False
+d046,other,/us/usc/t42/s247b–5,Preventive health measures with respect to prostate cancer,$1,1944,2000,False
+d047,other,/us/usc/t5/s9204,Adverse action,$250,2019,2019,False
+d048,other,/us/usc/t22/s301,Lease or rental arrangements of not less than ten years; approval by Secretary; delegation of authority; information to Congress,"$100,000",1926,2022,False
+d049,other,/us/usc/t25/s1522,Conditions,"$100,000",1974,1984,False
+d050,tax,/us/usc/t26/s127,Educational assistance programs,"$50,",1978,2025,True
+d051,other,/us/usc/t15/s1615,Prohibition on use of “Rule of 78’s” in connection with mortgage refinancings and other consumer loans,$1,1992,1992,False
+d052,other,/us/usc/t15/s155,Authority of registrar in obtaining evidence,"$5,000",1922,1970,False
+d053,tax,/us/usc/t26/s7202,Willful failure to collect or pay over tax,"$10,000,",1954,1954,False
+d054,other,/us/usc/t46/s2302,Penalties for negligent operations and interfering with safe operation,"$35,000",1983,2025,False
+d055,other,/us/usc/t15/s3722b,Distressed area Recompete Pilot Program,"$75,000",2022,2022,False
+d056,tax,/us/usc/t26/s416,Special rules for top-heavy plans,"$130,000",1982,2022,False
+d057,other,/us/usc/t10/s16162,Educational assistance program,$600,2004,2008,False
+d058,other,/us/usc/t41/s109,Major system,"$750,000",2011,2011,False
+d059,other,/us/usc/t33/s576,Revolving fund; establishment; availability; reimbursement; transfer of funds; limitation,"$20,000,000",1953,2016,False
+d060,other,/us/usc/t15/s2069,Civil penalties,"$15,000,000",1972,2008,True
+d061,other,/us/usc/t42/s13521,Policy on major construction projects,"$100,000,000",1992,1992,False
+d062,tax,/us/usc/t26/s5661,Penalty and forfeiture for violation of laws and regulations relating to wine,"$5,000,",1958,1958,False
+d063,other,/us/usc/t42/s7384u,Separate treatment of certain uranium employees,"$50,000",2000,2004,False
+d064,other,/us/usc/t34/s60104,Enforcement,"$10,000",2000,2000,False
+d065,other,/us/usc/t42/s6707,Priority and amounts of projects,"$70,000,000",1976,1977,False
+d066,other,/us/usc/t50/s1810,Civil liability,$100,1978,2024,False
+d067,other,/us/usc/t15/s697f,Prepayment of development company debentures,"$1,000",1994,1996,False
+d068,other,/us/usc/t15/s77d,Exempted transactions,"$2,000",1933,2015,False
+d069,other,/us/usc/t19/s267,Overtime and premium pay for customs officers,"$25,000",1911,2016,False
+d070,other,/us/usc/t42/s16538,Advanced Research Projects Agency—Energy,"$25,000",2007,2020,False
+d071,tax,/us/usc/t26/s5801,Imposition of tax,"$500,000",1968,1987,False
+d072,tax,/us/usc/t26/s6166,Extension of time for payment of estate tax where estate consists largely of interest in closely held business,"$5,000,000",1976,2001,False
+d073,other,/us/usc/t46/s14701,General violation,"$20,000",1986,1986,False
+d074,other,/us/usc/t34/s10631,Adult and juvenile offender State and local reentry demonstration projects,"$1,000,000",2002,2018,False
+d075,other,/us/usc/t14/s1171,Definitions,"$300,000,000",2010,2018,False
+d076,other,/us/usc/t10/s4061,Defense Research and Development Rapid Innovation Program,"$6,000,000",2018,2023,False
+d077,other,/us/usc/t38/s3314,Tutorial assistance,$100,2008,2008,False
+d078,tax,/us/usc/t26/s179D,Energy efficient commercial buildings deduction,$2.50,2005,2025,True
+d079,other,/us/usc/t30/s1240a,Certification,"$15,000,000",1990,2015,False
+d080,other,/us/usc/t25/s321,Rights-of-way for pipe lines,$5,1904,1917,False
+d081,tax,/us/usc/t26/s220,Archer MSAs,"$3,000",1996,2020,True
+d082,other,/us/usc/t5/s8462,Cost-of-living adjustments,"$15,000",1986,2022,True
+d083,tax,/us/usc/t26/s45V,Credit for production of clean hydrogen,$0.60,2022,2025,True
+d084,tax,/us/usc/t26/s164,Taxes,"$10,000",1954,2025,False
+d085,other,/us/usc/t42/s300c–22,Blood-separation centers,"$500,000",1944,1978,False
+d086,other,/us/usc/t34/s12113,Aimee’s Law,"$10,000,",2000,2006,True
+d087,other,/us/usc/t33/s2213,Flood control and other purposes,"$45,000,000",1986,2025,False
+d088,other,/us/usc/t51/s50915,Paying claims exceeding liability insurance and financial responsibility requirements,"$1,500,000,000",1994,2024,True
+d089,other,/us/usc/t38/s3687,Apprenticeship or other on-job training,$574,1972,2023,True
+d090,other,/us/usc/t7/s4815,Enforcement,"$1,000",1985,1985,False
+d091,other,/us/usc/t37/s301a,Incentive pay: aviation career,$188,1974,2018,False
+d092,other,/us/usc/t40/s559,Advice of Attorney General with respect to antitrust law,"$3,000,000",2002,2002,False
+d093,other,/us/usc/t42/s5157,Penalties,"$5,000",1988,1988,False
+d094,other,/us/usc/t38/s1521,Veterans of a period of war,"$23,396",1958,2021,False
+d095,tax,/us/usc/t26/s402,Taxability of beneficiary of employees’ trust,"$3,000,",1954,2022,True
+d096,tax,/us/usc/t26/s999,Reports by taxpayers; determinations,"$25,000,",1976,2004,False
+d097,other,/us/usc/t22/s290h–3,Functions of Foundation,"$250,000",1980,1988,False
+d098,tax,/us/usc/t26/s152,Dependent defined,$600,1954,2017,False
+d099,other,/us/usc/t33/s2903,Estuary habitat restoration program,"$1,000,000",2000,2016,False
+d100,other,/us/usc/t48/s1904,Interpretation of and United States policy regarding Compact of Free Association,"$300,000",1986,2000,False
+d101,other,/us/usc/t19/s1706a,Civil penalties for trading without required certificate of documentation,$500,1886,1980,False
+d102,other,/us/usc/t31/s5336,Beneficial ownership information reporting requirements,"$100,000",2021,2021,False
+d103,other,/us/usc/t42/s280b–1b,Use of allotments for rape prevention education,"$1,500,000",1944,2022,False
+d104,other,/us/usc/t12/s1735f–7a,"State constitution or laws limiting mortgage interest, discount points, and finance or other charges; exemption for obligations made after March 31, 1980","$1,000,000",1980,1981,False
+d105,other,/us/usc/t10/s127c,Purchase of weapons overseas: force protection,"$15,000,000",2006,2006,False
+d106,other,/us/usc/t41/s4504,Conditions for progress payments,"$25,000",2011,2011,False
+d107,tax,/us/usc/t26/s121,Exclusion of gain from sale of principal residence,"$500,000",1964,2017,False
+d108,other,/us/usc/t18/s1091,Genocide,"$500,000",1988,2009,False
+d109,other,/us/usc/t31/s1117,Exemption,"$20,000,000",1993,1993,False
+d110,other,/us/usc/t42/s1395w–114b,Manufacturer rebate for certain drugs with prices increasing faster than inflation,"$100,",1935,2022,True
+d111,tax,/us/usc/t26/s4121,Imposition of tax,$1.10,1978,2022,False
+d112,other,/us/usc/t42/s424a,Reduction of disability benefits,$1,1935,2014,True
+d113,other,/us/usc/t7/s3310a,Research equipment grants,"$500,000",2018,2018,False
+d114,other,/us/usc/t25/s1484,Application for loan; approval by Secretary; issuance of certificate; limitations on amount of loans to individual Indians or economic enterprises; review by Secretary,"$250,000,",1974,2002,False
+d115,other,/us/usc/t42/s5113,Information and services,"$1,000,000",1978,2010,False
+d116,tax,/us/usc/t26/s6725,Failure to report information under section 4101,"$10,000",2004,2004,False
+d117,other,/us/usc/t17/s1204,Criminal offenses and penalties,"$1,000,000",1998,2010,False
+d118,tax,/us/usc/t26/s465,Deductions limited to amount at risk,"$500,000",1976,2017,False
+d119,tax,/us/usc/t26/s129,Dependent care assistance programs,"$5,000",1981,2025,False
+d120,tax,/us/usc/t26/s7623,"Expenses of detection of underpayments and fraud, etc.","$2,000,000",1954,2019,False
+d121,other,/us/usc/t16/s4224,Penalties and enforcement,"$5,000",1988,1988,False
+d122,other,/us/usc/t42/s16283,International nuclear energy,"$5,500,000",2025,2025,False
+d123,other,/us/usc/t42/s274e,Prohibition of organ purchases,"$50,000",1984,2007,False
+d124,other,/us/usc/t10/s3372,"Undefinitized contractual actions: requirements and limitations relating to definitization of contractual terms, specifications, and price","$50,000,000,",2021,2024,False
+d125,other,/us/usc/t15/s7706,Enforcement generally,"$25,",2003,2003,False
+d126,tax,/us/usc/t26/s224,Qualified tips,"$25,000",2025,2025,False
+d127,other,/us/usc/t16/s556c,"Reimbursement of employees for property losses resulting from fires, floods, or other casualties",$100,1958,1958,False
+d128,tax,/us/usc/t26/s6679,"Failure to file returns, etc., with respect to foreign corporations or foreign partnerships","$10,000",1962,2018,False
+d129,tax,/us/usc/t26/s4980C,Requirements for issuers of qualified long-term care insurance contracts,$100,1996,1996,False
+d130,tax,/us/usc/t26/s7431,Civil damages for unauthorized inspection or disclosure of returns and return information,"$1,000",1982,2019,False
+d131,other,/us/usc/t42/s2996i,Financing,"$90,000,000",1974,1977,False
+d132,tax,/us/usc/t26/s7215,Offenses with respect to collected taxes,"$5,000,",1958,1983,False
+d133,other,/us/usc/t38/s5701,Confidential nature of claims,"$20,000",1958,2017,False
+d134,tax,/us/usc/t26/s7272,Penalty for failure to register or reregister,$50,1954,2005,False
+d135,other,/us/usc/t45/s359,Penalties,"$1,000",1938,1938,False
+d136,other,/us/usc/t22/s287b–1,Additional report on other United States contributions to the United Nations,"$100,000,",2016,2016,False
+d137,tax,/us/usc/t26/s1,Tax imposed,"$17,544,",1954,2025,True
+d138,other,/us/usc/t42/s7651j,Excess emissions penalty,"$2,000",1955,1990,True
+d139,other,/us/usc/t18/s641,"Public money, property or records","$1,000,",1948,2004,False
+d140,tax,/us/usc/t26/s5602,Penalty for tax fraud by distiller,"$10,000,",1958,1958,False
+d141,tax,/us/usc/t26/s4945,Taxes on taxable expenditures,"$20,000",1969,2014,False
+d142,tax,/us/usc/t26/s181,Treatment of certain qualified productions,"$15,000,000",2004,2025,False
+d143,tax,/us/usc/t26/s6662,Imposition of accuracy-related penalty on underpayments,"$5,000",1989,2025,False
+d144,other,/us/usc/t49/s325,Advisory committees,$100,1983,1983,False
+d145,other,/us/usc/t22/s284cc,Nineteenth replenishment,"$3,004,200,000",2020,2020,False
+d146,other,/us/usc/t46/s70506,Penalties,"$5,000",2006,2016,False
+d147,tax,/us/usc/t26/s6113,Disclosure of nondeductibility of contributions,"$100,000",1987,1987,False
+d148,other,/us/usc/t33/s701r,"Protection of highways, bridge approaches, lighthouses, public works, and nonprofit public services","$50,000,000",1946,2025,False
+d149,other,/us/usc/t16/s831c,"Corporate powers generally; eminent domain; construction of dams, transmission lines, etc.",$500,1933,2004,False
+d150,other,/us/usc/t42/s10406,Formula grants to States,$5,2010,2010,False
+d151,other,/us/usc/t12/s1750g,Insurance of additional mortgages,"$5,000,000",1934,1967,False
+d152,tax,/us/usc/t26/s7232,"Failure to register or reregister under section 4101, false representations of registration status, etc.","$10,000,",1954,2005,False
+d153,tax,/us/usc/t26/s45AA,Military spouse retirement plan eligibility credit for small employers,$300,2022,2022,False
+d154,other,/us/usc/t47/s906,Wireless supply chain innovation and multilateral security,"$50,000,000",2021,2023,False
+d155,other,/us/usc/t37/s308c,Special pay: bonus for affiliation or enlistment in the Selected Reserve,"$20,000",1978,2017,False
+d156,other,/us/usc/t38/s3222,Contributions; matching fund,$100,1976,1991,False
+d157,tax,/us/usc/t26/s7502,Timely mailing treated as timely filing and paying,"$20,000",1954,1998,False
+d158,other,/us/usc/t42/s608,Prohibitions; requirements,$175,1935,2012,False
+d159,other,/us/usc/t25/s1813,Construction of new facilities,"$400,000",1978,1998,False
+d160,other,/us/usc/t49/s14708,Dispute settlement program for household goods carriers,"$10,000",1995,2005,False
+d161,tax,/us/usc/t26/s132,Certain fringe benefits,"$5,",1984,2025,True
+d162,other,/us/usc/t19/s1341,Interference with functions of Commission,"$1,000",1930,1930,False
+d163,other,/us/usc/t2/s901,Enforcing discretionary spending limits,"$710,688,000,000",1985,2023,False
+d164,tax,/us/usc/t26/s145,Qualified 501(c)(3) bond,"$150,000,000",1986,2017,False
+d165,other,/us/usc/t12/s1715z–11a,Disposition of HUD-owned properties,$1,1996,2006,False
+d166,other,/us/usc/t12/s1972,Certain tying arrangements prohibited; correspondent accounts,"$5,000",1970,2010,False
+d167,other,/us/usc/t38/s5503,Hospitalized veterans and estates of incompetent institutionalized veterans,$90,1958,2025,False
+d168,tax,/us/usc/t26/s72,Annuities; certain proceeds of endowment and life insurance contracts,"$5,000",1954,2022,True
+d169,other,/us/usc/t15/s1004,Penalties,$100,1944,1944,False
+d170,other,/us/usc/t14/s2504,Computation of retired pay,$1,1949,2018,False
+d171,tax,/us/usc/t26/s1401,Rate of tax,"$200,000",1954,2014,False
+d172,other,/us/usc/t7/s7465,Required terms in order,"$1,000",1996,1996,False
+d173,other,/us/usc/t15/s9053,Special Inspector General for Pandemic Recovery,"$25,000,000",2020,2020,False
+d174,other,/us/usc/t21/s360nn,"Inspection, records, and reports","$50,",1938,1993,False
+d175,other,/us/usc/t10/s8262,Higher retired grade and pay for members who serve satisfactorily under temporary appointments,"$1,",1956,2021,False
+d176,other,/us/usc/t12/s2279aa–13,Authority to issue obligations to cover guarantee losses of Corporation,"$1,500,000,000",1988,1996,False
+d177,other,/us/usc/t10/s1124,"Cash awards for disclosures, suggestions, inventions, and scientific achievements","$25,000,",1965,2002,False
+d178,tax,/us/usc/t26/s30D,Clean vehicle credit,"$80,000",2008,2025,False
+d179,other,/us/usc/t36/s510,Disclosure of and prohibition on certain donations,$200,2002,2002,False
+d180,other,/us/usc/t11/s330,Compensation of officers,$105,1978,2026,False
+d181,other,/us/usc/t7/s4908,Assessment procedures,"$1,000",1985,1993,False
+d182,other,/us/usc/t33/s2704,Limits on liability,$950,1990,2018,True
+d183,other,/us/usc/t18/s1031,Major fraud against the United States,"$1,000,000,",1988,2009,False
+d184,tax,/us/usc/t26/s6715A,Tampering with or failing to maintain security requirements for mechanical dye injection systems,"$1,000",2004,2004,False
+d185,other,/us/usc/t10/s2805,Unspecified minor construction,"$9,000,000",1982,2025,False
+d186,other,/us/usc/t15/s241,Penalty for selling lime in unmarked barrels and containers,$100,1916,1916,False
+d187,other,/us/usc/t42/s10156,Interim Storage Fund,$15,1983,1983,False
+d188,other,/us/usc/t38/s5508,Periodic onsite reviews of institutional fiduciaries,"$50,000,",2004,2004,False
+d189,other,/us/usc/t18/s1919,False statement to obtain unemployment compensation for Federal service,"$1,000",1966,1966,False
+d190,tax,/us/usc/t26/s6428B,2021 recovery rebates to individuals,"$7,500",2021,2021,False
+d191,other,/us/usc/t42/s300ff–27,State application,$2,1944,2009,False
+d192,other,/us/usc/t7/s8204,Limitations on assistance,"$75,000,",2002,2014,False
+d193,other,/us/usc/t48/s1933,Supplemental provisions,"$250,000",1986,2008,False
+d194,other,/us/usc/t33/s1259,Training grants and contracts,"$500,000",1948,1977,False
+d195,other,/us/usc/t28/s1409,Venue of proceedings arising under title 11 or arising in or related to cases under title 11,"$15,000,1",1984,2019,False
+d196,other,/us/usc/t10/s2577,Disposal of recyclable materials,"$10,000,000,",1982,2019,False
+d197,other,/us/usc/t15/s278f,Fire Research Center,"$119,000",1901,1979,False
+d198,tax,/us/usc/t26/s6096,Designation by individuals,$3,1966,1993,False
+d199,other,/us/usc/t50/s3099,Vulnerability assessments of major systems,"$40,000,000",1947,2010,False
+d200,tax,/us/usc/t26/s6654,Failure by individual to pay estimated income tax,"$150,000,",1954,2018,False
+d201,other,/us/usc/t12/s1786,Termination of insured credit union status; cease and desist orders; removal or suspension from office; procedure,"$1,000,000",1934,2010,False
+d202,other,/us/usc/t12/s1831q,FDIC affordable housing program,"$114,000",1950,2000,False
+d203,tax,/us/usc/t26/s1033,Involuntary conversions,"$100,000",1954,2018,False
+d204,other,/us/usc/t3/s104,Salary of the Vice President,$100,1948,1994,False
+d205,other,/us/usc/t10/s511,College First Program,$225,2004,2023,False
+d206,tax,/us/usc/t26/s2503,Taxable gifts,"$1,000,",1954,2017,True
+d207,other,/us/usc/t42/s10364,Water management improvement,"$5,000,000",2009,2026,False
+d208,other,/us/usc/t42/s4541,Congressional findings and declaration of purpose,"$43,000,000,000",1974,1980,False
+d209,other,/us/usc/t15/s1194,Administration and enforcement,"$1,000",1953,2008,True
+d210,other,/us/usc/t20/s1082,Legal powers and responsibilities,"$25,000",1986,2022,False
+d211,tax,/us/usc/t26/s6039E,Information concerning resident status,$500,1986,1988,False
+d212,other,/us/usc/t50/s4531,Presidential authorization for the national defense,"$50,000,000,",1950,2009,False
+d213,tax,/us/usc/t26/s848,Capitalization of certain policy acquisition expenses,"$5,000,000",1990,2017,False
+d214,tax,/us/usc/t26/s3134,Employee retention credit for employers subject to closure due to COVID–19,"$1,000,000",2021,2025,False
+d215,other,/us/usc/t15/s78fff–3,SIPC advances,"$500,000",1978,2010,True
+d216,other,/us/usc/t40/s8711,National Capital Planning Commission,$100,2002,2011,False
+d217,other,/us/usc/t30/s228,Prospecting permits and leases to persons of lands not withdrawn; terms and conditions of; fraud of claimants,$250,1920,1920,False
+d218,other,/us/usc/t51/s30902,Charles “Pete” Conrad Astronomy Awards,"$3,000",2010,2010,False
+d219,other,/us/usc/t38/s3013,Duration of basic educational assistance,"$1,200",1984,2001,False
+d220,tax,/us/usc/t26/s9509,Oil Spill Liability Trust Fund,"$750,000,000",1986,2022,False
+d221,tax,/us/usc/t26/s9042,Criminal penalties,"$10,000,",1974,1974,False
+d222,other,/us/usc/t18/s2259A,Assessments in child pornography cases,"$50,000",2018,2018,True
+d223,other,/us/usc/t41/s6102,Exceptions from advertising requirement,"$25,000",2011,2022,False
+d224,tax,/us/usc/t26/s6721,Failure to file correct information returns,"$3,000,000",1986,2018,True
+d225,tax,/us/usc/t26/s225,Qualified overtime compensation,"$150,000",2025,2025,False
+d226,other,/us/usc/t15/s694b,Surety bond guarantees,"$6,500,000,",1970,2015,True
+d227,tax,/us/usc/t26/s6426,"Credit for alcohol fuel, biodiesel, and alternative fuel mixtures",$1.25,2004,2025,False
+d228,other,/us/usc/t41/s1710,Public-private competition required before conversion to contractor performance,"$10,000,000",2011,2011,False
+d229,other,/us/usc/t29/s765,"Disability, Independent Living, and Rehabilitation Research Advisory Council",$150,1998,2022,False
+d230,other,/us/usc/t30/s283,Lands containing valuable deposits not covered by permits or leases; authority to lease; acreage; conditions; renewals; exemptions from rentals and royalties; suspension of operations,$1,1927,1948,False
+d231,other,/us/usc/t47/s24,Vessels laying cables; signals; avoidance of buoys,$500,1888,1888,False
+d232,tax,/us/usc/t26/s6041A,Returns regarding payments of remuneration for services and direct sales,"$5,000",1982,2025,False
+d233,tax,/us/usc/t26/s274,"Disallowance of certain entertainment, etc., expenses",$600,1962,2025,False
+d234,tax,/us/usc/t26/s6700,"Promoting abusive tax shelters, etc.","$1,000",1982,2018,False
+d235,other,/us/usc/t42/s231,Service and supply fund; uses; reimbursement,"$250,000",1945,1983,False
+d236,other,/us/usc/t22/s3385,Reports and audits,"$5,000",2022,2022,False
+d237,other,/us/usc/t5/s9903,Attracting highly qualified experts,"$50,000",2003,2011,False
+d238,tax,/us/usc/t26/s5354,Bond,"$50,000",1958,1996,False
+d239,tax,/us/usc/t26/s4481,Imposition of tax,$550,1956,2021,False
+d240,tax,/us/usc/t26/s6695B,Penalty for substantial misstatements on certification provided by supplier,"$100,000,",2025,2025,False
+d241,other,/us/usc/t42/s16298c,National Energy Technology Laboratory reforms,"$25,000",2020,2020,False
+d242,other,/us/usc/t33/s2215,"Feasibility studies; planning, engineering, and design","$1,000,000,",1986,2007,False
+d243,tax,/us/usc/t26/s6674,Fraudulent statement or failure to furnish statement to employee,"$50,",1954,1965,False
+d244,other,/us/usc/t34/s12591,Quality assurance and proficiency testing standards,"$250,000",1994,2022,False
+d245,tax,/us/usc/t26/s6050R,Returns relating to certain purchases of fish,$600,1996,1998,False
+d246,other,/us/usc/t31/s3803,Hearing and determinations,"$1,000,000",1986,2024,True
+d247,other,/us/usc/t12/s4719,Grants to establish loan-loss reserve funds,"$2,500",2010,2010,False
+d248,other,/us/usc/t22/s6217,Global internet freedom,"$49,000,000",2022,2022,False
+d249,other,/us/usc/t15/s1243,"Manufacture, sale, or possession within specific jurisdictions; penalty","$2,000",1958,1958,False
+d250,other,/us/usc/t46/s42106,Other actions to remedy unfavorable conditions,"$1,000,000",2006,2006,False
+d251,tax,/us/usc/t26/s7210,Failure to obey summons,"$1,000,",1954,1988,False
+d252,other,/us/usc/t33/s1298,Cost effectiveness,"$10,000,000",1948,1981,False
+d253,tax,/us/usc/t26/s6102,Computations on returns or other documents,$1,1954,1976,False
+d254,other,/us/usc/t16/s836,Authorization to license construction and operation; licensing conditions,"$15,000,000",1957,1977,False
+d255,other,/us/usc/t7/s8107,Rural Energy for America Program,"$80,000",2008,2018,False
+d256,other,/us/usc/t15/s1639e,Appraisal independence requirements,"$10,000",2010,2018,False
+d257,tax,/us/usc/t26/s664,Charitable remainder trusts,"$5,000",1969,2018,True
+d258,other,/us/usc/t42/s12872,Planning grants,"$200,000,",1990,1992,False
+d259,other,/us/usc/t22/s1623,Claims,"$5,000",1950,1998,False
+d260,tax,/us/usc/t26/s7262,Violation of occupational tax laws relating to wagering—failure to pay special tax,"$1,000",1954,1954,False
+d261,other,/us/usc/t21/s1532,Program authorization,"$125,000",1997,2019,False
+d262,other,/us/usc/t43/s1350,Remedies and penalties,"$100,000,",1953,1990,True
+d263,other,/us/usc/t20/s1070a,Federal Pell Grants: amount and determinations; applications,"$5,",1986,2025,False
+d264,tax,/us/usc/t26/s5821,Making tax,$0,1968,2025,False
+d265,other,/us/usc/t7/s7484,Required terms in orders,"$1,000",1996,1996,False
+d266,other,/us/usc/t42/s18014,Treatment of expatriate health plans under ACA,"$1,000,000",2014,2014,False
+d267,other,/us/usc/t43/s3204,Critical maintenance and repair,"$50,000,000",2021,2021,False
+d268,tax,/us/usc/t26/s5608,Penalty and forfeiture for fraudulent claims for export drawback or unlawful relanding,"$5,000,",1958,1965,False
+d269,tax,/us/usc/t26/s3,Tax tables for individuals,"$20,000",1954,1986,False
+d270,other,/us/usc/t43/s505,Drainage facilities and minor construction in irrigation works; contracts with repayment organizations; limitation on costs; submission of contract to Congress,"$200,000,",1956,1956,False
+d271,other,/us/usc/t15/s1681j,Charges for certain disclosures,$8,1970,2010,True
+d272,other,/us/usc/t42/s16532,Nuclear science talent expansion program for institutions of higher education,"$500,000",2007,2011,False
+d273,other,/us/usc/t42/s15208,Law enforcement tribute acts,"$150,000",2002,2006,False
+d274,other,/us/usc/t12/s1795d,Capital stock,$50,1934,1980,False
+d275,tax,/us/usc/t26/s4980D,Failure to meet certain group health plan requirements,"$500,000",1996,2026,False
+d276,tax,/us/usc/t26/s474,Simplified dollar-value LIFO method for certain small businesses,"$5,000,000",1981,1986,True
+d277,other,/us/usc/t7/s1433c–1,Advance recourse loans,"$50,000",1986,2004,False
+d278,tax,/us/usc/t26/s460,Special rules for long-term contracts,"$1,000,000,",1986,2025,False
+d279,tax,/us/usc/t26/s2523,Gift to spouse,"$10,000",1954,2018,False
+d280,other,/us/usc/t49/s14904,Additional rate violations,"$2,000",1995,1995,False
+d281,other,/us/usc/t31/s5322,Criminal penalties,"$100,000",1982,2021,False
+d282,other,/us/usc/t10/s6282,Transfer of weapons activities funds,"$5,000,000",2025,2025,False
+d283,tax,/us/usc/t26/s861,Income from sources within the United States,"$3,000",1954,2018,False
+d284,tax,/us/usc/t26/s6427,Fuels not used for taxable purposes,$750,1970,2022,False
+d285,other,/us/usc/t10/s6281,Transfer of defense environmental cleanup funds,"$5,000,000",2025,2025,False
+d286,other,/us/usc/t42/s4577,"Grants and contracts for demonstration of new and more effective drug and alcohol abuse prevention, treatment, and rehabilitation programs","$250,000,",1974,1983,False
+d287,other,/us/usc/t18/s2522,Enforcement of the Communications Assistance for Law Enforcement Act,"$10,000",1994,1994,False
+d288,tax,/us/usc/t26/s6428,2020 recovery rebates for individuals,"$112,500",2020,2020,False
+d289,tax,/us/usc/t26/s613A,Limitations on percentage depletion in case of oil and gas wells,"$5,000,000",1975,2018,False
+d290,tax,/us/usc/t26/s7203,"Willful failure to file return, supply information, or pay tax","$25,000",1954,1990,False
+d291,other,/us/usc/t46/s4711,Abandonment of vessels prohibited,$500,2025,2025,False
+d292,other,/us/usc/t49/s42121,Protection of employees providing air safety information,"$1,000",2000,2024,False
+d293,other,/us/usc/t38/s1741,Criteria for payment,$8.70,1958,2021,False
+d294,other,/us/usc/t7/s6c,Prohibited transactions,"$5,000,000",1922,2012,False
+d295,other,/us/usc/t40/s6137,Penalties,$100,2002,2004,False
+d296,other,/us/usc/t18/s2520,Recovery of civil damages authorized,$500,1968,2018,False
+d297,tax,/us/usc/t26/s4965,Excise tax on certain tax-exempt entities entering into prohibited tax shelter transactions,"$20,000",2006,2014,False
+d298,other,/us/usc/t11/s547,Preferences,"$5,000.11",1978,2020,False
+d299,tax,/us/usc/t26/s743,Special rules where section 754 election or substantial built-in loss,"$250,000",1954,2017,False
+d300,tax,/us/usc/t26/s5871,Penalties,"$10,000,",1968,1984,False
+d301,other,/us/usc/t18/s1344,Bank fraud,"$1,000,000",1984,1990,False
+d302,tax,/us/usc/t26/s6157,Payment of Federal unemployment tax on quarterly or other time period basis,$100,1969,1989,False
+d303,other,/us/usc/t42/s16251,Production incentives for cellulosic biofuels,"$100,000,000",2005,2005,False
+d304,other,/us/usc/t7/s1736r,Trade negotiations policy,"$24,000,000,000",1985,1996,False
+d305,other,/us/usc/t30/s30,"Adverse claims; oath of claimants; requisites; waiver; stay of land office proceedings; judicial determination of right of possession; successful claimants’ filing of judgment roll, certificate of labor, and description of claim in land office, and acreage and fee payments; issuance of patents for entire or partial claims upon certification of land office proceedings and judgment roll; alienation of patent title",$5,1925,1946,False
+d306,tax,/us/usc/t26/s45N,Mine rescue team training credit,"$10,000",2006,2020,False
+d307,other,/us/usc/t18/s653,Disbursing officer misusing public funds,"$1,000",1948,1996,False
+d308,tax,/us/usc/t26/s7435,Civil damages for unauthorized enticement of information disclosure,"$500,000",1996,1996,False
+d309,other,/us/usc/t15/s6309,Enforcement,"$20,000,",1996,2026,False
+d310,tax,/us/usc/t26/s4946,Definitions and special rules,"$20,000",1969,2000,False
+d311,tax,/us/usc/t26/s6717,Refusal of entry,"$1,000",2004,2004,False
+d312,other,/us/usc/t8/s1255a,"Adjustment of status of certain entrants before January 1, 1982, to that of person admitted for lawful residence","$10,000",1952,2014,False
+d313,tax,/us/usc/t26/s36,First-time homebuyer credit,"$4,000",2008,2010,False
+d314,tax,/us/usc/t26/s6682,False information with respect to withholding,$500,1966,1983,False
+d315,other,/us/usc/t18/s1158,Counterfeiting Indian Arts and Crafts Board trade mark,"$1,000,000",1948,1994,False
+d316,other,/us/usc/t18/s982,Criminal forfeiture,"$100,000",1986,2012,False
+d317,other,/us/usc/t42/s1301,Definitions,"$40,000",1935,1997,False
+d318,tax,/us/usc/t26/s9033,Eligibility for payments,$250,1974,1976,False
+d319,other,/us/usc/t18/s658,Property mortgaged or pledged to farm credit agencies,"$1,000,",1948,1999,False
+d320,tax,/us/usc/t26/s41,Credit for increasing research activities,"$250,000",1981,2025,True
+d321,other,/us/usc/t18/s175c,Variola virus,"$2,000,000",2004,2004,False
+d322,other,/us/usc/t16/s2408,Criminal offenses,"$10,000,",1978,1978,False
+d323,tax,/us/usc/t26/s74,Prizes and awards,"$1,000,000",1954,2021,False
+d324,tax,/us/usc/t26/s38,General business credit,"$12,500",1984,2022,False
+d325,other,/us/usc/t12/s1701y,National Homeownership Foundation,$100,1968,2004,False
+d326,other,/us/usc/t10/s8475,Acceptance of guarantees with gifts for major projects,"$1,000,000",1999,2018,False
+d327,other,/us/usc/t46/s10709,Distribution,"$1,500",1983,1986,False
+d328,tax,/us/usc/t26/s45J,Credit for production from advanced nuclear power facilities,"$125,000,000",2005,2018,True
+d329,other,/us/usc/t46/s51320,Acceptance of guarantees with gifts for major projects,"$1,000,000",2017,2017,False
+d330,other,/us/usc/t16/s460l–31,Findings,"$100,000",1992,1992,False
+d331,tax,/us/usc/t26/s692,"Income taxes of members of Armed Forces, astronauts, and victims of certain terrorist attacks on death","$10,000",1954,2014,False
+d332,tax,/us/usc/t26/s6621,Determination of rate of interest,"$100,000",1975,2019,False
+d333,other,/us/usc/t20/s7345a,Grant program authorized,"$265,000,000",2002,2015,False
+d334,other,/us/usc/t42/s291f,Payments for construction or modernization,"$100,000,",1944,1970,False
+d335,tax,/us/usc/t26/s530A,Trump accounts,"$100,",2025,2025,True
+d336,tax,/us/usc/t26/s7702B,Treatment of qualified long-term care insurance,$175,1996,2006,True
+d337,other,/us/usc/t29/s1389,De minimis rule,"$100,000,",1980,1980,False
+d338,other,/us/usc/t7/s1642,Enforcement by President,"$1,000",1949,1949,False
+d339,tax,/us/usc/t26/s7705,Certified professional employer organizations,"$1,000,000",2014,2014,False
+d340,tax,/us/usc/t26/s6709,Penalties with respect to mortgage credit certificates,$200,1984,1986,False
+d341,other,/us/usc/t46/s70041,Regattas and marine parades,"$5,000",2018,2018,False
+d342,other,/us/usc/t46/s10508,General penalties,"$5,000",1983,1993,False
+d343,other,/us/usc/t12/s1715k,Rehabilitation and neighborhood conservation housing insurance,"$25,000",1934,2026,False
+d344,tax,/us/usc/t26/s7214,Offenses by officers and employees of the United States,"$5,000",1954,1976,False
+d345,tax,/us/usc/t26/s6695A,Substantial and gross valuation misstatements attributable to incorrect appraisals,"$1,000,",2006,2007,False
+d346,tax,/us/usc/t26/s45Q,Credit for carbon oxide sequestration,$10,2008,2025,True
+d347,tax,/us/usc/t26/s6017,Self-employment tax returns,$400,1954,1954,False
+d348,other,/us/usc/t34/s12201,Community development corporation improvement grants,"$75,000",1994,1994,False
+d349,other,/us/usc/t20/s1087e,Terms and conditions of loans,"$50,000",1986,2025,False
+d350,other,/us/usc/t28/s3015,Discovery as to debtor’s financial condition,"$50,000",1990,1990,False
+d351,other,/us/usc/t16/s783,Punishment for violations of law; liability of vessels,"$500,",1914,1914,False
+d352,other,/us/usc/t16/s441l,Exchange of lands; transfer from Federal agency to administrative jurisdiction of Secretary; terms and conditions of purchase,$100,1968,1978,False
+d353,other,/us/usc/t42/s300x–26,Sale of tobacco products to individuals under age of 21,"$1,000,000",1944,2022,False
+d354,tax,/us/usc/t26/s7325,"Personal property valued at $100,000 or less","$100,000",1954,1986,False
+d355,tax,/us/usc/t26/s509,Private foundation defined,"$5,000",1969,2006,False
+d356,other,/us/usc/t16/s469h,Comprehensive plan for Reserve Development,"$2,500,000",1964,1980,False
+d357,other,/us/usc/t14/s936,Confidentiality of medical quality assurance records; qualified immunity for participants,"$20,000",1992,2018,False
+d358,tax,/us/usc/t26/s45T,Auto-enrollment option for retirement savings options provided by small employers,$500,2019,2019,False
+d359,other,/us/usc/t8/s1325,Improper entry by alien,"$250,000,",1952,1996,False
+d360,other,/us/usc/t12/s1831f,Brokered deposits,"$10,000,000,000",1950,2026,False

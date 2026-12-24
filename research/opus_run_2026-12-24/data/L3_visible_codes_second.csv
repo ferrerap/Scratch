@@ -1,0 +1,118 @@
+cid,household_visible,covers_road_fuel,confidence,comment
+c014,no,no,high,Rates on fossil fuel used for power generation only
+c003,yes,yes,high,Excise on petrol mineral oil and gas
+c026,yes,yes,high,Component of gasoline excise
+c017,no,no,high,F-gas tax
+c020,yes,yes,high,Per-unit tax on liquid fuels; LPG heating use excluded
+c042,no,no,high,State tax on stationary source emissions
+c006,no,no,high,Emissions of thermal energy producers
+c025,no,no,high,Industrial facility levy above EU ETS price
+c081,no,yes,high,Allowance system; fuel distributors covered from first period
+c021,yes,yes,high,Specific tax on liquid fuels per unit
+c065,no,no,high,Allowance system for buildings and factories
+c078,no,no,high,Performance standard for large industry and power
+c035,no,no,high,State tax on stationary sources
+c085,no,yes,high,Allowance system on fuel suppliers and gas utilities
+c076,no,no,high,Allowance system for power generators
+c114,no,no,high,Allowance system for installations not under CO2 tax
+c011,yes,yes,high,Mineral oil and gas carbon charge incl petrol and diesel
+c013,no,yes,high,Upstream add-on on crude import and extraction; cost reaches road fuel
+c091,yes,yes,high,Per-litre fuel tax; heating fuel rebated at point of sale
+c027,yes,yes,high,Per-litre carbon tax on petrol and diesel
+c096,no,no,high,Output-based standard for industrial facilities
+c100,yes,yes,low,Per-litre equivalent duty on distributors; rate derived yearly from revenue target
+c062,no,no,high,Output-based system for industrial facilities
+c068,no,no,high,Allowances; transport left out at launch and buses added later
+c092,yes,yes,high,Per-litre on gasoline and diesel; furnace oil zero-rated
+c036,no,no,high,State tax on stationary sources
+c075,no,no,high,Allowance system for industry and aviation
+c048,no,no,high,Allowance system for industrial installations
+c106,no,yes,high,Emission reduction obligation incl fuel suppliers and gas distributors
+c083,no,no,high,Credit trading for industrial stationary sources
+c055,no,yes,high,Certificate obligation on fuel suppliers despite fixed price
+c030,yes,no,low,Excise per tonne incl household LPG; petrol and diesel not raised
+c064,no,no,high,Allowance system for large buildings and factories
+c015,yes,yes,high,Carbon component in fuel excise; 2014 motor fuel effect offset
+c072,no,no,high,Allowance system for heavy industry and power
+c032,no,no,low,Mining emissions tax; legal text and fuel base not found
+c098,no,no,high,Output-based system for large facilities
+c112,no,no,high,Allowances for organisations' energy use; transport excluded
+c012,no,no,high,Emissions tax on stationary sources
+c005,yes,yes,high,Excise on oil gas and coal; diesel covered; 1992 petrol coverage unconfirmed
+c066,no,yes,high,Allowance system; fuel suppliers join in second period by original design
+c077,no,no,high,Facility benchmark system
+c061,no,yes,high,Allowance system; large road freight companies covered
+c071,no,no,high,Allowance system; first phase power steel cement petrochemicals
+c038,no,no,high,State tax on stationary sources
+c086,no,no,low,Unit obligation; transport fuel excluded; separate fuel credit cuts hit business
+c044,no,no,high,State tax on stationary source emissions
+c028,yes,yes,high,CO2 element added to hydrocarbon excise
+c102,no,no,high,Tax on EU ETS installations with free allowances
+c016,yes,yes,high,Per-unit excise at import or sale; natural gas zero-rated
+c087,yes,yes,high,Per-litre and per-GJ levy incl home heating gas
+c093,yes,yes,high,Fuel tax on motor fuels
+c115,no,no,high,Tax on stationary emitters above one million tons
+c052,no,yes,high,Facility baselines; first-year list includes Toll and Sydney buses
+c054,no,no,high,Intensity-based allowances; power sector first
+c019,no,no,high,Tax on boilers and turbines from 50 MWth
+c109,no,no,high,Certificate obligation on electricity retailers
+c008,yes,no,high,Levy on heating fuels; motor fuels excluded
+c080,no,no,high,Performance standard for industrial facilities
+c079,no,no,high,Output-based system for industrial emitters
+c040,no,no,low,State emissions tax on fixed sources; from own knowledge
+c007,no,no,high,Tax on combustion installations outside EU ETS
+c111,no,no,low,Voluntary allowance scheme; transport exclusion not confirmed
+c090,yes,yes,high,Per-unit fuel charge incl petrol and heating gas
+c069,no,no,high,Allowances; first phase had aviation ports and rail but no road
+c084,no,no,high,Output-based system for large industry
+c063,no,no,high,Allowance system for power plants
+c023,yes,yes,high,Carbon fuel levy in cents per litre alongside facility tax
+c024,yes,yes,high,Excise component on mineral oils LPG and gas
+c049,no,yes,high,Allowance system; liquid fuel suppliers phased in
+c060,no,no,high,Intensity-based credits for industry
+c018,yes,yes,high,Add-on to fuel excise
+c101,yes,yes,low,Fuel CO2 tax; 1996 decree unavailable so motor fuel start unconfirmed
+c103,yes,yes,high,Excise rates raised on petrol and other mineral oils
+c097,no,no,high,Intensity targets for large facilities
+c029,yes,yes,high,Tax on petrol diesel gas and heating oil
+c082,no,no,high,Output-based system for industry and power
+c034,no,no,high,Tax on operators holding emission permits
+c046,no,no,high,Per-ton fee on large registered facilities
+c043,no,no,high,Tax on stationary sources
+c041,no,no,high,State tax on fixed sources
+c033,no,no,high,Levy on gas flaring upstream
+c108,no,no,high,Allowance pilot for energy and industry stationary sources
+c089,yes,yes,high,Per-unit fuel tax incl petrol and heating gas
+c050,no,no,high,Allowance system for power and industry
+c009,yes,no,high,Swiss-style levy on heating fuels; motor fuels not levied
+c031,no,no,high,Fee on large power and manufacturing emitters
+c117,yes,no,low,Tax on gas and electricity bills; exact rate basis not found
+c067,no,yes,high,Allowance system; fuel distributors join in second period by design
+c057,no,yes,high,Certificate obligation on fuel suppliers
+c099,no,no,high,LNG facility intensity limit with credits
+c074,no,no,high,Allowance system for industry
+c094,yes,yes,high,Per-litre levy on gasoline and diesel
+c022,no,no,high,Tax on large emitting facilities
+c107,no,yes,high,Compliance instruments on fuel suppliers
+c001,yes,yes,high,Fuel excise; secondary sources say 1990 base included transport fuels
+c004,yes,yes,high,Fuel excise covering households and motor fuels
+c053,no,no,high,Allowance system for large installations
+c039,no,no,high,State tax on stationary sources
+c045,no,no,high,State tax on fixed source emissions
+c110,no,no,high,Certificate obligation on electricity retailers
+c037,no,no,high,State tax on stationary sources
+c058,no,no,high,Intensity-based system for coal power
+c113,no,no,high,Quota system for electricity producers
+c116,no,no,high,Excise on electricity use only; no fuel delivery
+c095,no,yes,low,Allowance system incl fuel suppliers; based on proposal and own knowledge
+c104,yes,yes,high,Tax on sellers of petrol diesel and gas to final consumers
+c059,no,no,high,Allowance pilot for industrial and power facilities
+c010,yes,yes,high,Per-unit tax on petrol diesel and fuel oil
+c051,no,no,high,Allowances; first-phase transport was domestic aviation only
+c073,no,no,high,Allowance system for industrial sectors
+c088,no,yes,high,Allowance system incl fuel suppliers and gas distributors
+c105,no,no,high,State tax on fixed source emissions
+c002,no,no,low,Emission-use fees paid by businesses; separate vehicle engine fee ignored
+c070,no,no,low,Allowances; public road transport appears added after launch
+c056,no,no,high,Allowance system for power industry and aviation
+c047,no,no,high,Allowance system for power and industry

@@ -1,6 +1,6 @@
 # Line 3 findings: how aligning rules fail after they are adopted
 
-Opus run, 2026-12-24. Status: first synthesis. Two coders agreed closely on the drift sample. The carbon table has one coder so far and is not yet audited.
+Opus run, 2026-12-24. Version 2 (replaces the 07:14 UTC copy on Drive). Drift sample: two coders, close agreement. Carbon table: second blind coder and an independent check of 35 outcomes, 16 reversals included.
 
 ## Main results
 
@@ -36,9 +36,11 @@ Dossier 02 says firm-level carbon caps survive where visible consumer charges fa
 | All: share reversed | 7 of 29 | 9 of 88 (p = 0.07) |
 | Without Canada | 3 of 22 | 7 of 73 (p = 0.69) |
 
+A second coder, who worked from design facts only, agreed on visibility for 114 of 117 instruments. With that coding and independently checked outcomes the comparison is weaker still: 6 of 32 against 9 of 85 (p = 0.35), and 3 of 24 against 7 of 71 without Canada (p = 0.71).
+
 The pattern is mostly Canada. A model that also allows for age, Canada and level of government leaves a wide, inconclusive range (odds ratio 2.3, p = 0.17). So the claim is not refuted either. In four Canadian cases one government dropped the consumer charge and kept the industrial price, which is the best evidence for it.
 
-**7. Rules are most fragile early.** [exploratory] 10 of the 16 carbon reversals came within three years of the start: 3.3 per 100 instrument-years, against 1.3 in years 3 to 8 and 0.5 after that. Part of this is sorting, because weak schemes die first.
+**7. Rules are most fragile early.** [exploratory] 10 of the 16 carbon reversals came within three years of the start: 3.3 per 100 instrument-years, against 1.3 in years 3 to 8 and 0.5 after that. Part of this is sorting, because weak schemes die first. Two of the 16 are arguable: the Northwest Territories tax still applies to large emitters, and Mexico's pilot rules may still govern.
 
 ## What this means for the wider question
 - "More reliably" has a cheap, neglected component: how amounts are written. A general indexing statute did what hundreds of separate sections did not.
@@ -55,5 +57,5 @@ The pattern is mostly Canada. A model that also allows for age, Canada and level
 - Whether an eroded amount matters depends on whether it still binds. We did not test that.
 
 ## Files
-Plan 04_L3B_DRIFT_PLAN.md (fixed before the data were opened) and 04b_L3B_CODEBOOK.md. Data: L3b_sample.csv, L3b_codes_*.csv, L3b_coded.csv, L3_carbon_instruments.csv. Code: L3b_extract_usc.py, L3b_sample.py, L3b_analyse.py, L3_carbon_recheck.py. Tables and literature: L3_durability_evidence.md.
+Plan 04_L3B_DRIFT_PLAN.md (fixed before the data were opened) and 04b_L3B_CODEBOOK.md. Data: L3b_sample.csv, L3b_codes_*.csv, L3b_coded.csv, L3_carbon_instruments.csv. Audit data: L3_visible_codes_second.csv, L3_fate_audit.csv. Code: L3_carbon_audit_merge.py, L3b_extract_usc.py, L3b_sample.py, L3b_analyse.py, L3_carbon_recheck.py. Tables and literature: L3_durability_evidence.md.
 Sources: [US Code, through Public Law 119-162](https://uscode.house.gov/download/download.shtml); [OMB memo M-26-11](https://www.fec.gov/resources/cms-content/documents/OMB-Memo-Cancellation-of-Penalty-Inflation-Adjustments-for-2026.pdf); [Labor Department notice, 27 May 2026](https://www.govinfo.gov/content/pkg/FR-2026-05-27/html/2026-10456.htm); [Ballotpedia on HB 567](https://news.ballotpedia.org/2025/07/11/missouri-governor-signs-law-repealing-provisions-of-2024-paid-sick-leave-and-minimum-wage-ballot-initiative/); [Missouri Independent on Amendment 6](https://missouriindependent.com/2026/11/03/missouri-voters-approve-amendment-6-curbing-lawmakers-power-to-overturn-citizen-laws/).

@@ -1,0 +1,49 @@
+as recorded: 0.682 (n=53) vs 0.529 (n=68) gap 0.153 p=0.065
+audited codes swapped in: 0.686 (n=53) vs 0.529 (n=68) gap 0.156 p=0.062
+controls for health, design, bundling: {'g': (np.float64(0.13), np.float64(0.177)), 'health': (np.float64(-0.06), np.float64(0.514)), 'strong': (np.float64(0.01), np.float64(0.938)), 'bundled': (np.float64(0.13), np.float64(0.161))}
+health: 0.519 (n=9) vs 0.512 (n=41) gap 0.006 p=1.000
+outside health: 0.716 (n=44) vs 0.556 (n=27) gap 0.160 p=0.137
+audits only against information: 0.800 (n=30) vs 0.529 (n=68) gap 0.271 p=0.005
+pay for the outcome against information: 0.562 (n=16) vs 0.529 (n=68) gap 0.033 p=0.808
+S2 disclosure: usable 0.65 (n=18) not 0.37 (n=13) gap 0.28 p=0.100
+--- unplanned: audits
+audits against information, outside health: 0.793 (n=29) vs 0.556 (n=27) gap 0.238 p=0.042
+same, strong designs: 0.857 (n=14) vs 0.523 (n=22) gap 0.334 p=0.027
+{'coal power plants': 2, 'listed firms': 2, 'firms paying payroll tax': 2, 'local government': 2, 'local government procurement': 1, 'environment (industrial pollution)': 1, 'corporate risk-taking': 1, 'city government (information requests)': 1, 'business tax compliance': 1, 'environment (air quality)': 1, 'environment (industrial green innovation)': 1, 'corporate financial reporting': 1, 'environment (business groups)': 1, 'agricultural extension': 1, 'state-owned enterprises': 1, 'manufacturing workplaces': 1, 'municipal government': 1, 'city governments and industry': 1, 'village road projects': 1, 'small firms (tax registration)': 1, 'municipal procurement': 1, 'municipal taxes': 1, 'local government (health)': 1, 'industrial pollution': 1, 'industrial firms': 1, 'employers (wage reporting)': 1}
+                 study_key                                                                  at_risk_outcome           effect design_strength
+row_id                                                                                                                                      
+L1-006           Denny2023       in-party favouritism in procurement (officials' survey-experiment answers)         improved          strong
+L1-007       ZhangDing2026                                                         industrial SO2 emissions         improved        moderate
+L1-013         Babenko2023                                    excessive firm risk (stock return volatility)         improved        moderate
+L1-030     Scartascini2026                                     overall compliance with information requests  no_clear_change          strong
+L1-037         Bergolo2023                                                                VAT paid by firms         improved          strong
+L1-039            Feng2022                                            air pollution (PM2.5, PM10, NO2, SO2)         improved        moderate
+L1-044        Xiaohong2025                                  green innovation efficiency of industrial firms         improved        moderate
+L1-045        Xiaohong2025                                               turning green research into output            worse        moderate
+L1-048        YuanChen2026                                                accrual-based earnings management            worse        moderate
+L1-054            LuWu2026           penalties for violations at same-industry sister firms in other cities  no_clear_change        moderate
+L1-064      AlamKijima2022                extension services delivered to farmers (total performance index)         improved          strong
+L2-006            wang2026                                 investment efficiency of state-owned enterprises         improved        moderate
+L2-007            wang2026                                               violations by firms and executives         improved        moderate
+L2-012             lee2019                                                              plant fatality rate         improved          strong
+L2-027   zhang2024shutdown                                                            particulate emissions         improved        moderate
+L2-044             fei2025                                    quality of corporate environmental disclosure         improved        moderate
+L2-045            avis2018                                                       corruption in later audits         improved          strong
+L2-063    zhang2024taxinfo                                                           financial restatements         improved        moderate
+L2-066            tang2025                                               city energy utilisation efficiency         improved        moderate
+L2-069           lange2026                                     payroll tax remitted: audits against control         improved          strong
+L2-081           olken2007                                     missing expenditures: audits against control         improved          strong
+L2-085          boning2020                                             tax remitted: visits against control         improved          strong
+L3-010        degiorgi2017                                  registration of the firm with the tax authority         improved          strong
+L3-013         bergman2023  breaches of procurement rules (proxied by private lawsuits against the munic...  no_clear_change        moderate
+L3-015      colonnelli2021                         number of local firms in sectors dependent on government         improved          strong
+L3-017         karplus2023                    sulphur dioxide near coal plants while inspectors are present         improved        moderate
+L3-018         karplus2023                             sulphur dioxide 6 to 10 weeks after inspectors leave  no_clear_change        moderate
+L3-041  lopezluzuriaga2019                                        turnover tax reported by local businesses         improved          strong
+L3-048         nichter2020                                                                 infant mortality         improved          strong
+L3-049         nichter2020                                                 women receiving no prenatal care         improved          strong
+L3-050        cuerrier2025  irregularities in heavily punished categories (financial and programme manag...         improved        moderate
+L3-061           duflo2018                                        plant compliance with pollution standards  no_clear_change          strong
+L3-062           duflo2018                                                         mean pollution emissions  no_clear_change          strong
+L3-080             cao2026                                                    emissions of industrial firms         improved        moderate
+L3-089        bjorneby2018                                 wages reported to the tax authority by employers         improved          strong

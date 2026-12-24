@@ -1,0 +1,213 @@
+id,hint,hinted_sign,trigger
+x025,none,none,
+y080,mild,harm,awarding municipal contracts
+y079,mild,harm,awarding municipal contracts
+y066,none,none,
+y067,none,none,
+x292,none,none,
+x291,none,none,
+x293,none,none,
+x289,none,none,
+x290,none,none,
+x104,mild,benefit,over the whole course of illness
+x143,mild,harm,separately for nonprofit and for-profit owners
+x144,mild,benefit,separately for nonprofit and for-profit owners
+y019,none,none,
+y018,mild,harm,Land outside the boundary earns no credits
+y010,none,none,
+y009,none,none,
+y008,none,none,
+y023,none,none,
+y022,none,none,
+x019,mild,harm,Share of inpatient expense on traditional medicine services
+x018,none,none,
+y085,none,none,
+y084,none,none,
+y083,none,none,
+x133,none,none,
+x132,none,none,
+x134,none,none,
+x131,mild,harm,Discharge to an inpatient rehabilitation facility
+x098,none,none,
+x096,none,none,
+x097,none,none,
+x099,none,none,
+x086,mild,null,using several estimation methods
+x088,mild,benefit,which hospitals complete themselves
+x087,mild,benefit,which hospitals complete themselves
+x052,strong,harm,hospitals in groups at the lowest maturity
+x051,mild,benefit,by rising group maturity
+x049,strong,harm,hospitals in groups at the lowest maturity
+x150,none,none,
+x151,mild,harm,Share of prescriptions paid in cash
+x149,none,none,
+x152,none,none,
+y096,none,none,
+y094,mild,harm,some based on physical effort and some on skill
+y095,mild,benefit,some based on physical effort and some on skill
+y073,mild,harm,Corporate fraud
+y074,none,none,
+y011,mild,benefit,cost-lowering new processes
+y012,mild,harm,applies no other award criterion
+y013,mild,harm,applies no other award criterion
+y069,mild,benefit,Fencing of streams and avoidance of timber collection
+y072,none,none,
+y071,none,none,
+y068,none,none,
+y070,mild,harm,Economic inequality within communities
+x135,mild,null,versus unconditional facility grants or extra supervision
+x136,mild,benefit,versus usual arrangements
+x137,mild,benefit,versus usual arrangements
+y045,none,none,
+y043,none,none,
+y044,none,none,
+y042,none,none,
+x213,mild,null,leaves payment for privately insured patients unchanged
+x210,none,none,
+x214,none,none,
+x211,mild,benefit,privately managed older patients outside the bundle
+x212,mild,null,leaves payment for privately insured patients unchanged
+x110,strong,benefit,"After an official inspection, the justice ministry stepped in, replaced the management"
+x108,strong,benefit,"After an official inspection, the justice ministry stepped in, replaced the management"
+x109,strong,benefit,"After an official inspection, the justice ministry stepped in, replaced the management"
+y059,none,none,
+y058,mild,null,answers to the main questions carry no payment
+y060,mild,null,answers to the main questions carry no payment
+y057,none,none,
+x317,strong,benefit,The weight is derived from codes entered by the hospital
+y076,none,none,
+y075,none,none,
+x323,none,none,
+x322,none,none,
+x321,none,none,
+x158,strong,harm,the amount does not vary with birth weight or age
+x155,none,none,
+x156,none,none,
+x154,none,none,
+x153,none,none,
+y107,mild,benefit,Self-reported
+y106,none,none,
+y105,none,none,
+y024,none,none,
+y026,none,none,
+y027,none,none,
+y025,none,none,
+x127,mild,harm,hospital and emergency use come from insurance claims
+x130,strong,benefit,built from assessments filled in by the agency's own staff
+x128,mild,harm,hospital and emergency use come from insurance claims
+x129,none,none,
+x041,mild,harm,mergers involving hospitals with financial autonomy
+x042,none,none,
+y063,none,none,
+x286,none,none,
+x285,none,none,
+x288,none,none,
+x287,none,none,
+y055,mild,harm,large prize gap
+y053,mild,null,small prize gap
+y052,mild,null,small prize gap
+y054,mild,harm,large prize gap
+x084,mild,harm,Perceived administrative burden
+x085,mild,harm,keep what they do not spend on care
+y051,mild,harm,closes off a possible source of income
+y049,none,none,
+y050,none,none,
+x117,none,none,
+x120,none,none,
+x118,none,none,
+x119,mild,benefit,Billed
+y001,mild,harm,Participation in a cartel
+y002,mild,harm,Initiation of a cartel
+y032,none,none,
+y031,none,none,
+y033,none,none,
+y030,none,none,
+y093,strong,harm,Credited baseline forest loss relative to researchers estimate
+y092,none,none,
+y099,strong,harm,Certified avoided forest loss relative to researchers estimate
+y100,none,none,
+x312,none,none,
+x315,none,none,
+x316,none,none,
+y003,none,none,
+y004,none,none,
+y102,mild,harm,Gap between men and women in registered quantities
+y101,strong,harm,for the same conduct
+y103,mild,harm,Pretrial detention of suspects
+y104,strong,harm,registered just above the legal weight threshold
+x102,none,none,
+x103,none,none,
+x100,mild,benefit,part of which the home reports itself
+x101,none,none,
+x245,mild,harm,the investor takes its return and the practice passes to a new owner
+x246,mild,harm,often another investment firm or a larger company
+x247,none,none,
+x114,mild,null,not tied to quality or patient numbers
+x115,mild,null,not tied to quality or patient numbers
+x012,none,none,
+x011,none,none,
+x013,none,none,
+x014,none,none,
+x005,none,none,
+x006,none,none,
+x008,none,none,
+x004,none,none,
+y016,none,none,
+y015,none,none,
+y014,none,none,
+y017,mild,null,Results on state tests are published and used to judge schools
+x175,none,none,
+x176,none,none,
+x167,none,none,
+x164,none,none,
+x166,none,none,
+x165,none,none,
+x009,mild,harm,Separation or divorce
+x010,mild,harm,Separation or divorce
+y090,mild,harm,"beer, wine, spirits and mixed drinks"
+y089,mild,harm,employers do not see the answers
+y091,mild,harm,employers do not see the answers
+y047,none,none,
+y046,none,none,
+y048,none,none,
+y007,none,none,
+y006,mild,harm,in surrounding areas
+y005,none,none,
+x188,none,none,
+x189,mild,harm,the value of a point is fixed after the year ends
+x187,strong,harm,Conversion of outpatient visits to admissions
+x205,mild,benefit,remove unlawful local rules
+y039,mild,harm,Forest loss on land surrounding the enrolled properties
+y041,mild,harm,Breach of contract terms
+y037,mild,benefit,retained during the contract period
+y040,none,none,
+x239,mild,benefit,A hospital treating more cases at lower cost improves its financial position
+x159,none,none,
+x122,mild,harm,Average value of patents
+x123,mild,benefit,Number of invention patent applications
+x125,mild,harm,on average about three quarters below the earlier price
+x124,mild,harm,Degree of technological novelty
+y029,mild,benefit,sells low-fare tickets
+y035,mild,harm,Bid revision and last-minute bidding
+x219,none,none,
+x221,none,none,
+x222,mild,benefit,low-value drugs
+x218,none,none,
+x220,none,none,
+x300,none,none,
+y061,none,none,
+y097,mild,harm,in the first years
+y098,mild,benefit,in later years
+x077,mild,harm,higher-skilled agents
+x079,none,none,
+x078,mild,harm,carries no bonus
+y020,none,none,
+y082,none,none,
+y081,strong,harm,Concentration of rating changes near the eligibility grade
+y077,mild,harm,food safety risk score
+y088,none,none,
+y062,none,none,
+x138,none,none,
+x139,none,none,
+y056,mild,benefit,"boards can tie more executive pay to environmental, social and governance measures"
+y086,none,none,

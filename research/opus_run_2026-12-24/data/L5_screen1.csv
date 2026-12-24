@@ -1,0 +1,72 @@
+cand,keep,reason
+r001,no,off topic: no removal of a decider gain
+r003,yes,GP pay switch fee-for-service vs salary; difference-in-differences
+r005,no,off topic: no removal of a decider gain
+r007,no,qualitative; pharmacist prescribing uptake
+r009,yes,commission disclosure for one product; natural experiment
+r011,no,off topic: no removal of a decider gain
+r013,no,team bonus effort study; no conflicted choice
+r015,no,ESG relevance and performance; off topic
+r017,yes,includes difference-in-differences on 2013 distribution fee cut
+r019,no,off topic: no removal of a decider gain
+r021,no,off topic: no removal of a decider gain
+r023,yes,commission ban vs fee; randomised choice experiment
+r025,yes,reverse change: limits on conflicted MPs lifted; difference-in-differences
+r027,yes,reverse change: pay gap by site opened; difference-in-differences
+r029,no,off topic: no removal of a decider gain
+r031,no,centralised drug procurement; not removal of a gain
+r033,no,country report; not a study
+r035,no,disclosure by rated firms; not the rater conflict
+r037,yes,officials forced off company boards; difference-in-differences
+r039,no,digital payment platform; no change in who keeps fines
+r041,no,lobbying and recalls; no removal
+r043,yes,zero mark-up pricing reform; difference-in-differences
+r045,no,off topic: no removal of a decider gain
+r047,yes,fee-for-service to salary; difference-in-differences; credibility doubtful
+r049,no,off topic: no removal of a decider gain
+r051,no,judge selection method; not a change in gain
+r053,yes,Beijing drug mark-up removal; matched difference-in-differences
+r055,no,short selling and ratings; no conflict removed
+r057,yes,reverse change: drug company payments start; difference-in-differences
+r059,no,off topic: no removal of a decider gain
+r061,no,scoping review; not causal
+r063,no,survey correlations; not causal
+r065,no,off topic: no removal of a decider gain
+r067,no,investor tax credits; off topic
+r069,no,pay-for-performance on targets; not a harmful-choice conflict
+r071,no,off topic: no removal of a decider gain
+r073,yes,auditors randomly assigned and centrally paid; randomised
+r075,yes,Taiwan separation policy; difference-in-differences with control cities
+r077,no,off topic: no removal of a decider gain
+r079,no,analyst non-compete limits; not conflict removal
+r081,yes,hospital reform with zero mark-up; matched difference-in-differences
+r083,no,theory of blind experts; no causal estimate
+r085,no,partner rotation; client still picks and pays auditor
+r087,no,off topic: no removal of a decider gain
+r089,no,disclosure by firms; not a decider conflict
+r091,no,e-prescribing information; no gain changed
+r093,no,automatic air monitoring; no decider gain link
+r095,no,email feedback to GPs; pay unchanged
+r097,no,game theory of rating assignment; no data
+r099,no,off topic: no removal of a decider gain
+r101,no,awards for honesty; no gain removed
+r103,no,off topic: no removal of a decider gain
+r105,no,centralised drug procurement; not removal of a gain
+r107,no,off topic: no removal of a decider gain
+r109,no,herding between rating agencies; no conflict change
+r111,no,off topic: no removal of a decider gain
+r113,no,off topic: no removal of a decider gain
+r115,no,off topic: no removal of a decider gain
+r117,no,legal formalism and sentences; no pay link
+r119,no,cross-sectional generic choice; no reform
+r121,no,off topic: no removal of a decider gain
+r123,no,off topic: no removal of a decider gain
+r125,no,teacher evaluation system; no gain removed
+r127,no,off topic: no removal of a decider gain
+r129,no,off topic: no removal of a decider gain
+r131,yes,medical school gift restriction; difference-in-differences
+r133,no,adviser exits after education rules; not conflict removal
+r135,no,insurance coverage at age 65; not provider conflict
+r137,no,off topic: no removal of a decider gain
+r139,no,off topic: no removal of a decider gain
+r141,yes,zero mark-up drug policy; quantile difference-in-differences

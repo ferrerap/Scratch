@@ -1,0 +1,71 @@
+cand,keep,reason
+r002,0,guide to experiments; no removal of a gain
+r004,0,legal article; no causal estimate
+r006,0,dental therapist trial; no conflict removal
+r008,0,retail margin trading; no conflict removal
+r010,1,local government loses control of its auditor; difference-in-differences
+r012,0,simulation training trial; off topic
+r014,0,audit letters to taxpayers; no conflict removal
+r016,0,aviation sustainability index; off topic
+r018,0,descriptive simulated-patient study; no removal
+r020,0,theory paper; no estimate
+r022,0,advice and crypto holdings; no pay change studied
+r024,0,hospital payment add-on and reporting penalty; not removal
+r026,0,monitoring reports to officials; no conflict removal
+r028,0,survey on athlete pay; no removal
+r030,0,random government audits; auditor independence not changed
+r032,0,teaching model; off topic
+r034,0,drug pilot; off topic
+r036,0,descriptive prescribing trends; no removal
+r038,1,own-student grading replaced by external examiners; difference-in-differences
+r040,0,pharmacist intervention; no conflict removal
+r042,0,dementia care trial; off topic
+r044,0,rating changes and disclosure; no conflict removal
+r046,0,qualitative dispenser study; no removal
+r048,0,patient priorities care; off topic
+r050,0,stroke feeding trials; off topic
+r052,1,doctors gaining or losing own pharmacy; difference-in-differences
+r054,0,statistics overview; off topic
+r056,0,physiotherapy trial; off topic
+r058,1,randomised disclosure of trial funding; disclosure only
+r060,0,insulin delivery trial; off topic
+r062,0,prescribing feedback; no conflict removal
+r064,0,aid agency staffing; no conflict removal
+r066,0,methods review; off topic
+r068,0,decentralisation case study; not causal
+r070,0,trial design theory; off topic
+r072,0,adds a bonus for not prescribing; existing gain not removed
+r074,0,research design review; off topic
+r076,0,descriptive study of sponsor role; not causal
+r078,1,doctors moved from fee-for-service to capitation; difference-in-differences
+r080,1,providers moved from fee-for-service to managed care; difference-in-differences
+r082,0,firearm carry ban; off topic
+r084,0,wage rise and moonlighting; no conflict removal
+r086,0,salary versus fee-for-service but descriptive without comparison group
+r088,1,hospital limits on drug sales representatives; difference-in-differences
+r090,0,housing programme; off topic
+r092,0,faster public filings discipline analysts; conflict itself unchanged
+r094,1,ban on firm donations to politicians; difference-in-differences
+r096,0,suturing training trial; off topic
+r098,0,caries prevention trial; off topic
+r100,0,expert witness gender; no conflict removal
+r102,0,conceptual paper on grading; no estimate
+r104,0,choral judging survey; off topic
+r106,0,student phone app; no conflict removal
+r108,0,dentist stress survey; off topic
+r110,0,trial protocol; off topic
+r112,0,prescription monitoring mandate; no conflict removal
+r114,0,drug price regulation; prescriber or seller conflict not removed
+r116,0,facility fee billing ban; hospital finances not a conflicted decision
+r118,1,more choice of competing checker (reverse change); instrumental variables
+r120,0,qualitative interviews; not causal
+r122,0,broker use and confusion; broker pay not changed
+r124,1,hospital drug mark-up ban; difference-in-differences
+r126,1,fund commissions replaced by flat fee; matched difference-in-differences
+r128,0,memoir; off topic
+r130,0,chiropractic protocol; off topic
+r132,0,court litigation pilot and audit fees; no conflict removal
+r134,0,environmental tax law; no conflict removal
+r136,0,survey recruitment incentives; off topic
+r138,0,aspirin trial; off topic
+r140,0,hip therapy protocol; off topic

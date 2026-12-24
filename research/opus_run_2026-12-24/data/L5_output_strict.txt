@@ -1,0 +1,39 @@
+121 rows 48 studies
+source {'reform_search': 26, 'frame': 22}
+access {'fulltext': 28, 'abstract': 20}
+design_strength {'moderate': 44, 'strong': 4}
+removal_type {'ban_payment': 16, 'split_roles': 12, 'flatten_pay': 11, 'disclosure_only': 5, 'independent_assignment': 3, 'redirect_revenue': 1}
+full_or_partial {'partial': 25, 'full': 23}
+sector {'tertiary public hospitals': 4, 'securities research': 4, 'financial advice': 3, 'primary care': 2, 'health / medicines': 2, 'life insurance': 1, 'mutual fund distribution by banks': 1, 'mortgage advice': 1, 'parliament and listed firms': 1, 'cardiac testing': 1, 'listed firms and government officials': 1, 'urban public hospitals': 1, 'opioid prescribing': 1, 'environmental audit of industrial plants': 1, 'outpatient clinics': 1, 'medical training and psychotropic prescribing': 1, 'primary care clinics': 1, 'elderly outpatient care': 1, 'public hospitals': 1, 'office-based physicians': 1, 'academic medical centres': 1, 'drug company payments to physicians': 1, 'physician prescribing': 1, 'industry payments to surgeons': 1, 'hospital specialists': 1, 'community health centre': 1, 'NHS dentistry': 1, 'environment / public audit': 1, 'health / research': 1, 'health / primary care': 1, 'politics': 1, 'financial advice / pensions': 1, 'financial advice / mortgages': 1, 'financial advice / funds': 1, 'lending / small business': 1, 'home appraisal': 1, 'financial audit': 1, 'policing': 1}
+R1 biased decision
+  ALL: 29 studies 42 rows improved 0.78 [0.64,0.90] worse 0.03
+  frame: 15 studies 22 rows improved 0.78 [0.58,0.94] worse 0.07
+  reform_search: 14 studies 20 rows improved 0.79 [0.57,0.96] worse 0.00
+  strong: 1 studies
+  moderate: 28 studies 41 rows improved 0.77 [0.64,0.90] worse 0.04
+  full: 17 studies 23 rows improved 0.82 [0.65,1.00] worse 0.06
+  partial: 13 studies 19 rows improved 0.71 [0.50,0.88] worse 0.00
+ by type
+  ban_payment: 11 studies 17 rows improved 0.83 [0.62,1.00] worse 0.09
+  flatten_pay: 7 studies 9 rows improved 0.71 [0.43,1.00] worse 0.00
+  independent_assignment: 2 studies 2 rows improved 1.00 [1.00,1.00] worse 0.00
+  split_roles: 9 studies 14 rows improved 0.72 [0.50,0.94] worse 0.00
+ by sector
+  health: 17 studies 26 rows improved 0.80 [0.63,0.94] worse 0.00
+  other: 12 studies 16 rows improved 0.75 [0.50,0.96] worse 0.08
+R2 final outcomes
+  ALL: 20 studies 22 rows improved 0.33 [0.15,0.53] worse 0.25
+  studies with both: 13
+  decision, same studies: 13 studies 17 rows improved 0.92 [0.81,1.00] worse 0.00
+  final, same studies: 13 studies 14 rows improved 0.27 [0.08,0.50] worse 0.23
+  gap 0.46 [0.20,0.70]
+R3 side effects
+  side_access 17 studies, any worse 12
+  side_other 15 studies, any worse 4
+  side_shift 8 studies, any worse 8
+  shift or access: worse in 19 of 23
+R4 full types against flatter pay
+  types 1 to 4: 22 studies 33 rows improved 0.80 [0.67,0.93] worse 0.05
+  type 5: 7 studies 9 rows improved 0.71 [0.29,1.00] worse 0.00
+comparison: disclosure of the conflict only
+  biased decision: 3 studies 3 rows improved 0.67 [0.00,1.00] worse 0.33

@@ -20,7 +20,9 @@ We predicted that amounts whose erosion helps the paying or regulated party (mos
 | the public purse or coverage of the rule (mostly tax limits and size thresholds), n = 95 | 13% | 4% | 17% |
 | nobody; a recipient loses (benefits, loan and pay ceilings), n = 77 | 7% | 1% | 8% |
 
-Section by section, Congress rarely protects anything (7% to 13%). The Federal Civil Penalties Inflation Adjustment Act, as amended in 2015, covers agency-enforced civil fines across the Code at once. Fines it does not reach stay exposed: 32 of 33 sampled tax-code fines are unprotected, with a median loss of 73%. So do criminal fines.
+Section by section, Congress rarely protects anything (7% to 13%). The Federal Civil Penalties Inflation Adjustment Act, as amended in 2015, covers agency-enforced civil fines across the Code at once. Fines it does not reach stay exposed: 32 of 33 sampled tax-code fines are unprotected, with a median loss of 73%.
+
+Criminal fines need care. Most criminal amounts in the sample (often $1,000 or less) are overridden by 18 USC 3571, which lets courts fine up to $250,000 for an individual's felony and $100,000 for a serious misdemeanor. So their loss on paper overstates the practical loss. But the general amounts date from 1984 to 1987, are not indexed either, and have lost about 66%. The same section also allows a fine of twice the gain or loss. That form never erodes, because it scales with the offence.
 
 **4. The general fix has a single point of failure, and it failed this year.** [verified in the original memo]
 The 2015 law ties the yearly rise to the October price index and gives no fallback. The autumn 2025 shutdown meant that index was never produced. OMB memo M-26-11 (17 April 2026) then cancelled the 2026 rise for every agency.
@@ -40,13 +42,13 @@ The pattern is mostly Canada. A model that also allows for age, Canada and level
 
 ## What this means for the wider question
 - "More reliably" has a cheap, neglected component: how amounts are written. A general indexing statute did what hundreds of separate sections did not.
-- Good design for it, on this evidence: cover a whole class of amounts by default, name a fallback index, and set the start value deliberately. [inference]
+- Good design for it, on this evidence: cover a whole class of amounts by default, name a fallback index, and set the start value deliberately. Where possible, state the rule as a share of gain, harm or price, so that no index is needed. [inference]
 - Erosion does not run in one political direction. It loosens fines and minimum cover, but tightens tax thresholds and shrinks benefits.
 - Party loss, not program design, is the strongest predictor of outright repeal in the best US study (Berry, Burden and Howell 2010, 2,059 programs).
 
 ## Limits
 - Amounts are counted, not weighted by the money they govern.
-- Coders assumed that civil fines outside the tax and customs titles are covered by the 2015 law. They did not check each one, so 28% may be too high. If it were zero, the gap in result 2 would close or reverse slightly (8% against 13%).
+- Coders assumed that civil fines outside the tax and customs titles are covered by the 2015 law. The coordinator read all 58 non-tax fines: at least 18 of the 23 marked as covered say "civil penalty" outright, and up to five are doubtful. Whether each agency actually publishes the adjustment was not checked. If it were zero, the gap in result 2 would close or reverse slightly (8% against 13%).
 - For a quarter of unprotected amounts the year was a best reading. Using only confident years, the median loss is the same (53%).
 - Titles that were recodified understate age.
 - Agreement between coders was 95% or more on every field, but both are the same kind of model and may share errors.

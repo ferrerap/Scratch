@@ -1,0 +1,110 @@
+cand,keep,reason
+c002,no,Treatment is broadband rollout not a payment incentive
+c004,yes,Bank competition shifted by divestiture threshold; discontinuity
+c006,no,Accounting provisioning; associational
+c008,no,Political integration; no provider incentive
+c010,no,Disclosure rule; rater payment unchanged
+c012,no,Survey association on wage cuts
+c014,no,Information disclosure not payment change
+c016,no,Technology pilot zones; no payment incentive
+c018,no,Personal calls to borrowers; no incentive change
+c020,no,Broadband and growth; no incentive
+c022,no,Village courts; no payment incentive
+c024,no,Disclosure horizon and audit fees; no incentive change
+c026,yes,Import competition shock for firms; staggered DiD; borderline
+c028,yes,Conservation payments to landholders; matched DiD
+c030,no,Exam sign-up defaults for students
+c032,no,Filing time cutoff and attention; no incentive
+c034,no,Prison faith programme; no payment incentive
+c036,yes,Carbon credit projects; staggered DiD across counties
+c038,yes,Tradable catch rights change harvester profit incentive; DiD; borderline
+c040,no,Childcare closure; no provider incentive
+c042,no,Retirement planning advice trial; no incentive
+c044,yes,Deployment subsidies to broadband firms; instrument; borderline
+c046,yes,Individual catch rights change harvester incentive; DiD; borderline
+c048,no,Coordination game about communication
+c050,yes,Bonus versus deduction pay framing; randomised online work; borderline
+c052,no,Creditor rights law; contract type is the outcome
+c054,no,Data breach effect on applicants
+c056,no,Tax fairness information to households
+c058,no,Housing insecurity and mental health
+c060,no,Negotiation prediction model
+c062,no,Investor type and performance; no incentive change
+c064,no,Stock price event study of election; no provider incentive
+c066,yes,Executive pay cap in state firms; DiD
+c068,no,Insurer mergers; no defined incentive change
+c070,yes,Store manager profit bonus; randomised factorial field experiment
+c072,no,Broadband policy and foreign investment
+c074,no,Loan label for households; not provider incentive
+c076,no,Cognitive ability and advice demand
+c078,no,Survey correlates of job stress
+c080,no,Manager litigation risk not payment incentive
+c082,yes,Audit fee regulation limiting price competition; staggered DiD; borderline
+c084,no,Descriptive student survey
+c086,no,After-school programme lottery; no provider incentive
+c088,no,Cross-sectional charter school comparison
+c090,yes,Performance rewards for league football players; randomised
+c092,no,Capital rules and mandates; not provider payment incentive
+c094,no,Measurement validity study
+c096,no,Land auction format for buyers; no provider payment
+c098,no,Phone system efficiency and tax payment
+c100,no,Fines charged to drivers; no enforcer revenue incentive
+c102,no,Voucher to adolescent patients; health care demand
+c104,no,Tax uncertainty survey experiment
+c106,no,Systems thinking training
+c108,no,Corporate culture; no incentive change
+c110,no,Non-monetary status on review platform
+c112,no,Cross-sectional survey on AI
+c114,no,Rating disagreement and investors; no incentive
+c116,no,Household resettlement; not payment for results
+c118,no,Audit inspection scandal; no payment change
+c120,no,Common-pool resource game; no provider payment
+c122,yes,Cash offer to leave paid online task; randomised; borderline
+c124,no,School results disclosure; no payment attached
+c126,no,Landlord licensing rule; no payment change
+c128,no,Default prediction model
+c130,no,Adviser exits; no payment change
+c132,no,Theory and review
+c134,no,School tracking; no payment incentive
+c136,no,Consumer information survey experiment
+c138,no,Flight routing trial; no payment incentive
+c140,yes,Incentive scheme varied for paid loan evaluators; randomised; borderline
+c142,no,Training vouchers to jobseekers; demand side
+c144,no,Effect of driver misconduct; incentives not varied
+c146,no,Job insecurity and union membership
+c148,no,Comparative case study of privatised utilities; no causal estimator
+c150,no,Letters to taxpayers
+c152,no,Revenue determinants; no incentive change
+c154,no,Tax rules for entrepreneurs; no provider incentive
+c156,no,Broadband strategy and income gaps
+c158,yes,Carbon price for power firms; DiD; borderline
+c160,no,Citizen facilitation and political pressure; no payment
+c162,no,Travel vouchers to riders; demand side
+c164,no,Consumer willingness to pay survey
+c166,no,Qualitative interviews
+c168,no,Jobseeker guidance trial; no provider incentive
+c170,no,Randomised parent names; ownership comparison is cross-sectional
+c172,no,Ranking comparison; causal part is adviser mobility rule
+c174,no,Accountability reform package; no payment incentive
+c176,no,Programme description without estimates
+c178,no,Contract farming; cross-sectional matching
+c180,no,Student grade incentive
+c182,no,Broker use by borrowers; broker payment not varied
+c184,no,Tenant protection laws and homelessness grants
+c186,yes,Donor funding of mayors who enforce rules; discontinuity; borderline
+c188,no,Narrative review; health care
+c190,no,Whistleblowing allegations; no payment change
+c192,no,Hypothetical consumer choice; no provider incentive varied
+c194,no,Qualitative study
+c196,no,Student cheating by anonymity; incentive constant
+c198,no,Qualitative study of aid officials
+c200,no,Reminders to taxpayers
+c202,no,Cross-sectional survey on tax
+c204,yes,Payments for ecosystem services; randomised; long follow-up
+c206,no,Court delay; procurement form is the outcome
+c208,no,Information to litigants; lawyer pay unchanged
+c210,no,State firm share in supply chain; no incentive change
+c212,no,Student perceptions survey
+c214,no,News narrative analysis
+c216,no,Team leadership encouragement; no payment change
+c218,no,Retailer price policy across channels; no incentive change

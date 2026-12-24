@@ -1,0 +1,110 @@
+cand,keep,reason
+c001,no,taxpayer reminders and enforcement; taxpayers not a paid provider
+c003,no,environmental law enforcement; no payment or profit incentive change
+c005,no,rating agency reputation association; no incentive change
+c007,no,non-monetary upvotes and followers; no payment change
+c009,yes,platform entry widens competition for customers; event study; borderline
+c011,no,tax amnesty for car owners; not a provider incentive
+c013,yes,forest carbon credit payments; synthetic control; methods paper so borderline
+c015,no,tax reporting by landlords via information letters; not provider payment
+c017,no,puzzle game; no incentive treatment
+c019,yes,performance targets with bonuses for police; event study and bunching
+c021,no,cross-sectional childcare survey
+c023,no,traffic cameras; no payment or revenue incentive change
+c025,no,cross-sectional survey of prison staff
+c027,yes,price-only contract award; difference-in-differences; demand shock mixed in; borderline
+c029,no,team reflection tool; no payment change
+c031,no,perceptions survey; not causal
+c033,yes,new rail competitor on route; difference-in-differences
+c035,yes,voucher and charter competition; difference-in-differences
+c037,no,disclosure law for home sellers; not payment incentive
+c039,no,study protocol on landlord licensing; no results
+c041,yes,pooled tender changes contest for suppliers; event study; borderline
+c043,no,stock reaction to rating affirmations; no incentive change
+c045,no,teacher training trial; no payment change
+c047,no,having an audit and debt cost; no incentive change
+c049,no,descriptive survey of microfinance
+c051,no,consumer willingness to pay; no provider incentive
+c053,yes,rule restricting provider charging; instrumental variables panel; borderline
+c055,no,earthquake and water access; no incentive change
+c057,no,book review
+c059,yes,pay-vote laws shift executive pay contracts; staggered adoption; borderline
+c061,no,teacher coaching trial; no payment change
+c063,yes,adviser pay rates changed by reform; natural experiment
+c065,no,descriptive survey of former prisoners
+c067,no,removal of student testing; no pay or profit change
+c069,no,disclosure mandate; no payment incentive change
+c071,no,appraisal quality and attitudes to merit pay; pay itself unchanged
+c073,no,government environmental rating; no payment incentive change
+c075,yes,penalty conditions removed from conservation payments; randomised
+c077,no,armed school staff type; no incentive change
+c079,no,borrower interest rate and default; not a provider incentive
+c081,no,single group pre-post education platform
+c083,no,letters to parking offenders; no provider incentive
+c085,no,public childcare expansion; no provider incentive contrast
+c087,no,shareholder voting rules; no payment incentive change
+c089,no,pollution tax on firms; tax cost rather than provider payment
+c091,yes,commission replaced by flat fee; matched difference-in-differences
+c093,yes,auction payment rule changed; natural experiment; direction unclear
+c095,no,shareholder motives for donations; no incentive change
+c097,no,electric versus petrol taxis; no incentive change
+c099,no,consumer information randomised; seller payment unchanged
+c101,no,ownership association and disclosure rule; no causal ownership contrast
+c103,no,academic calendar; no incentive change
+c105,no,body cameras; no payment incentive change
+c107,no,cross-sectional insurance survey
+c109,no,airline bailout time series; no comparison group
+c111,no,AI versus human boss; no payment change
+c113,no,hypothetical tender criteria survey; no payment incentive change
+c115,yes,carbon credit payments for forest growth; matched difference-in-differences
+c117,no,tax enforcement on firms; not a provider payment incentive
+c119,no,time reporting format; no payment change
+c121,yes,outsourcing of farm tasks; instrument used; borderline
+c123,no,winning a contract as demand shock; no incentive contrast
+c125,no,narrative review of food export compliance
+c127,no,prison visits and misconduct; no provider incentive
+c129,yes,charter school entry and competition; difference-in-differences
+c131,no,disasters and audit fees; no change in payment rule
+c133,no,judge attributes; no incentive change
+c135,no,immigrant employees and offshoring; no incentive change
+c137,no,cross-sectional job seeker survey
+c139,no,household microcredit; authors state association only
+c141,yes,number of competing bidders; instrumental variables
+c143,no,broadband policy and medical resources; no incentive and health sector
+c145,yes,eligibility rule raises value of rating upgrade; natural experiment; borderline
+c147,no,cross-sectional survey of gig workers
+c149,no,Brexit uncertainty and mergers; no incentive change
+c151,yes,piece rate cross-randomised for online workers; randomised
+c153,no,immigrant language and home ownership; no provider
+c155,no,review system design; no payment or competition change
+c157,yes,conservation payment contracts; randomised
+c159,no,broadband and house prices; no incentive change
+c161,no,school value-added; no incentive change
+c163,no,broadband policy and house prices; no incentive change
+c165,no,corruption and state firms; no incentive change
+c167,no,information to parents about childcare; no provider incentive
+c169,yes,crop price rise for farmers; synthetic control; borderline
+c171,no,broadband policy and digitisation; no incentive change
+c173,no,subsidiary dispersion and ESG ratings; no incentive change
+c175,no,shareholder litigation law; no payment or profit-rule change
+c177,no,hypothetical vignette on employer branding
+c179,no,posters before-after; no payment change or comparison group
+c181,no,media coverage and dividends; no provider incentive
+c183,yes,forest carbon credit payments; matched panel comparison
+c185,yes,performance pay for employees; instrumental variables; mostly survey association
+c187,no,feedback varied; pay scheme unchanged
+c189,no,maintenance duty on lenders; no change in payment or pricing
+c191,yes,higher payment per disadvantaged pupil; instrumental variables; resource effect; borderline
+c193,no,broadband speed and patents; no incentive change
+c195,yes,long-term share of executive pay; instrumental variables
+c197,no,ride-app entry and city employment; new work option not incentive
+c199,no,employer hiring discrimination test
+c201,no,hypothetical aid decisions; no incentive change
+c203,yes,voucher competition for public schools; difference-in-differences
+c205,yes,own share of bonus randomised for online workers; borderline
+c207,no,agreements for job seekers; provider payment unchanged
+c209,no,associational study of financial advice
+c211,yes,schools handed to outside operators in one arm; difference-in-differences; borderline
+c213,no,rival product recall and advertising; no incentive change
+c215,no,stock returns around tourism law; no comparison or incentive change
+c217,yes,tournament versus threshold pay for workers; randomised field lab; borderline

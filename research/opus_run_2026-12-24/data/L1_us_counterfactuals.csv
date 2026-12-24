@@ -1,0 +1,17 @@
+concept,scenario,b50_avg_2019,vs_actual
+pretax,actual,24401.2773,0.0000
+pretax,"US growth, Nordic-4 share path",33060.9649,0.3549
+pretax,"US growth, core24 median share path",32370.2446,0.3266
+pretax,"US growth, constant share",36080.8283,0.4786
+pretax,"US share path, Nordic-4 mean growth",25548.5312,0.0470
+pretax,"US share path, US growth +0.5pp/yr",29655.1404,0.2153
+pretax,"US share path, US growth +1.0pp/yr",36040.2179,0.4770
+pretax,extra mean growth (pp/yr for 39 years) equal to holding share constant,1.0029,
+posttax,actual,34445.6912,0.0000
+posttax,"US growth, Nordic-4 share path",46675.1753,0.3550
+posttax,"US growth, core24 median share path",45888.4983,0.3322
+posttax,"US growth, constant share",46017.4309,0.3359
+posttax,"US share path, Nordic-4 mean growth",36065.1946,0.0470
+posttax,"US share path, US growth +0.5pp/yr",41862.2269,0.2153
+posttax,"US share path, US growth +1.0pp/yr",50875.6243,0.4770
+posttax,extra mean growth (pp/yr for 39 years) equal to holding share constant,0.7427,

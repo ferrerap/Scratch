@@ -1,68 +1,76 @@
 # Research Decision Memo
 
 **Question:** How can capitalism's incentive structures be designed so that the pursuit of individual prosperity more reliably produces collective prosperity?
-**Run:** Opus, 24 December 2026. This memo records what one run learned. It is not a final conclusion, and the investigation is not complete.
+
+**Run:** Opus, 24 December 2026. This memo records what one run learned. The investigation is not complete, and nothing here is a final conclusion.
 
 ## In short
-Look first at **who gains if things get worse**. Where a provider earns more by neglecting an outcome, that outcome got worse in 46% of cases when profit incentives were strengthened, against 14% where there was no such conflict. Removing the conflict usually corrects the decision it distorted, but people do not reliably end up better off, partly because a new rule can create a new conflict.
+**Ask first who gains if things get worse.** Across published studies, when profit incentives were strengthened, outcomes got worse in 46% of cases where the provider could earn more by neglecting them, against 14% where it could not.
 
-**Recommendation for Fable:** test the design rule this points to, "check who gains from neglect under the new rule as well as the old one", starting with a human check of the key judgement.
+Removing such a conflict of interest usually corrects the decision it distorted. Whether people end up better off is still open.
+
+**Recommendation for the next session (Fable):** have two people repeat the "who gains by neglect" judgement on about 60 stored outcomes. The main finding rests on it, and so far only AI coders have made it.
 
 ## 1. What we learned that changes our understanding
 
-**Profit does harm mainly where neglect pays.** On 156 studies the coders did not recognise, this one question separated harm from benefit far better than the earlier dossiers' rule. In a fresh sample outside health care, it passed the single test fixed in advance (score 0.78, where 0.50 is chance). Without a conflict, stronger profit incentives improved outcomes in 54% of cases. [Findings](https://drive.google.com/file/d/1l42HztiLxv4aDqTpJRd8V4X_QqZILNb0/view) · [Red-team report](https://drive.google.com/file/d/1p_z26EhLqdrBrRP2yBrYPX-R_LdxeoCo/view)
+**Profit does harm mainly where neglect pays.** We tested this only on studies the AI coders did not recognise, so they could not rely on remembered results. A fresh sample outside health care was judged on one test fixed in advance, and it passed: 0.78 on a scale where 0.50 is chance and 1.00 is perfect. Where there was no conflict, stronger incentives improved outcomes in 54% of cases. The weak spots are real:
+- In that fresh sample, studies read in full scored only 0.63, which could be chance (p = 0.08).
+- The first sample was weak too (0.57, p = 0.15).
+- The question did no better than the coders' own guess at each result. Its value is as a clear design rule.
 
-**Removing a conflict fixes the decision more reliably than the result.** The targeted decision improved in 76% of 41 studies. People's welfare improved in 35% of 17. In health care, three of the four studies with worse results had swapped volume pay for flat pay, which makes doing less profitable. [Findings](L5_LINK)
+[Findings](https://drive.google.com/file/d/1l42HztiLxv4aDqTpJRd8V4X_QqZILNb0/view) · [Hostile review](https://drive.google.com/file/d/1p_z26EhLqdrBrRP2yBrYPX-R_LdxeoCo/view)
 
-**Rules decay.** Only about 20% of dollar amounts in US federal law are protected from inflation, and the typical unprotected amount has lost about half its value. One general statute protects many fines, and it failed in 2026 because it depends on a single price index with no fallback. [Findings](https://drive.google.com/file/d/1OMGbIkHestIX5rPMQXM_fypbUV2ghKKX/view)
+**Removing a conflict usually corrects the targeted decision.** It improved in 76% of 41 studies, such as prescribing, steering clients or approving loans. For half of the decisions we rechecked, it is debatable which direction is good. People's welfare improved in 35% of 17 studies and got worse in 29%. The bad results were mostly in health care, where some reforms may have replaced a reward for doing too much with a reward for doing too little. That explanation is untested. [Findings](https://drive.google.com/file/d/1AGSyaTpZXXR4QTu_MOKPHQZy36KR3uLg/view)
 
-**US growth has reached the bottom half more slowly than the average.** The gap was 0.3 to 0.7 percentage points a year from 1980 to 2019, depending on the data source. The US had the largest fall in the bottom half's after-tax share among 24 rich countries. The size and timing are disputed. [Findings](https://drive.google.com/file/d/1n-_2a3CYyPOvbyUsk6YmVFRPGxKlYPN_/view)
+**Rules lose their force without anyone repealing them.** About 20% of dollar amounts in US federal law are protected from inflation. The typical unprotected amount has lost 53% of its value. One general law protects many fines, and it missed its 2026 adjustment because it depends on a single price index with no fallback. [Findings](https://drive.google.com/file/d/1OMGbIkHestIX5rPMQXM_fypbUV2ghKKX/view)
+
+**Slow growth for the bottom half is a US problem more than a general one.** After taxes and transfers, the US bottom half's income grew 0.3 to 0.7 percentage points a year more slowly than the average from 1980 to 2019. In the median rich country the gap was close to zero. [Findings](https://drive.google.com/file/d/1n-_2a3CYyPOvbyUsk6YmVFRPGxKlYPN_/view)
 
 ## 2. Supported, uncertain and contradicted
 
 | Status | Conclusion |
 |---|---|
-| **Supported** | Harm follows where the provider gains by neglect. Holds for quality outcomes and in a fresh sample outside health care |
+| **Supported** | Harm is more likely where the provider gains by neglect, for quality outcomes as well as for activity and money |
 | **Supported** | Removing a conflict usually improves the targeted decision |
-| **Supported** | Most fixed amounts in US law lose value without anyone voting to weaken them |
-| **Uncertain** | Whether safeguards with consequences beat information alone: 68% against 53% improved, p = 0.065. Audits with penalties look strongest (80%), but that comparison was not planned. [Findings](https://drive.google.com/file/d/1H3-JetQYiHchuKdmOS9IlOoPJFV6NRpl/view) |
-| **Uncertain** | Whether removing conflicts leaves people better off. More promising in finance and pollution than in health care |
-| **Uncertain** | Whether the "who gains" question predicts deaths and complications. In the mostly health-care sample it did not |
-| **Uncertain** | How much of the US gap came after 1985. The data sources disagree |
-| **Weakened** | The dossiers' rule that harm comes where someone else pays, nothing enforces the outcome and users cannot judge it. No detectable signal in mostly health-care studies, a modest one elsewhere |
-| **Contradicted** | Measuring an outcome is enough to protect it. Without consequences, measured outcomes fared no better |
-| **Contradicted** | Amounts whose erosion helps payers are left to erode more often. Fines were protected more often, because of one general statute |
-| **Not supported** | Hidden carbon charges outlast visible ones |
-| **Withdrawn** | "Growth explains over 90% of differences between countries". The calculation made that result almost automatic |
+| **Supported** | Most fixed dollar amounts in US law lose real value over time |
+| **Supported** | The US bottom half's income grew more slowly than the average from 1980 to 2019. Size and timing are disputed: one source shows no gap after 2000 |
+| **Uncertain** | Safeguards with consequences work better than information alone: 68% against 53% of studies improved, p = 0.065. Audits with penalties look strongest (80%), but that comparison was unplanned, and nearly all of those studies are outside health care. [Findings](https://drive.google.com/file/d/1H3-JetQYiHchuKdmOS9IlOoPJFV6NRpl/view) |
+| **Uncertain** | Removing conflicts leaves people better off |
+| **Uncertain** | The "who gains" question predicts deaths and complications. In the mostly health-care sample it did not |
+| **Weakened** | The rule in the project's earlier dossiers: harm comes where someone else pays, nothing enforces the outcome and users cannot judge it. No detectable signal in the mostly health-care sample, a modest one outside it |
+| **Weakened** | Measuring an outcome protects it. Unpaid outcomes got worse about as often with measurement as without (32% and 33%), but this compares different settings |
+| **Contradicted** | Lawmakers leave amounts to erode more often when erosion helps the people who pay. Fines were protected more often (36% against 17%), apparently because of one general law. Tax-code fines are the exception: 32 of 33 sampled are unprotected |
+| **Not supported** | Hidden carbon charges outlast visible ones. Visible charges were reversed more often (7 of 29 against 9 of 88), but Canada accounts for most of the difference. [Findings](https://drive.google.com/file/d/1OMGbIkHestIX5rPMQXM_fypbUV2ghKKX/view) |
+| **Withdrawn** | Average growth explains over 90% of the differences between countries in how fast bottom-half incomes grow. The calculation made that almost automatic |
 
 ## 3. What remains unanswered
-1. **Would people judge "who gains by neglect" the same way?** The coders in every sample were the same kind of AI model.
-2. **How large are the effects?** Lines 2, 4 and 5 count studies that improved or worsened. They do not measure by how much.
-3. **What pay design avoids both conflicts,** doing too much and doing too little? Mixed payment is the obvious candidate and was not tested here.
-4. **Do local fixes add up?** Nothing here links better incentives in single markets to how widely an economy's gains are shared.
-5. **Why does private equity not fit?** The question did not separate good from bad results there.
-6. **Does any of this hold in poorer countries,** outside Chinese hospitals?
+1. **Would people judge "who gains by neglect" the same way** the AI coders did?
+2. **How large are the effects?** We counted studies that improved or worsened, not by how much.
+3. **What pay design avoids both conflicts,** too much and too little? Mixing the two is not automatically safe: in a Quebec study of mixed pay for hospital specialists, readmissions and deaths rose.
+4. **Do local fixes add up?** Nothing here yet links better incentives in single markets to how widely an economy's gains are shared.
+5. **Why does private equity not fit the pattern?**
+6. **Do the findings hold in poorer countries?** The studies include India, Brazil and Uganda, among others, but we did not analyse them separately.
 
 ## 4. What Fable should evaluate or pursue next
 
-| Priority | Task | Why it matters most | Would change our view if |
+| Priority | Task | Why | What would change our view |
 |---|---|---|---|
-| 1 | Have two people code "who gains by neglect" for about 60 stored outcomes, without seeing results | Everything in Line 2 rests on this judgement, and it is cheap to check | People and the AI coders agree on fewer than 80%, or the pattern disappears |
-| 2 | Test the **reversed conflict** idea: collect studies that moved between volume, flat and mixed pay, and predict both the over- and under-provision side before looking | It could turn the main finding into a design rule | Under-provision does not rise under flat pay |
-| 3 | Collect effect sizes for the 41 conflict-removal studies and for audits with penalties | Shows whether the gains are large enough to matter | Effects are small, or large only in weak studies |
-| 4 | Link the micro findings to shared prosperity: which sectors with strong conflicts take the largest share of the bottom half's spending? | This is the missing step to the project's question | Those sectors are a small share of household budgets |
+| 1 | Two people judge "who gains by neglect" for about 60 stored outcomes, without seeing results | Cheap, and the main finding depends on it | They agree with the AI coders on fewer than 80% |
+| 2 | Test the **reversed conflict** idea on studies of moves between volume, flat and mixed pay. Predict harm from doing too much and from doing too little before looking | Could turn the main finding into a usable design rule | Doing too little does not become more common under flat pay |
+| 3 | Collect effect sizes for conflict removal and for audits with penalties | Shows whether the gains are large enough to matter | Effects are small, or large only in weak studies |
+| 4 | Match high-conflict sectors to what the bottom half spends its money on | The missing link to the project's question | Those sectors are a small share of household budgets |
 
-**Evaluate before building on it:** the Line 5 results in health care (8 studies), and the audit comparison in Line 4. I noticed both after seeing the data.
+**Treat with care:** the health-care split in conflict removal (8 studies) and the audit result. We noticed both after seeing the data.
 
 ## How far to trust this run
-- **Checks:** independent AI readers rechecked samples of the recorded results for Lines 2, 4 and 5 and agreed on at least 91% each time. A hostile referee recomputed Line 2's main scores and forced three corrections, all made.
-- **Main weakness:** one kind of AI model collected, coded and checked the evidence. Its checks can share the same blind spots.
-- **Access:** many papers were read only as abstracts. In a few cases agents used another copy after a site refused access. These are logged, and leaving them out of Line 4 did not change its verdict.
-- **Coverage:** health care and US, Chinese and European studies dominate. Published studies lean towards clear effects.
+- **Checks:** independent AI readers rechecked samples of the study results and agreed on more than 90% each time. A hostile review and two fact-checks led to corrections, which are included here.
+- **Main weakness:** the same kind of AI model collected, coded and checked the evidence, so it can share blind spots.
+- **Reading depth:** many papers were read only as abstracts. In a few cases agents used another copy after a site refused access. Those cases are logged, and leaving them out did not change the safeguards verdict.
+- **Published studies lean towards clear effects.**
 
 ## Where everything is
-- [Run folder](https://drive.google.com/drive/folders/1A-y_yshfoLzeOYUyed1rBa_lF_755hAJ): plans 00 to 10, findings, audits, checkpoints and evidence bundles
-- [Final checkpoint and Fable handoff](FINAL_LINK)
-- [Latest evidence bundle](BUNDLE_LINK): data, code and outputs
-- Git: branch `claude/stoic-allen-mdiqx4`, folder `research/opus_run_2026-12-24`
-- Earlier research and checkpoints are unchanged
+- [Final checkpoint and handoff](https://drive.google.com/file/d/1rXkZvoDrxRSPN5k4HYnugJocvkUCoImk/view): exact next steps for Fable
+- [Work ledger](https://drive.google.com/file/d/1iW-3-S2GoDCIuFao3Jj2TBPa7eVL3gQd/view): what was done, observed usage, proposed evidence-register rows
+- [Evidence bundle](https://drive.google.com/file/d/1vNlodX5DZMM912-MNDwVKoBJwgZfoKwZ/view): data, code, outputs and plans
+- [Run folder](https://drive.google.com/drive/folders/1A-y_yshfoLzeOYUyed1rBa_lF_755hAJ): everything, including checkpoints 1 to 7
+- Earlier research and checkpoints were not changed

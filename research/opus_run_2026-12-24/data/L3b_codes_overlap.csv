@@ -1,0 +1,121 @@
+id,in_scope,type,erosion_helps,indexed,year_set,year_conf,note
+d011,yes,penalty_fine,payer,no,1958,high,
+d012,yes,tax_threshold,public,no,2001,high,Indexing covers only paragraph (b)(1); 2025 change to $2100 not yet effective
+d017,yes,tax_threshold,public,yes_section,2001,high,
+d018,yes,public_payment_limit,beneficiary_loses,no,2025,high,Aggregate agency liability ceiling
+d023,yes,tax_threshold,public,no,1993,high,Tax-exempt bond limit
+d027,yes,penalty_fine,payer,yes_other_law,1995,high,
+d029,yes,public_payment_limit,beneficiary_loses,no,1988,high,President may exceed the limit
+d031,yes,benefit_or_wage,beneficiary_loses,no,1974,high,Intern pay allowance
+d034,yes,penalty_fine,payer,no,1997,high,
+d037,yes,public_payment_limit,beneficiary_loses,no,2016,low,Cap on waived reimbursement; year not shown in notes
+d039,yes,eligibility_limit,beneficiary_loses,no,1993,low,Cost ceiling for hospital residency programme; year not shown
+d040,no,other,payer,no,1986,high,Capital spending floor for past years only
+d047,yes,penalty_fine,payer,yes_other_law,2019,high,Civil penalty on federal employee
+d052,yes,penalty_fine,payer,yes_other_law,1922,high,
+d053,yes,penalty_fine,payer,no,1954,high,
+d054,yes,penalty_fine,payer,yes_other_law,2025,high,
+d056,yes,coverage_threshold,public,yes_section,2001,high,Key employee pay test for top-heavy plans
+d057,yes,benefit_or_wage,beneficiary_loses,no,2008,high,Cap on contributions that buy higher benefit
+d058,yes,coverage_threshold,public,yes_section,2011,low,Stated in 1980 constant dollars; codification so amount likely older
+d059,yes,coverage_threshold,public,no,2016,high,
+d060,yes,penalty_fine,payer,yes_section,2008,high,Cap on related series of violations
+d062,yes,penalty_fine,payer,no,1958,high,
+d063,yes,benefit_or_wage,beneficiary_loses,no,2000,high,Lump-sum compensation under continuing programme
+d072,yes,coverage_threshold,payer,no,2001,high,Minimum size to qualify for tax deferral
+d075,yes,coverage_threshold,public,no,2010,high,
+d076,yes,public_payment_limit,beneficiary_loses,no,2023,high,Size of award subject to 25 percent cap
+d078,yes,tax_threshold,public,yes_section,2022,high,
+d079,no,public_payment_limit,beneficiary_loses,no,2015,high,Describes 2013 payment only
+d083,yes,tax_threshold,public,yes_section,2022,high,
+d084,yes,tax_threshold,public,no,2025,high,Restates 2017 figure for years after 2029
+d085,yes,public_payment_limit,beneficiary_loses,no,1976,low,Year inferred; not shown in notes
+d086,yes,public_payment_limit,beneficiary_loses,yes_section,2006,high,Annual inflation adjustment stated in same sentence
+d087,yes,coverage_threshold,payer,no,2018,low,Minimum interest to qualify for renegotiation; year not shown
+d089,yes,benefit_or_wage,beneficiary_loses,yes_section,2003,high,
+d090,yes,penalty_fine,payer,yes_other_law,1985,high,
+d100,yes,public_payment_limit,beneficiary_loses,no,2000,high,Recurring annual spending cap; near authorisation
+d102,yes,coverage_threshold,public,no,2021,high,Aggravated offence threshold
+d110,yes,coverage_threshold,public,yes_section,2022,high,
+d113,yes,public_payment_limit,beneficiary_loses,no,2018,high,
+d114,yes,coverage_threshold,public,rule_adjustable,2002,high,Prior approval trigger; Secretary may set a lower amount only
+d116,yes,penalty_fine,payer,no,2004,high,
+d117,yes,penalty_fine,payer,no,1998,high,
+d118,yes,coverage_threshold,payer,no,1984,low,Minimum contribution to qualify for exception; year not shown
+d119,no,tax_threshold,public,no,2021,low,Quoted old amount in special rule for 2021
+d121,yes,penalty_fine,payer,yes_other_law,1988,high,
+d122,yes,public_payment_limit,beneficiary_loses,no,2025,high,
+d123,yes,penalty_fine,payer,no,1984,high,
+d130,yes,penalty_fine,payer,no,1982,high,Statutory damages
+d132,yes,penalty_fine,payer,no,1958,high,
+d135,yes,penalty_fine,payer,no,1938,high,
+d136,yes,coverage_threshold,public,no,2016,high,Reporting duty on government
+d138,yes,penalty_fine,payer,yes_section,1990,high,
+d144,yes,public_payment_limit,beneficiary_loses,no,1983,low,Codification so amount likely older
+d145,no,public_payment_limit,beneficiary_loses,no,2020,high,One-off contribution
+d149,yes,coverage_threshold,public,no,1933,high,Presidential approval trigger
+d152,yes,penalty_fine,payer,no,2004,high,
+d157,yes,coverage_threshold,public,no,1984,low,Deposit size losing mailbox rule; year not shown
+d158,yes,eligibility_limit,beneficiary_loses,no,1997,low,Sponsor income disregard; year not shown
+d161,no,other,unclear,no,1998,low,Rounding amount
+d163,no,public_payment_limit,unclear,no,2023,high,Budget cap for fiscal year 2025
+d164,yes,tax_threshold,public,no,1986,high,Tax-exempt bond limit
+d168,yes,tax_threshold,public,no,2019,low,Indexing covers a different $10000 amount
+d174,yes,coverage_threshold,public,no,1968,low,Year not shown in notes
+d177,yes,public_payment_limit,beneficiary_loses,no,1965,low,
+d178,yes,tax_threshold,public,no,2022,low,Price ceiling for credit; year not shown
+d182,yes,liability_cap,payer,yes_section,2006,high,
+d183,yes,penalty_fine,payer,no,1988,high,
+d186,yes,penalty_fine,payer,no,1916,high,
+d187,yes,public_payment_limit,beneficiary_loses,no,1983,high,
+d190,no,tax_threshold,public,no,2021,high,2021 rebate only
+d200,yes,tax_threshold,public,no,1993,low,1997 rewrite kept the amount
+d210,yes,penalty_fine,payer,yes_other_law,1986,low,
+d216,yes,public_payment_limit,beneficiary_loses,no,2002,low,Codification so amount likely older
+d217,no,coverage_threshold,payer,no,1920,high,Historical claims filed in 1920
+d220,yes,public_payment_limit,beneficiary_loses,no,2022,high,Per-incident fund payout cap
+d228,yes,coverage_threshold,unclear,no,2011,low,Savings test for outsourcing; codification of older amount
+d231,yes,penalty_fine,payer,no,1888,high,
+d236,yes,coverage_threshold,public,no,2022,high,
+d239,yes,specific_tax_or_fee,payer,no,1984,low,Year not shown in notes
+d241,yes,public_payment_limit,beneficiary_loses,no,2020,high,
+d243,yes,penalty_fine,payer,no,1954,high,
+d251,yes,penalty_fine,payer,no,1954,high,
+d259,yes,penalty_fine,payer,no,1950,high,
+d262,yes,penalty_fine,payer,no,1978,low,Criminal fine; indexing covers civil penalty only
+d263,no,other,unclear,no,2020,low,Rounding amount
+d266,yes,coverage_threshold,payer,no,2014,high,Minimum claims volume to qualify for exemption
+d270,yes,coverage_threshold,public,no,1956,high,Submission to Congress trigger
+d273,yes,public_payment_limit,beneficiary_loses,no,2002,high,
+d275,yes,penalty_fine,payer,no,1996,high,Cap on excise tax; could be liability_cap
+d288,no,tax_threshold,public,no,2020,high,2020 rebate only
+d289,yes,coverage_threshold,public,no,1976,high,Small retailer exception to depletion exclusion
+d290,yes,penalty_fine,payer,no,1982,high,
+d291,yes,penalty_fine,payer,yes_other_law,2025,high,
+d292,yes,liability_cap,payer,no,2000,high,Cap on fee award against complainant
+d294,yes,liability_or_bond_minimum,payer,no,1978,low,Net worth minimum; year not shown
+d295,yes,coverage_threshold,public,no,2002,low,Codification so amount likely older
+d296,yes,penalty_fine,payer,no,1986,high,Statutory damages
+d299,yes,coverage_threshold,public,no,2017,high,Built-in loss trigger for basis adjustment
+d302,yes,coverage_threshold,public,no,1969,high,Quarterly payment duty trigger
+d307,yes,coverage_threshold,public,no,1996,high,Offence grade
+d314,yes,penalty_fine,payer,no,1981,high,
+d315,yes,penalty_fine,payer,no,1990,high,
+d317,yes,coverage_threshold,public,no,1977,low,Year not shown in notes
+d318,yes,public_payment_limit,beneficiary_loses,no,1974,high,Per-donor amount countable for campaign matching funds
+d323,yes,tax_threshold,public,no,2016,high,
+d324,yes,tax_threshold,public,no,1984,low,Year not shown in notes
+d327,yes,coverage_threshold,public,no,1983,low,Probate requirement trigger; 1986 change technical only
+d328,yes,tax_threshold,public,no,2005,high,
+d333,yes,coverage_threshold,unclear,no,2015,low,Appropriation level that triggers larger grants
+d335,no,other,unclear,no,2025,high,Rounding amount
+d336,yes,tax_threshold,public,yes_section,1996,high,
+d337,yes,coverage_threshold,public,no,1980,high,De minimis reduction of employer withdrawal liability
+d338,yes,penalty_fine,payer,no,1949,high,
+d346,yes,tax_threshold,public,yes_section,2008,high,
+d347,yes,coverage_threshold,public,no,1954,high,Return filing duty
+d348,yes,public_payment_limit,beneficiary_loses,no,1994,high,
+d352,no,other,payer,no,1968,low,Down payment in land sale
+d353,yes,coverage_threshold,beneficiary_loses,no,2019,low,Small territory exemption from withholding
+d358,yes,tax_threshold,public,no,2019,high,
+d360,yes,coverage_threshold,public,no,2026,high,Bank size tier

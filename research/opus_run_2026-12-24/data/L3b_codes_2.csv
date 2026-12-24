@@ -1,0 +1,121 @@
+id,in_scope,type,erosion_helps,indexed,year_set,year_conf,note
+d121,yes,penalty_fine,payer,yes_other_law,1988,high,
+d122,yes,public_payment_limit,beneficiary_loses,no,2025,high,
+d123,yes,penalty_fine,payer,no,1984,high,
+d124,yes,coverage_threshold,public,yes_other_law,2017,low,41 USC 1908 likely adjusts; protects contractors; moved from s.2326
+d125,yes,penalty_fine,payer,no,2003,high,statutory damages in private suit
+d126,yes,tax_threshold,public,no,2025,high,
+d127,yes,public_payment_limit,beneficiary_loses,no,1958,high,employee loss reimbursement cap
+d128,yes,penalty_fine,payer,no,1997,high,1997 general amendment of subsec (a)
+d129,yes,penalty_fine,payer,no,1996,high,
+d130,yes,penalty_fine,payer,no,1982,high,statutory damages floor
+d131,no,other,unclear,no,1974,high,appropriation for past year
+d132,yes,penalty_fine,payer,no,1958,high,
+d133,yes,penalty_fine,payer,no,1976,high,
+d134,yes,penalty_fine,payer,no,1954,high,
+d135,yes,penalty_fine,payer,no,1938,high,
+d136,yes,coverage_threshold,public,no,2016,high,reporting duty falls on government
+d137,yes,tax_threshold,public,yes_section,1993,low,base tax in rate table; year inferred from text
+d138,yes,penalty_fine,payer,yes_section,1990,high,
+d139,yes,coverage_threshold,public,no,1996,high,felony grade threshold
+d140,yes,penalty_fine,payer,no,1958,high,
+d141,yes,penalty_fine,payer,no,2006,high,cap on manager penalty tax
+d142,yes,tax_threshold,public,no,2004,low,2008 general amendment kept the same amount
+d143,yes,coverage_threshold,public,no,1989,high,penalty trigger
+d144,yes,public_payment_limit,beneficiary_loses,no,1983,low,codification; amount may be older
+d145,no,other,unclear,no,2020,high,one-off contribution
+d146,yes,penalty_fine,payer,yes_other_law,2010,high,
+d147,yes,coverage_threshold,public,no,1987,high,small organisation exception
+d148,yes,public_payment_limit,beneficiary_loses,no,2025,high,annual programme limit
+d149,yes,coverage_threshold,public,no,1933,high,presidential approval of TVA transfers
+d150,no,other,unclear,no,2010,high,matching ratio only
+d151,yes,public_payment_limit,beneficiary_loses,no,1951,low,insured mortgage ceiling; year not shown
+d152,yes,penalty_fine,payer,no,2004,high,
+d153,yes,tax_threshold,public,no,2022,high,credit limit
+d154,yes,public_payment_limit,beneficiary_loses,no,2021,high,
+d155,yes,benefit_or_wage,beneficiary_loses,no,2006,low,cap on enlistment bonus; year not shown
+d156,yes,benefit_or_wage,beneficiary_loses,no,1982,high,deemed monthly contribution to education fund
+d157,yes,coverage_threshold,public,no,1984,low,year not shown in notes
+d158,yes,eligibility_limit,beneficiary_loses,no,1997,low,sponsor income disregard; year not shown
+d159,yes,liability_cap,payer,no,1983,low,cap on college cost share
+d160,yes,coverage_threshold,payer,no,2005,high,claims subject to binding arbitration shrink in real terms
+d161,no,other,unclear,no,,,rounding
+d162,yes,penalty_fine,payer,no,1930,high,
+d163,no,other,unclear,no,2023,high,budget cap for one fiscal year
+d164,yes,tax_threshold,public,no,1986,high,tax-exempt bond limit
+d165,yes,other,unclear,no,2000,high,nominal sale price
+d166,yes,penalty_fine,payer,yes_other_law,1989,low,year not shown in notes
+d167,yes,benefit_or_wage,beneficiary_loses,no,1990,high,
+d168,yes,tax_threshold,public,no,2019,low,section indexing covers a different amount
+d169,yes,penalty_fine,payer,no,1944,high,
+d170,no,other,unclear,no,,,rounding
+d171,yes,tax_threshold,public,no,2010,low,year not shown in notes
+d172,yes,penalty_fine,payer,no,1996,high,
+d173,no,other,unclear,no,2020,high,one-off funding
+d174,yes,coverage_threshold,public,no,1968,low,year not shown in notes
+d175,no,other,unclear,no,,,rounding
+d176,yes,public_payment_limit,beneficiary_loses,no,1988,high,Treasury backstop borrowing ceiling
+d177,yes,public_payment_limit,beneficiary_loses,no,1965,high,
+d178,yes,tax_threshold,public,no,2022,low,vehicle price cap for credit
+d179,yes,coverage_threshold,public,no,2002,high,
+d180,yes,benefit_or_wage,beneficiary_loses,no,2026,high,fixed trustee payment from filing fee
+d181,yes,penalty_fine,payer,no,1985,high,
+d182,yes,liability_cap,payer,yes_section,2006,high,
+d183,yes,penalty_fine,payer,no,1988,high,
+d184,yes,penalty_fine,payer,no,2004,high,
+d185,yes,public_payment_limit,beneficiary_loses,no,2023,high,project cost ceiling
+d186,yes,penalty_fine,payer,no,1916,high,
+d187,yes,public_payment_limit,beneficiary_loses,no,1983,high,
+d188,yes,coverage_threshold,public,yes_section,2004,high,adjusted under section 5312
+d189,yes,penalty_fine,payer,no,1966,high,
+d190,no,tax_threshold,public,no,2021,high,2021 only
+d191,no,other,unclear,no,1990,low,matching ratio only
+d192,yes,public_payment_limit,beneficiary_loses,no,2002,high,
+d193,yes,other,unclear,no,2008,high,cap on foreign funds accepted by DoD
+d194,yes,public_payment_limit,beneficiary_loses,no,1977,high,
+d195,yes,coverage_threshold,payer,yes_other_law,2005,high,11 USC 104 adjusts; protects small debtors sued by trustees
+d196,yes,other,unclear,no,2019,high,balance an installation may keep
+d197,no,other,unclear,no,1979,high,appropriation
+d198,yes,coverage_threshold,unclear,no,1993,high,minimum tax liability for campaign fund checkoff
+d199,yes,coverage_threshold,public,no,2010,high,duty falls on government
+d200,yes,tax_threshold,public,no,1993,low,1997 general amendment kept the same amount
+d201,yes,penalty_fine,payer,yes_other_law,1989,low,year not shown in notes
+d202,yes,eligibility_limit,beneficiary_loses,no,1991,low,property value ceiling; year not shown
+d203,yes,tax_threshold,public,no,1997,low,year not shown in notes
+d204,no,other,unclear,no,,,rounding
+d205,yes,benefit_or_wage,beneficiary_loses,no,2004,high,stipend supplement cap
+d206,no,other,unclear,no,1997,high,rounding
+d207,yes,public_payment_limit,beneficiary_loses,no,2009,high,
+d208,no,other,unclear,no,1980,high,finding
+d209,no,other,unclear,no,2008,high,rounding
+d210,yes,penalty_fine,payer,yes_other_law,1986,high,
+d211,yes,penalty_fine,payer,no,1986,high,
+d212,yes,coverage_threshold,public,no,2009,high,congressional notice threshold for guarantees
+d213,yes,tax_threshold,public,no,1990,high,
+d214,no,tax_threshold,public,no,2021,high,2021 quarters only
+d215,yes,public_payment_limit,beneficiary_loses,no,1980,high,only the cash sublimit is adjustable
+d216,yes,public_payment_limit,beneficiary_loses,no,2002,low,codification; amount may be older
+d217,no,other,unclear,no,1920,high,historical 1919 claims
+d218,yes,benefit_or_wage,beneficiary_loses,no,2010,low,fixed prize; codified from an earlier act
+d219,yes,benefit_or_wage,unclear,no,1988,low,denominator in entitlement formula
+d220,yes,public_payment_limit,beneficiary_loses,no,2022,high,fund payout cap per incident
+d221,yes,penalty_fine,payer,no,1974,high,
+d222,yes,penalty_fine,payer,yes_section,2018,high,
+d223,yes,coverage_threshold,public,no,2011,low,codification; amount may be older
+d224,yes,penalty_fine,payer,yes_section,2015,high,annual cap on penalty
+d225,yes,tax_threshold,public,no,2025,high,
+d226,yes,public_payment_limit,beneficiary_loses,yes_section,2013,high,adjusted under 41 USC 1908
+d227,yes,tax_threshold,public,no,2022,high,credit rate per gallon
+d228,yes,coverage_threshold,unclear,no,2011,low,lesser-of savings hurdle; codification
+d229,yes,public_payment_limit,beneficiary_loses,no,1998,high,
+d230,yes,specific_tax_or_fee,payer,no,1927,high,
+d231,yes,penalty_fine,payer,no,1888,high,
+d232,yes,coverage_threshold,public,no,1982,high,
+d233,yes,coverage_threshold,unclear,no,1980,low,echoes information return threshold; year not shown
+d234,yes,penalty_fine,payer,no,1982,low,1989 rewrite kept the same amount
+d235,no,other,unclear,no,1945,high,one-off fund capital
+d236,yes,coverage_threshold,public,no,2022,high,
+d237,yes,public_payment_limit,beneficiary_loses,rule_adjustable,2003,high,Secretary may adjust by formula
+d238,yes,liability_or_bond_minimum,payer,no,1958,high,upper limit on required bond
+d239,yes,specific_tax_or_fee,payer,no,1984,low,year not shown in notes
+d240,yes,coverage_threshold,public,no,2025,high,penalty trigger

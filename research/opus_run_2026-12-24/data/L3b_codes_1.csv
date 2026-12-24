@@ -1,0 +1,121 @@
+id,in_scope,type,erosion_helps,indexed,year_set,year_conf,note
+d001,yes,public_payment_limit,beneficiary_loses,no,2002,high,
+d002,yes,tax_threshold,public,no,1981,high,Bracketed figure is the reference amount replaced for service corporations
+d003,yes,tax_threshold,public,yes_section,2001,high,
+d004,no,public_payment_limit,beneficiary_loses,no,2002,low,Cap applies to fiscal year 2003 only
+d005,yes,coverage_threshold,public,no,1998,low,Title 36 recodification; amount probably older
+d006,no,other,unclear,no,2001,low,Rounding multiple
+d007,yes,penalty_fine,payer,no,1988,high,
+d008,yes,coverage_threshold,beneficiary_loses,no,2000,high,Taxpayers lose access to small-case procedure
+d009,yes,coverage_threshold,public,no,1997,low,Year from background knowledge; notes truncated
+d010,yes,tax_threshold,public,no,1986,low,Subsection may have been added shortly after 1986
+d011,yes,penalty_fine,payer,no,1958,high,Criminal fine
+d012,yes,tax_threshold,public,no,2001,high,2025 law substitutes $2100; indexing covers other amounts only
+d013,no,other,unclear,no,2025,high,Rounding multiple
+d014,no,public_payment_limit,beneficiary_loses,no,1990,high,Startup funds for two years from 1992
+d015,yes,coverage_threshold,public,no,1993,high,
+d016,yes,penalty_fine,payer,no,1935,low,Criminal fine; subsection probably added 1935
+d017,yes,tax_threshold,public,yes_section,2001,high,
+d018,yes,public_payment_limit,beneficiary_loses,no,2025,high,
+d019,yes,coverage_threshold,public,no,1990,high,Procurement rule favouring US firms
+d020,yes,coverage_threshold,unclear,no,2014,low,Title 54 recodification; amount probably set 1974
+d021,yes,penalty_fine,payer,yes_other_law,2025,high,
+d022,yes,public_payment_limit,beneficiary_loses,no,2022,high,Total prize ceiling; could be read as one-off
+d023,yes,tax_threshold,public,no,1993,high,Cap on tax-exempt bonds per person
+d024,no,public_payment_limit,beneficiary_loses,no,2010,high,One-off trust fund transfer
+d025,yes,coverage_threshold,unclear,no,2022,high,Appropriation level that triggers grant authority
+d026,yes,specific_tax_or_fee,payer,no,1958,low,Rate probably predates the 1958 enactment
+d027,yes,penalty_fine,payer,yes_other_law,1995,high,
+d028,no,other,unclear,no,2025,high,Single-year set-aside for fiscal year 2026
+d029,yes,public_payment_limit,beneficiary_loses,no,1988,high,President may exceed the limit
+d030,yes,coverage_threshold,public,yes_section,1990,high,Indexed to gross national product
+d031,yes,benefit_or_wage,beneficiary_loses,no,1974,high,
+d032,yes,coverage_threshold,public,no,1994,low,Title 49 recodification; amount probably 1982 or earlier
+d033,yes,public_payment_limit,beneficiary_loses,no,2005,high,
+d034,yes,penalty_fine,payer,no,1997,high,
+d035,yes,penalty_fine,payer,no,1971,high,
+d036,yes,penalty_fine,payer,no,2018,high,Criminal fine
+d037,yes,public_payment_limit,beneficiary_loses,no,2016,low,Year waiver cap was added is not shown
+d038,yes,penalty_fine,payer,no,1974,high,Criminal fine
+d039,yes,eligibility_limit,beneficiary_loses,no,1993,low,Hospital cost ceiling to qualify; year is a guess
+d040,no,other,unclear,no,1986,high,Conrail spending floor for first years after sale
+d041,no,public_payment_limit,unclear,no,1992,high,One-off startup capital transfer
+d042,yes,other,unclear,no,1992,high,Trust fund balance floor
+d043,no,public_payment_limit,unclear,no,2009,high,Reserve from one-off appropriation
+d044,yes,specific_tax_or_fee,payer,no,1994,low,Year inferred from date in text
+d045,yes,coverage_threshold,public,no,1948,high,Offence threshold
+d046,no,other,unclear,no,1993,low,Matching ratio; not a real dollar amount
+d047,yes,penalty_fine,payer,yes_other_law,2019,high,Civil penalty on federal employees
+d048,yes,coverage_threshold,public,no,2022,high,Internal government approval threshold
+d049,yes,public_payment_limit,beneficiary_loses,no,1984,high,
+d050,no,other,unclear,no,2025,high,Rounding multiple
+d051,yes,coverage_threshold,public,no,1992,high,De minimis refund exception
+d052,yes,penalty_fine,payer,yes_other_law,1922,high,Civil penalty recovered by suit
+d053,yes,penalty_fine,payer,no,1954,high,Criminal fine
+d054,yes,penalty_fine,payer,yes_other_law,2025,high,
+d055,yes,eligibility_limit,beneficiary_loses,no,2022,high,Median income ceiling for an area
+d056,yes,coverage_threshold,public,yes_section,2001,high,Defines key employee; could be tax_threshold
+d057,yes,benefit_or_wage,beneficiary_loses,no,2008,high,Cap on contributions that buy extra benefit
+d058,yes,coverage_threshold,public,yes_section,2011,low,Constant 1980 dollars; title 41 recodification; amount probably 1984
+d059,yes,coverage_threshold,public,no,2016,high,Internal government review threshold
+d060,yes,penalty_fine,payer,yes_section,2008,high,
+d061,yes,coverage_threshold,public,no,1992,high,Congressional review threshold
+d062,yes,penalty_fine,payer,no,1958,high,Criminal fine
+d063,yes,benefit_or_wage,beneficiary_loses,no,2000,high,Lump-sum compensation
+d064,yes,penalty_fine,payer,yes_other_law,2000,high,
+d065,no,public_payment_limit,beneficiary_loses,no,1977,high,Historical set-aside
+d066,yes,penalty_fine,payer,no,1978,high,Private liquidated damages; unchanged by 2024 rewrite
+d067,yes,specific_tax_or_fee,payer,no,1994,high,Deposit in a possibly one-time prepayment program
+d068,yes,coverage_threshold,public,yes_other_law,2012,low,Crowdfunding investor cap; indexed under section 77d-1
+d069,yes,public_payment_limit,beneficiary_loses,no,1993,high,Overtime cap for customs officers
+d070,yes,public_payment_limit,beneficiary_loses,no,2007,low,
+d071,yes,tax_threshold,public,no,1987,high,Gross receipts limit for reduced tax
+d072,yes,tax_threshold,payer,no,2001,high,Minimum receipts; erosion makes relief easier to get
+d073,yes,penalty_fine,payer,yes_other_law,1986,high,
+d074,yes,public_payment_limit,beneficiary_loses,no,2018,high,
+d075,yes,coverage_threshold,public,no,2010,high,Acquisition oversight level
+d076,yes,public_payment_limit,beneficiary_loses,no,2023,high,Award size counted against a 25 percent cap
+d077,yes,benefit_or_wage,beneficiary_loses,no,2008,high,
+d078,yes,tax_threshold,public,yes_section,2022,high,Deduction rate per square foot
+d079,no,public_payment_limit,beneficiary_loses,no,2015,high,Refers to a 2013 payment limit
+d080,yes,specific_tax_or_fee,payer,no,1904,high,
+d081,yes,tax_threshold,payer,yes_section,1996,high,Minimum deductible; erosion eases qualification
+d082,yes,benefit_or_wage,beneficiary_loses,yes_section,1986,high,Survivor benefit amount set in section 8442
+d083,yes,tax_threshold,public,yes_section,2022,high,Credit rate per kilogram
+d084,yes,tax_threshold,public,no,2025,high,Same value first used in 2017
+d085,yes,public_payment_limit,beneficiary_loses,no,1975,low,Year section was added is not shown
+d086,yes,public_payment_limit,beneficiary_loses,yes_section,2006,high,Payment to States for costs
+d087,yes,coverage_threshold,payer,no,2018,low,Minimum interest; erosion lets more sponsors qualify
+d088,yes,public_payment_limit,beneficiary_loses,yes_section,1988,low,1994 recodification; inflation base of January 1989 implies 1988
+d089,yes,benefit_or_wage,beneficiary_loses,yes_section,2003,high,
+d090,yes,penalty_fine,payer,yes_other_law,1985,high,
+d091,yes,benefit_or_wage,beneficiary_loses,no,1980,high,Military incentive pay
+d092,yes,coverage_threshold,public,no,2002,low,Title 40 recodification; amount probably older
+d093,yes,penalty_fine,payer,yes_other_law,1988,high,
+d094,yes,benefit_or_wage,beneficiary_loses,yes_other_law,2010,high,Raised yearly under 38 USC 5312
+d095,yes,tax_threshold,public,no,1986,low,Section indexing covers the $15000 amount only
+d096,yes,penalty_fine,payer,no,1976,high,Criminal fine
+d097,yes,public_payment_limit,beneficiary_loses,no,1980,high,
+d098,yes,tax_threshold,payer,no,1967,low,Minimum support; amount predates 1984 amendment
+d099,yes,coverage_threshold,unclear,no,2007,low,Internal delegation threshold
+d100,yes,public_payment_limit,beneficiary_loses,no,2000,high,Yearly spending ceiling for census
+d101,yes,penalty_fine,payer,no,1980,high,Title 19 civil penalty
+d102,yes,coverage_threshold,public,no,2021,high,Offence grade threshold
+d103,no,public_payment_limit,beneficiary_loses,no,2013,low,Set-aside within authorisation of appropriations
+d104,yes,coverage_threshold,payer,no,1980,high,Erosion lets more creditors use usury exemption
+d105,yes,public_payment_limit,beneficiary_loses,no,2006,high,
+d106,yes,coverage_threshold,public,no,2011,low,Title 41 recodification; amount probably 1994
+d107,yes,tax_threshold,public,no,1997,high,1998 rewrite kept the amount
+d108,yes,penalty_fine,payer,no,1988,high,Criminal fine
+d109,yes,coverage_threshold,public,no,1993,high,Agency size exemption
+d110,yes,coverage_threshold,public,yes_section,2022,high,Drug cost below which rebate rule does not apply
+d111,yes,specific_tax_or_fee,payer,no,1986,low,Year from background knowledge
+d112,no,other,unclear,no,,,Rounding multiple
+d113,yes,public_payment_limit,beneficiary_loses,no,2018,high,
+d114,yes,public_payment_limit,beneficiary_loses,no,2002,high,Prior approval needed above this size
+d115,yes,public_payment_limit,beneficiary_loses,no,1988,low,Payments began fiscal year 1989
+d116,yes,penalty_fine,payer,no,2004,high,
+d117,yes,penalty_fine,payer,no,1998,high,Criminal fine
+d118,yes,tax_threshold,payer,no,1984,low,Minimum contribution; erosion eases qualification
+d119,no,tax_threshold,public,no,1986,low,2021-only rule; quotes superseded amount
+d120,yes,coverage_threshold,public,no,2006,low,Whistleblower award rule threshold

@@ -1,0 +1,121 @@
+id,in_scope,type,erosion_helps,indexed,year_set,year_conf,note
+d241,yes,public_payment_limit,beneficiary_loses,no,2020,high,
+d242,yes,coverage_threshold,unclear,no,2007,high,
+d243,yes,penalty_fine,payer,no,1954,high,
+d244,no,public_payment_limit,beneficiary_loses,no,1994,high,first-year funding set-aside only
+d245,yes,coverage_threshold,public,no,1996,high,
+d246,yes,coverage_threshold,payer,yes_section,2024,high,ceiling on claims for administrative route
+d247,yes,public_payment_limit,beneficiary_loses,no,2010,high,maximum loan size in grant-funded lending programme
+d248,no,public_payment_limit,beneficiary_loses,no,2022,high,authorisation of appropriations
+d249,yes,penalty_fine,payer,no,1958,high,
+d250,yes,penalty_fine,payer,yes_other_law,2006,low,called a fee but a sanction; recodified 2006
+d251,yes,penalty_fine,payer,no,1954,high,
+d252,yes,coverage_threshold,public,no,1981,high,
+d253,no,other,unclear,no,1954,high,rounding
+d254,no,other,unclear,no,1957,high,cost cap for a single named project
+d255,yes,coverage_threshold,beneficiary_loses,no,2014,low,application tier; 2014 from background knowledge
+d256,yes,penalty_fine,payer,yes_other_law,2010,high,reference amount replaced by $20000 for repeat violations
+d257,no,other,unclear,no,1997,low,rounding
+d258,yes,public_payment_limit,beneficiary_loses,no,1990,high,Secretary may exceed case by case
+d259,yes,penalty_fine,payer,no,1950,high,
+d260,yes,penalty_fine,payer,no,1954,high,minimum fine
+d261,yes,public_payment_limit,beneficiary_loses,no,2006,high,2018 act amended directory language
+d262,yes,penalty_fine,payer,no,1978,low,criminal; CPI wording covers civil penalty only
+d263,no,other,unclear,no,2020,low,rounding
+d264,yes,specific_tax_or_fee,unclear,no,2025,high,zero amount cannot erode
+d265,yes,penalty_fine,payer,no,1996,high,
+d266,yes,coverage_threshold,payer,no,2014,high,erosion eases qualification for exemption
+d267,yes,coverage_threshold,unclear,no,2021,high,minimum project cost; erosion admits more projects
+d268,yes,penalty_fine,payer,no,1958,high,
+d269,yes,coverage_threshold,unclear,no,1976,low,floor for Secretary-set ceiling; subsection restated 1986
+d270,yes,coverage_threshold,public,no,1956,high,
+d271,yes,specific_tax_or_fee,payer,yes_section,1996,low,cap on charge to consumers
+d272,yes,public_payment_limit,beneficiary_loses,no,2007,high,
+d273,yes,public_payment_limit,beneficiary_loses,no,2002,high,
+d274,yes,other,payer,no,1978,low,minimum stock subscription
+d275,yes,liability_cap,payer,no,1996,high,cap on penalty excise tax
+d276,yes,coverage_threshold,public,no,1986,high,
+d277,yes,public_payment_limit,beneficiary_loses,no,1986,high,programme probably lapsed
+d278,yes,coverage_threshold,public,no,1988,low,small-contract exemption from look-back
+d279,yes,tax_threshold,public,yes_other_law,1988,low,reference to section 2503(b) exclusion which is indexed
+d280,yes,penalty_fine,payer,yes_other_law,1995,high,
+d281,yes,coverage_threshold,public,no,1982,low,recodified 1982; offence grade
+d282,yes,public_payment_limit,unclear,no,2025,low,transfer cap between programmes; section recodified 2025
+d283,yes,tax_threshold,public,no,1954,high,
+d284,yes,coverage_threshold,payer,no,1998,low,minimum refund claim; erosion helps claimants
+d285,yes,public_payment_limit,unclear,no,2025,low,transfer cap between programmes; section recodified 2025
+d286,yes,coverage_threshold,public,no,1976,low,year of quoted note not shown
+d287,yes,penalty_fine,payer,yes_other_law,1994,high,court-imposed civil penalty
+d288,no,tax_threshold,public,no,2020,high,credit for 2020 only
+d289,yes,coverage_threshold,public,no,1976,high,
+d290,yes,penalty_fine,payer,no,1982,high,
+d291,yes,penalty_fine,payer,yes_other_law,2025,high,
+d292,yes,liability_cap,payer,no,2000,high,cap on fee award against complainant
+d293,yes,benefit_or_wage,beneficiary_loses,rule_adjustable,1988,low,per diem to States; Secretary may raise under subsection (c)
+d294,yes,liability_or_bond_minimum,payer,no,1978,low,
+d295,yes,coverage_threshold,public,no,2002,low,recodified 2002; offence grade
+d296,yes,penalty_fine,payer,no,1986,high,statutory damages
+d297,yes,penalty_fine,payer,no,2006,high,
+d298,yes,coverage_threshold,public,yes_section,2005,low,adjusted under section 104 per footnote
+d299,yes,coverage_threshold,public,no,2017,high,
+d300,yes,penalty_fine,payer,no,1968,high,
+d301,yes,penalty_fine,payer,no,1989,high,
+d302,yes,coverage_threshold,public,no,1969,high,
+d303,yes,public_payment_limit,beneficiary_loses,no,2005,high,annual programme-wide award cap
+d304,no,other,unclear,no,1996,high,finding
+d305,yes,specific_tax_or_fee,payer,no,1872,low,1925 note shows amount is older
+d306,yes,tax_threshold,public,no,2006,high,
+d307,yes,coverage_threshold,public,no,1996,high,
+d308,yes,liability_cap,beneficiary_loses,no,1996,high,defendant is the United States
+d309,yes,penalty_fine,payer,no,1996,high,
+d310,yes,coverage_threshold,public,no,1986,high,
+d311,yes,penalty_fine,payer,no,2004,high,
+d312,yes,penalty_fine,payer,no,1996,low,
+d313,no,tax_threshold,public,no,2009,high,credit for past purchases only
+d314,yes,penalty_fine,payer,no,1981,high,
+d315,yes,penalty_fine,payer,no,1990,high,
+d316,yes,coverage_threshold,public,no,1990,high,
+d317,yes,coverage_threshold,public,no,1977,low,
+d318,yes,public_payment_limit,beneficiary_loses,no,1974,high,per-contributor limit for matching payments
+d319,yes,coverage_threshold,public,no,1996,high,
+d320,yes,tax_threshold,public,no,2022,low,value older; doubled into two amounts 2022
+d321,yes,penalty_fine,payer,no,2004,high,
+d322,yes,penalty_fine,payer,no,1978,high,
+d323,yes,tax_threshold,public,no,2016,high,
+d324,yes,tax_threshold,public,no,1984,low,
+d325,yes,public_payment_limit,beneficiary_loses,no,1968,high,
+d326,yes,coverage_threshold,unclear,no,1999,high,
+d327,yes,coverage_threshold,beneficiary_loses,no,1983,low,recodified 1983; 1986 change was wording only
+d328,yes,tax_threshold,public,no,2005,high,
+d329,yes,coverage_threshold,unclear,no,2017,high,
+d330,no,public_payment_limit,beneficiary_loses,no,1992,low,finding describing earlier Act
+d331,yes,benefit_or_wage,beneficiary_loses,no,2002,high,minimum tax relief for victims
+d332,yes,coverage_threshold,public,no,1990,low,
+d333,yes,coverage_threshold,unclear,no,2015,low,appropriation level that triggers higher grants
+d334,yes,public_payment_limit,beneficiary_loses,no,1970,high,
+d335,no,other,unclear,no,2025,high,rounding
+d336,yes,tax_threshold,public,yes_section,1996,high,
+d337,yes,other,public,no,1980,high,de minimis reduction of withdrawal liability
+d338,yes,penalty_fine,payer,no,1949,high,
+d339,yes,liability_or_bond_minimum,payer,no,2014,high,ceiling within required bond formula
+d340,yes,penalty_fine,payer,no,1984,high,
+d341,yes,penalty_fine,payer,yes_other_law,2018,low,recodified 2018
+d342,yes,penalty_fine,payer,yes_other_law,1993,high,
+d343,yes,public_payment_limit,beneficiary_loses,no,1974,low,insured mortgage limit
+d344,yes,penalty_fine,payer,no,1954,high,
+d345,yes,penalty_fine,payer,no,2006,high,
+d346,yes,tax_threshold,public,yes_section,2008,high,credit rate per ton
+d347,yes,coverage_threshold,public,no,1954,high,
+d348,yes,public_payment_limit,beneficiary_loses,no,1994,high,
+d349,yes,coverage_threshold,unclear,no,2025,high,loan balance band sets repayment period
+d350,yes,coverage_threshold,public,no,1990,high,
+d351,yes,penalty_fine,payer,yes_other_law,1914,high,noncriminal fine; adjusted by NOAA as civil penalty
+d352,no,other,payer,no,1968,high,down payment in specific land sales
+d353,yes,coverage_threshold,beneficiary_loses,no,2019,high,exempts small territories from withholding
+d354,yes,coverage_threshold,payer,no,1986,high,ceiling for administrative forfeiture
+d355,yes,coverage_threshold,public,no,1969,high,
+d356,no,public_payment_limit,beneficiary_loses,no,1980,high,lifetime grant total for one named reserve
+d357,yes,penalty_fine,payer,yes_other_law,1992,high,
+d358,yes,tax_threshold,public,no,2019,high,
+d359,yes,penalty_fine,payer,no,1986,low,
+d360,yes,coverage_threshold,public,no,2026,high,

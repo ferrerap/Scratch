@@ -1,0 +1,68 @@
+payer agree 1.00 kappa 1.00
+enforced agree 0.96 kappa 0.91
+measured agree 0.93 kappa 0.86
+user_judge agree 0.80 kappa 0.69
+gain_from_neglect agree 0.90 kappa 0.78
+forecast agree 0.93 kappa 0.90
+recognised agree 0.95 kappa 0.76
+
+== C1 MAIN: unrecognised, non-cost: 39 studies, 85 rows, harm rate 0.38
+  Neglect only   0.775 [0.67,0.87] p=0.0005 harm if yes 0.70, if no 0.16
+  Conflict rule  0.675 [0.56,0.80] p=0.0010 harm if yes 0.63, if no 0.26
+  Rule B         0.684 [0.56,0.80] p=0.0005 harm if yes 0.77, if no 0.27
+  Rule A         0.668 [0.53,0.79] p=0.0030 harm if yes 0.56, if no 0.24
+  Forecast       0.751 [0.62,0.87] p=0.0005 harm if yes 0.78, if no 0.21
+
+== C2 quality or harm outcomes: 33 studies, 69 rows, harm rate 0.45
+  Neglect only   0.718 [0.59,0.83] p=0.0005 harm if yes 0.68, if no 0.24
+  Conflict rule  0.618 [0.48,0.74] p=0.0225 harm if yes 0.60, if no 0.36
+  Rule B         0.638 [0.52,0.75] p=0.0070 harm if yes 0.70, if no 0.36
+  Rule A         0.595 [0.44,0.73] p=0.0850 harm if yes 0.54, if no 0.35
+  Forecast       0.714 [0.57,0.85] p=0.0005 harm if yes 0.77, if no 0.30
+
+== volume or price outcomes: 11 studies, 16 rows, harm rate 0.18
+  Neglect only   0.972 [0.91,1.00] p=0.0195 harm if yes 0.80, if no 0.00
+  Conflict rule  0.972 [0.91,1.00] p=0.0240 harm if yes 0.80, if no 0.00
+  Rule B         1.000 [1.00,1.00] p=0.0080 harm if yes 1.00, if no 0.00
+  Rule A         1.000 [1.00,1.00] p=0.0085 harm if yes 1.00, if no 0.00
+  Forecast       0.847 [0.68,1.00] p=0.0240 harm if yes 0.75, if no 0.06
+
+== without borderline: 14 studies, 34 rows, harm rate 0.39
+  Neglect only   0.737 [0.52,0.91] p=0.0075 harm if yes 0.76, if no 0.23
+  Conflict rule  0.600 [0.42,0.81] p=0.1000 harm if yes 0.64, if no 0.33
+  Rule B         0.600 [0.41,0.81] p=0.1114 harm if yes 0.64, if no 0.33
+  Rule A         0.652 [0.43,0.84] p=0.0780 harm if yes 0.54, if no 0.25
+  Forecast       0.616 [0.47,0.80] p=0.0625 harm if yes 0.81, if no 0.33
+
+== full text: 16 studies, 43 rows, harm rate 0.41
+  Neglect only   0.634 [0.44,0.81] p=0.0790 harm if yes 0.54, if no 0.28
+  Conflict rule  0.519 [0.33,0.69] p=0.4418 harm if yes 0.43, if no 0.39
+  Rule B         0.589 [0.41,0.75] p=0.1279 harm if yes 0.55, if no 0.35
+  Rule A         0.655 [0.43,0.85] p=0.0970 harm if yes 0.55, if no 0.25
+  Forecast       0.736 [0.52,0.91] p=0.0075 harm if yes 0.72, if no 0.23
+
+== all rows incl. recognised: 43 studies, 98 rows, harm rate 0.36
+  Neglect only   0.779 [0.68,0.87] p=0.0005 harm if yes 0.70, if no 0.15
+  Conflict rule  0.690 [0.57,0.79] p=0.0005 harm if yes 0.64, if no 0.23
+  Rule B         0.693 [0.59,0.78] p=0.0005 harm if yes 0.77, if no 0.25
+  Rule A         0.692 [0.57,0.81] p=0.0015 harm if yes 0.57, if no 0.20
+  Forecast       0.765 [0.65,0.87] p=0.0005 harm if yes 0.79, if no 0.19
+C3 within study Neglect only right 3 wrong 1 ties 4 p 0.3125
+C3 within study Rule A right 2 wrong 1 ties 3 p 0.5000
+
+== type competition_choice: 6 studies, 12 rows, harm rate 0.25
+  Neglect only   0.722 [0.30,1.00] p=0.2275 harm if yes 0.50, if no 0.12
+
+== type other: 14 studies, 27 rows, harm rate 0.43
+  Neglect only   0.837 [0.66,0.97] p=0.0020 harm if yes 0.78, if no 0.11
+
+== type pay_for_performance: 13 studies, 33 rows, harm rate 0.42
+  Neglect only   0.711 [0.52,0.90] p=0.0240 harm if yes 0.69, if no 0.26
+
+== type per_unit_payment: 5 studies, 9 rows, harm rate 0.40
+  Neglect only   0.826 [0.58,1.00] p=0.0778 harm if yes 0.72, if no 0.10
+
+== type private_vs_public too few
+neglect 0.0 {'benefit': np.float64(0.63), 'null': np.float64(0.22), 'harm': np.float64(0.15)} 50 26
+neglect 0.5 {'benefit': np.float64(0.33), 'null': np.float64(0.33), 'harm': np.float64(0.33)} 8 4
+neglect 1.0 {'benefit': np.float64(0.17), 'null': np.float64(0.1), 'harm': np.float64(0.73)} 27 19

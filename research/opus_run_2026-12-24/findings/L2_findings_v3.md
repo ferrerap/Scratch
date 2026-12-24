@@ -31,7 +31,7 @@ Two readers who saw no results sorted outcomes, agreeing on 97%. The pass mark (
 ## Attempts to break it
 | Challenge | Result |
 |---|---|
-| Independent readers recheck recorded results | 128 of 129 agree (48 of 48, 39 of 40, 41 checkable of which 40) |
+| Independent readers recheck recorded results | 127 of 129 agree (48 of 48, 39 of 40 and 40 of 41) |
 | Use the reader's results in the third sample | 0.75 |
 | Reader makes their own "who gains" judgement before opening sources | 0.84 on 29 studies |
 | Keep only rows whose wording gives no hint of the result (third sample) | 0.71, p = 0.01 |

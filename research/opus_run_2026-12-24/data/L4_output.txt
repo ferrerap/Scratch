@@ -1,0 +1,55 @@
+rows 293 studies 144
+{'frame': 264, 'chained': 29} {'fulltext': 183, 'abstract': 110} {'strong': 197, 'moderate': 96}
+at-risk outcomes by safeguard
+  audit_with_consequence     studies  30 rows  35 improved 0.80 worse 0.05
+  blunter_incentive          studies   9 rows  17 improved 0.56 worse 0.07
+  choice_or_competition      studies   6 rows   8 improved 0.50 worse 0.33
+  disclosure                 studies  29 rows  42 improved 0.53 worse 0.03
+  liability                  studies   6 rows  10 improved 0.36 worse 0.17
+  mission_or_ownership       studies  19 rows  33 improved 0.65 worse 0.03
+  pay_for_the_outcome        studies  16 rows  23 improved 0.56 worse 0.06
+  private_feedback           studies  41 rows  62 improved 0.51 worse 0.02
+  standards_or_licensing     studies   1 rows   3 improved 0.67 worse 0.00
+  who_pays                   studies   2 rows   4 improved 1.00 worse 0.00
+by group
+  consequence                studies  53 rows  72 improved 0.68 worse 0.07
+  info                       studies  68 rows 104 improved 0.53 worse 0.02
+  other                      studies  34 rows  61 improved 0.59 worse 0.09
+S1 all: consequence 0.68 (n=53) information 0.53 (n=68) gap 0.15 [-0.    0.31] p=0.065
+S1 frame only: consequence 0.67 (n=48) information 0.53 (n=62) gap 0.14 [-0.03  0.3 ] p=0.107
+S1 strong designs: consequence 0.74 (n=27) information 0.51 (n=56) gap 0.23 [0.03 0.42] p=0.025
+S1 single safeguards: consequence 0.64 (n=43) information 0.50 (n=54) gap 0.14 [-0.04  0.31] p=0.149
+S1 full text: consequence 0.74 (n=26) information 0.53 (n=41) gap 0.22 [0.02 0.4 ] p=0.044
+S1 without alternative copies: consequence 0.70 (n=51) information 0.53 (n=67) gap 0.16 [0.   0.32] p=0.051
+S1 without doubtful rows: consequence 0.68 (n=49) information 0.52 (n=66) gap 0.15 [-0.    0.31] p=0.070
+S1 public disclosure only: consequence 0.68 (n=53) information 0.53 (n=29) gap 0.15 [-0.05  0.34] p=0.144
+S1 penalties only, no bonus pay: consequence 0.74 (n=38) information 0.53 (n=68) gap 0.21 [0.04 0.38] p=0.021
+S2 disclosure by whether users can choose and read it
+  no                         studies  13 rows  16 improved 0.37 worse 0.08
+  yes                        studies  18 rows  26 improved 0.65 worse 0.00
+side outcomes
+  audit_with_consequence     studies   7 rows   7 improved 0.29 worse 0.57
+  blunter_incentive          studies   2 rows   2 improved 0.00 worse 0.50
+  choice_or_competition      studies   3 rows   3 improved 0.33 worse 0.67
+  disclosure                 studies  10 rows  12 improved 0.20 worse 0.70
+  liability                  studies   3 rows   3 improved 0.00 worse 0.33
+  pay_for_the_outcome        studies   9 rows   9 improved 0.00 worse 0.33
+  private_feedback           studies   4 rows   4 improved 0.25 worse 0.00
+S3 head to head
+                     study               safeguard        second_safeguard                                              at_risk_outcome outcome_role head_to_head_winner design_strength   source
+15                Chiu2025              disclosure        private_feedback  sales of products to young women (service to an underser...      at_risk               first          strong    frame
+64          AlamKijima2022     pay_for_the_outcome  audit_with_consequence  extension services delivered to farmers (total performan...      at_risk       no_difference          strong    frame
+65          AlamKijima2022     pay_for_the_outcome        private_feedback  extension services delivered to farmers (total performan...      at_risk       no_difference          strong    frame
+91                Khan2025     pay_for_the_outcome    mission_or_ownership                         household visits (the rewarded task)      at_risk               first          strong  chained
+92                Khan2025    mission_or_ownership     pay_for_the_outcome  unrewarded core tasks (antenatal and child checks, healt...      at_risk               first          strong  chained
+96   AshrafBandieraLee2014              disclosure        private_feedback                                 health trainees' exam scores      at_risk               first          strong  chained
+100             Miller2012     pay_for_the_outcome        private_feedback                                         anaemia among pupils      at_risk       no_difference          strong  chained
+163           buntaine2024              disclosure    mission_or_ownership          pollution violations: public against private appeal      at_risk               first          strong    frame
+172              lange2026  audit_with_consequence        private_feedback                 payroll tax remitted: audits against letters      at_risk               first          strong    frame
+184              olken2007  audit_with_consequence    mission_or_ownership   missing expenditures: audits against citizen participation      at_risk               first          strong  chained
+188             boning2020  audit_with_consequence        private_feedback                         tax remitted: visits against letters      at_risk               first          strong  chained
+191               barr2012    mission_or_ownership              disclosure  test scores and attendance: participatory against standa...      at_risk               first          strong  chained
+194             chetty2014     pay_for_the_outcome              disclosure   days taken to submit a report: cash against public posting      at_risk               first          strong  chained
+260                hwa2026     pay_for_the_outcome    mission_or_ownership  pupil learning; pay cut for camera-recorded absence plus...      at_risk               first          strong    frame
+261                hwa2026     pay_for_the_outcome     pay_for_the_outcome  pupil learning; pay based on camera-recorded attendance ...      at_risk               first          strong    frame
+290             ashraf2014     pay_for_the_outcome    mission_or_ownership  condom packs sold by hairdresser agents; sales margin ag...      at_risk              second          strong  chained

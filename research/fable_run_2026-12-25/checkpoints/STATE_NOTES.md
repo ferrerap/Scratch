@@ -12,3 +12,6 @@
 - F2 scripts self-tested on synthetic data only.
 - 04:28 F2 health collector done: 40 studies, 130 rows, 39 abstract-only; 284,679 tokens (Opus), 8.4 min. Coder B (F1) started 04:28.
 - 04:30 Amendment 1 written (second batch per lane, full text where open). Batch 2 inputs: f2/H/batch1_done.txt, batch1_not_reached.txt; outputs to f2/H2/lane_H2.csv and f2/N2/lane_N2.csv.
+- 04:35 F2 other-sectors collector done: 40 studies, 88 rows (31 abstract-only); 179,878 tokens (Opus), 15.4 min. It reported access-rule lapses: it requested a blocked page twice and a second host for the same study, and opened another landing page after a refusal. Neither study is in the file.
+- 04:36 Health collector resumed for batch 2 (agent a2b34bae580bc3bf6, output f2/H2/lane_H2.csv). Other-sectors batch 2 (agent a93e55b8310e89fb9, output f2/N2/lane_N2.csv) to start when a slot frees. Then F3 (Opus).
+- Batch 1 counts seen (marginals only): health 71 rows with a good direction, 11 harm; other sectors 62 rows, 23 harm.

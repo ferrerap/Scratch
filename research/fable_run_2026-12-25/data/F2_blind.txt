@@ -1,0 +1,400 @@
+SETTING: PROVIDER: Acute care hospitals across a whole country. PAYER: Statutory health insurers and regional governments. BEFORE: Hospitals were paid for services and for each day of the stay. AFTER: Hospitals were paid one set sum per admission according to diagnosis group, whatever services or days were used within normal limits. OTHER CHANGES: None stated. COMPARISON: Monthly trends for all adult medical admissions in the three years before the change and the four years after it, adjusted for patient risk, with five common diagnoses also examined separately; no outside control group was used.
+  z001 | outcome: In-hospital mortality | good direction: down
+  z002 | outcome: Readmission within 30 days | good direction: down
+
+SETTING: PROVIDER: Large local telephone companies. PAYER: Retail customers, under rules set by state regulators. BEFORE: Prices and earnings were tied to an allowed return, in some places with earnings above a set level shared with customers. AFTER: Regulators set a ceiling on prices, on its own or together with an earnings-sharing rule. OTHER CHANGES: None stated. COMPARISON: Company investment records over several years, comparing companies under different state rules while accounting for local population and economic features.
+  z003 | outcome: deployment of modern network equipment under price regulation alone | good direction: up
+  z004 | outcome: deployment when price regulation is joined with earnings sharing, relative to price regulation alone | good direction: up
+
+SETTING: PROVIDER: Local telephone companies that sell network access to long-distance carriers. PAYER: The carriers that buy access, under rules set by a national regulator. BEFORE: Prices were set so that the company recovered its costs plus an allowed return. AFTER: The regulator set a ceiling on the price of access, adjusted by an index rather than by the company's own costs. OTHER CHANGES: None stated. COMPARISON: Several service measures for the same companies followed over about ten years from the start of the price ceiling, with no separate group.
+  z005 | outcome: overall service quality | good direction: up
+
+SETTING: PROVIDER: Private companies that run passenger train services. PAYER: A public franchising authority. BEFORE: Operators ran services under a franchise won by tender, with financial terms agreed in advance for the contract period. AFTER: Affected operators were moved to management contracts, under which the authority covers running costs and pays for managing the service. OTHER CHANGES: The move followed the financial failure of the franchise; some operators had short-term renegotiated contracts instead. COMPARISON: Operators moved to management contracts compared over time with other operators in the industry.
+  z006 | outcome: cost efficiency | good direction: up
+  z007 | outcome: cost efficiency later in the management contract | good direction: up
+
+SETTING: PROVIDER: Operators of urban public transport networks. PAYER: Local public authorities. BEFORE: Under management contracts the authority reimbursed the operator for its costs and added a payment. AFTER: Under fixed-price contracts the operator received an amount agreed in advance and bore cost risk, and in one version also revenue risk. OTHER CHANGES: None stated; contract types were in use at the same time. COMPARISON: Networks observed yearly over eight years, comparing operators under the two contract types in a production model that also accounts for ownership.
+  z008 | outcome: technical efficiency | good direction: up
+
+SETTING: PROVIDER: Drivers of city buses. PAYER: Bus companies. BEFORE: Under one system drivers were paid a fixed wage that did not depend on passengers. AFTER: Under the other system drivers were paid an amount for each passenger carried. OTHER CHANGES: None stated; both systems were in use at the same time in one city. COMPARISON: Bus services on similar routes in the same city, comparing those with drivers paid per passenger with those whose drivers were paid a fixed wage.
+  z009 | outcome: passenger waiting time | good direction: down
+  z010 | outcome: accidents per kilometre driven | good direction: down
+
+SETTING: PROVIDER: Accounting firms that audit company accounts. PAYER: The audited companies. BEFORE: Under one contract type the client reimbursed the audit firm for the cost of the work done. AFTER: Under the other contract type the client paid a fee fixed in advance for the whole audit. OTHER CHANGES: None stated; both contract types were in use at the same time. COMPARISON: Audits under fixed-fee contracts compared with audits under cost-reimbursement contracts, considering type of auditor, client ownership, season and length of the relationship.
+  z011 | outcome: audit fees | good direction: down
+
+SETTING: PROVIDER: Community mental health centers serving people with severe mental illness. PAYER: Public insurance programme for low-income people. BEFORE: A fee was paid for each mental health service delivered. AFTER: A fixed sum per insured person per period covered all mental health care for the area; it was paid either to the centers directly or to joint ventures between centers and a for-profit managed care firm. OTHER CHANGES: In the joint-venture areas the firm took part in managing care. COMPARISON: Similar geographic areas that stayed on fees for each service, with a random sample of patients followed from one year before to two years after.
+  z012 | outcome: Service cost per person | good direction: down
+  z013 | outcome: Probability of using any service | good direction: up
+
+SETTING: PROVIDER: Hospitals performing knee and hip replacement. PAYER: Public insurance programme for older people. BEFORE: The hospital, clinicians and after-care providers were each paid separately for their own services. AFTER: The hospital was held to one spending target for the whole episode, from surgery through the weeks after discharge, keeping savings or repaying excess. OTHER CHANGES: None stated. COMPARISON: Areas assigned at random to the new arrangement and areas left on the old one, before and after the start, for over two million patients.
+  z014 | outcome: Need for help with daily activities at the end of home health care | good direction: down
+
+SETTING: PROVIDER: Nursing homes. PAYER: Public insurance programme for low-income people. BEFORE: Homes were repaid the costs they had incurred, settled after the fact. AFTER: Each home received a rate set in advance from its own earlier costs, and it could gain by spending less than the rate. OTHER CHANGES: None stated. COMPARISON: The same homes over three years before and three years after the change, allowing for facility, market and resident factors; there was no group of homes outside the area.
+  z015 | outcome: Total variable costs | good direction: down
+  z016 | outcome: Access for publicly insured patients | good direction: up
+
+SETTING: PROVIDER: Local telephone companies serving households and firms. PAYER: Retail customers, under rules set by state regulators. BEFORE: Prices were set so that the company recovered its costs plus an allowed return. AFTER: Regulators controlled prices directly, or let the company keep part of earnings above a set level, in place of a fixed allowed return. OTHER CHANGES: None stated. COMPARISON: Service measures over about twelve years, comparing states and years under the newer rules with states and years under the older rule.
+  z017 | outcome: waiting time for new service installation | good direction: down
+  z018 | outcome: trouble reports | good direction: down
+  z019 | outcome: customer satisfaction | good direction: up
+  z020 | outcome: installation commitments met | good direction: up
+  z021 | outcome: delay in resolving reported problems | good direction: down
+
+SETTING: PROVIDER: Public hospitals of one city. PAYER: Public health insurance fund. BEFORE: Hospitals were paid a fee for each service and drug supplied. AFTER: Hospitals were paid a set sum per admission according to the diagnosis group of the patient. OTHER CHANGES: None stated. COMPARISON: Admissions just before and just after the starting date, and the trend over about four years, in the same hospitals; there was no separate group of hospitals that stayed on the earlier arrangement.
+  z022 | outcome: Total spending per hospital stay | good direction: down
+  z023 | outcome: Insurance fund spending | good direction: down
+  z024 | outcome: Examination and consultation fees | good direction: down
+  z025 | outcome: Out-of-pocket burden on patients | good direction: down
+  z026 | outcome: Readmission within 30 days | good direction: down
+
+SETTING: PROVIDER: General practitioners. PAYER: Public health service. BEFORE: For patients with one chronic disease, about four fifths of practice income came from a fee for each service and about one fifth from a fixed sum per listed patient. AFTER: The shares were reversed, with about four fifths from the fixed sum, which now covered contact services for the disease, while other services kept their fee. OTHER CHANGES: None stated. COMPARISON: Practices under the new mixture and practices under the old mixture, before and after the change.
+  z027 | outcome: Guideline-recommended services | good direction: up
+
+SETTING: PROVIDER: Clinics and hospitals treating people with high blood pressure. PAYER: National health insurance scheme. BEFORE: Facilities were paid through a mix of set sums per treated case by diagnosis group and fees for items such as medicines. AFTER: In one region a fixed sum per enrolled person was brought into the mix for primary outpatient care, while the other two methods continued for other care. OTHER CHANGES: None stated. COMPARISON: Facilities in the region with the per-person payment and facilities in regions without it, using claims over four years.
+  z028 | outcome: In-hospital death rate | good direction: down
+
+SETTING: PROVIDER: Public hospitals giving primary and maternity care. PAYER: National health insurance scheme. BEFORE: Facilities received a fixed sum per enrolled person for a package of primary care. AFTER: The per-person payment was withdrawn and facilities went back to a set sum per treated case by diagnosis group, with separate fees for medicines. OTHER CHANGES: None stated. COMPARISON: The same region before and after the withdrawal, using monthly facility records over five years; no separate group is described.
+  z029 | outcome: Share of pregnant women with four or more antenatal visits | good direction: up
+
+SETTING: PROVIDER: Private lawyers who take publicly funded criminal defence cases. PAYER: A public commission that funds defence for people who cannot pay. BEFORE: Lawyers were paid an hourly rate for the hours they reported on a case. AFTER: Lawyers were paid a flat fee for the case, whatever hours were worked; how the fee was set is not stated. OTHER CHANGES: None stated. COMPARISON: Cases handled under the hourly rate compared with cases handled under the flat fee, using a policy change made by the commission and records of claims and court outcomes.
+  z030 | outcome: sentence length | good direction: down
+  z031 | outcome: guilty outcome | good direction: down
+  z032 | outcome: resolution at a lesser included charge | good direction: up
+
+SETTING: PROVIDER: National telephone companies in several countries. PAYER: Retail customers, under rules set by governments or regulators. BEFORE: Prices were set by other rules, such as those based on cost and an allowed return. AFTER: Regulators set a ceiling on prices, with yearly adjustments not based on the company's own costs. OTHER CHANGES: Some countries also sold the company, set up a separate regulator or let in competitors in the same period. COMPARISON: Country records over nine years, comparing countries and years with the price ceiling to those without it while accounting for the other reforms.
+  z033 | outcome: telephone lines per inhabitant | good direction: up
+
+SETTING: PROVIDER: Non-profit agencies that serve foster children and their families. PAYER: A public child welfare department. BEFORE: Agencies under one contract were reimbursed for each service they provided. AFTER: Agencies under the other contract worked under a managed care contract in which part of payment depended on results; amounts are not stated. OTHER CHANGES: None stated; both contracts were in use at the same time. COMPARISON: A sample of 243 foster children followed over time, comparing those served by agencies under the two contracts.
+  z034 | outcome: number of service types with receipt by children and families | good direction: up
+
+SETTING: PROVIDER: Networks of midwives, obstetricians and after-birth care providers. PAYER: Health insurers. BEFORE: Each provider was paid separately for its own maternity services. AFTER: A joint organisation of the providers received one price covering all care before, during and after the birth, with different prices for regular and complex care, and shared the gains or losses. OTHER CHANGES: Providers had to form a joint organisation. COMPARISON: Networks that chose the new arrangement and matched networks that did not, before and after the start, over about three years.
+  z035 | outcome: Total spending on maternity care per pregnancy | good direction: down
+  z036 | outcome: Maternal and newborn health outcomes | good direction: up
+
+SETTING: PROVIDER: Hospitals of one large city. PAYER: Public health insurance for urban employees. BEFORE: Hospitals were paid a fee for each service and drug supplied. AFTER: Hospitals were paid per case, with points for each combination of diagnosis and treatment based on past costs. OTHER CHANGES: None stated. COMPARISON: The same hospitals over twelve months before and thirty months after the start, using monthly level and trend; there was no separate group of hospitals that stayed on the earlier arrangement.
+  z037 | outcome: Inpatient spending per case | good direction: down
+  z038 | outcome: Drug spending per case | good direction: down
+  z039 | outcome: Medical consumables spending per case | good direction: down
+  z040 | outcome: Diagnostic and treatment service spending per case | good direction: down
+  z041 | outcome: Out-of-pocket payments per case | good direction: down
+
+SETTING: PROVIDER: Inpatient rehabilitation hospitals and hospital units. PAYER: Public insurance programme for older and disabled people. BEFORE: Facilities were reimbursed for the costs they incurred for each stay, up to facility-specific limits. AFTER: Facilities received one sum per stay, set in advance according to the patient's impairment, functional status and age, whatever costs were incurred. OTHER CHANGES: The average amount paid per stay also changed, by different amounts for different facilities. COMPARISON: Facilities whose payment for an additional unit of cost, or average payment, changed more, set against facilities where it changed less, before and after the change.
+  z042 | outcome: Cost per rehabilitation stay | good direction: down
+  z043 | outcome: Costs in other sites of care | good direction: down
+  z044 | outcome: Mortality | good direction: down
+  z045 | outcome: Return to community residence | good direction: up
+
+SETTING: PROVIDER: Solicitors who defend people in lower criminal courts with public funding. PAYER: A public legal aid board. BEFORE: Private solicitors were paid case by case under the legal aid scheme. AFTER: A small public office employed solicitors on fixed salaries. OTHER CHANGES: Clients sent to the salaried office lost their usual right to choose a solicitor. COMPARISON: People born in two months of the year were directed to the salaried office and compared with people born in two other months who used private solicitors, with statistical controls for case type.
+  z046 | outcome: conviction of the client | good direction: down
+  z047 | outcome: imprisonment on conviction | good direction: down
+  z048 | outcome: length of prison sentence | good direction: down
+  z049 | outcome: client willingness to use the same firm again | good direction: up
+
+SETTING: PROVIDER: Employees across many sectors. PAYER: Their employers. BEFORE: Workers were paid a salary that did not depend on units produced. AFTER: Workers were paid a set amount for each unit produced. OTHER CHANGES: None stated. COMPARISON: A cohort of the same people surveyed six times over about twelve years, comparing those with pay by the unit now or earlier with those on a salary, with controls for worker, job, lifestyle, time and place.
+  z050 | outcome: self-reported health limitations of the worker | good direction: down
+
+SETTING: PROVIDER: Workers in four factories owned by two companies. PAYER: The employers. BEFORE: Workers were paid a set amount for each piece produced. AFTER: Workers were paid by the hour, or by the hour plus a share of gains made by the whole plant. OTHER CHANGES: The factories also adopted new production methods with more product variety and smaller stocks. COMPARISON: Monthly plant records and staff surveys, comparing the periods before and after each factory changed its form of pay.
+  z051 | outcome: performance on tasks that are hard to observe | good direction: up
+  z052 | outcome: profitability of the firm | good direction: up
+
+SETTING: PROVIDER: Health plans and the clinicians they contract with. PAYER: Public insurance programme for low-income people. BEFORE: The programme paid clinicians and hospitals directly, mostly by a fee for each service. AFTER: Adults had to enrol in private health plans, which received a fixed sum per member per month. OTHER CHANGES: Plans also manage care and choose networks. COMPARISON: Counties newly moved to required enrolment and counties of the same state where such plans were long established, over about nine years, for adults newly found to have cancer.
+  z053 | outcome: Late-stage diagnosis among all new cancers | good direction: down
+  z054 | outcome: Late-stage diagnosis among cancers that screening can detect | good direction: down
+  z055 | outcome: Late-stage diagnosis among other cancers | good direction: down
+
+SETTING: PROVIDER: County hospitals in rural areas. PAYER: Public health insurance scheme for rural residents. BEFORE: Hospitals were paid a fee for each service supplied. AFTER: County hospitals received an overall budget, with higher rates for treating local patients who would otherwise have been admitted outside the county. OTHER CHANGES: None stated. COMPARISON: Fifty-six counties of one province assigned at random to the new arrangement or to the earlier one, with insurance claims over about two years.
+  z056 | outcome: Share of inpatient use and spending at county hospitals rather than outside the county | good direction: up
+  z057 | outcome: Average spending per admission at county hospitals | good direction: down
+  z058 | outcome: Readmission | good direction: down
+
+SETTING: PROVIDER: Large hospitals treating people with heart attack. PAYER: Public health insurance of one city. BEFORE: Hospitals were paid a fee for each service and drug supplied. AFTER: Pilot hospitals were paid a set sum per admission according to the diagnosis group of the patient, with no part of the payment tied to quality measures. OTHER CHANGES: None stated. COMPARISON: Pilot hospitals and other hospitals in the same city that stayed on the earlier arrangement, before and after the start of the pilot, using patient records.
+  z059 | outcome: Quality indicators of heart attack care (drugs given, in-hospital death, 30-day readmission) | good direction: up
+
+SETTING: PROVIDER: Health plans, safety net clinics and other clinicians in a rural area. PAYER: Public insurance programme for low-income people. BEFORE: The programme paid clinicians and hospitals directly, mostly by a fee for each service. AFTER: Beneficiaries were enrolled in private health plans, which received a fixed sum per member per month. OTHER CHANGES: Plans also manage care and choose networks. COMPARISON: Surveys of insured and uninsured people, field observation in clinics and local communities, and trends over time in recorded events across the whole state.
+  z060 | outcome: Workload and financial strain at safety net institutions | good direction: down
+  z061 | outcome: Mental health services | good direction: up
+  z062 | outcome: Immunization rate | good direction: up
+
+SETTING: PROVIDER: Bus companies that run subsidised local services. PAYER: Regional public authorities. BEFORE: The yearly transfer to each company was negotiated one company at a time with reference to its own costs. AFTER: The transfer was set by a yardstick formula using standard costs that applied to all companies in the area. OTHER CHANGES: None stated. COMPARISON: Companies observed yearly over eleven years, comparing measured performance over time for companies under different contract types, with allowance for fixed features of each company.
+  z063 | outcome: operating costs | good direction: down
+
+SETTING: PROVIDER: Lawyers who defend people charged with murder who cannot pay. PAYER: A local government. BEFORE: Private appointed lawyers received a flat fee for all preparation before trial, plus a set amount for each half day or day in court. AFTER: Employed defenders in a non-profit office received a fixed salary. OTHER CHANGES: The two arrangements ran side by side; the office also used teams and its own investigators. COMPARISON: Every fifth case was assigned in sequence to the salaried office and the rest to appointed lawyers; assignment was used as an instrument.
+  z064 | outcome: murder conviction | good direction: down
+  z065 | outcome: life sentence | good direction: down
+  z066 | outcome: expected time served in prison | good direction: down
+
+SETTING: PROVIDER: Drivers of commercial trucks. PAYER: Trucking companies. BEFORE: Some drivers were paid by the hour. AFTER: Other drivers were paid by a mix of an amount for each mile driven and an amount for each load or trip. OTHER CHANGES: None stated; the forms of pay were in use at the same time. COMPARISON: Drivers who had a crash matched with up to five drivers from the same study who had not, by date and years of driving experience, and compared on form of pay.
+  z067 | outcome: crash involvement, pay per mile and per load | good direction: down
+  z068 | outcome: crash involvement, pay per mile and per trip | good direction: down
+
+SETTING: PROVIDER: Community pharmacists in rural counties. PAYER: Public insurance programme for low-income people. BEFORE: Pharmacists were paid the cost of the ingredients plus a fixed professional fee for each prescription dispensed. AFTER: Pharmacists received a cash payment at the start of each month for each eligible person, varying by type of beneficiary and season, to cover drug services. OTHER CHANGES: None stated. COMPARISON: Two counties that took the new arrangement and two rural counties that stayed on the old one, over one year before and two years after.
+  z069 | outcome: Drug costs per day of therapy and per recipient | good direction: down
+
+SETTING: PROVIDER: Hospitals treating five medical conditions or replacing joints. PAYER: Public insurance programme for older people. BEFORE: The hospital, clinicians and after-care providers were each paid separately for their own services. AFTER: The hospital was answerable for the cost of a ninety-day episode of care set against a target. OTHER CHANGES: None stated. COMPARISON: Hospitals that joined by choice and matched hospitals that did not, in the first year of taking part, with results compared between frail and other patients.
+  z070 | outcome: Share of highly frail patients | good direction: up
+  z071 | outcome: Payments for frail relative to other patients | good direction: down
+  z072 | outcome: Clinical outcomes for frail relative to other patients | good direction: up
+
+SETTING: PROVIDER: Large electric utilities. PAYER: Retail customers, under rules set by state regulators. BEFORE: Prices were set so that the utility recovered its costs plus an allowed return. AFTER: Regulators used rules that break the link between prices and the utility's own costs, so that the utility keeps savings for a period. OTHER CHANGES: Some states also set explicit service benchmarks. COMPARISON: Yearly records for 78 utilities in 23 states over seven years, comparing utilities and years under the newer rules with those under the older rule.
+  z073 | outcome: average duration of electric outages | good direction: down
+
+SETTING: PROVIDER: Township and county hospitals of one rural county. PAYER: Public health insurance fund. BEFORE: Hospitals were paid a fee for each service and drug supplied. AFTER: The medical institutions of the county received a fixed sum per insured person to cover care of the local population. OTHER CHANGES: None stated. COMPARISON: The same institutions before and after the start, using monthly level and trend over about six years; there was no separate county that stayed on the earlier arrangement.
+  z074 | outcome: Spending per inpatient admission | good direction: down
+  z075 | outcome: Readmission within 30 days | good direction: down
+
+SETTING: PROVIDER: Middle-level and high-level hospitals. PAYER: Public health insurance fund. BEFORE: Hospitals were paid a fee for each service, within a spending cap set for each hospital. AFTER: Hospitals were paid per case, by combination of diagnosis and treatment, within a spending cap set for the whole city. OTHER CHANGES: The cap moved from the hospital to the city. COMPARISON: Hospitals in the pilot city and in another city of the same province that kept the earlier arrangement, in a half year before and a half year after the start.
+  z076 | outcome: Total spending per case | good direction: down
+  z077 | outcome: In-hospital mortality | good direction: down
+  z078 | outcome: Readmission within 30 days | good direction: down
+
+SETTING: PROVIDER: Family physicians in group practice. PAYER: Single public insurer. BEFORE: A fee was paid for each service delivered, set in a published schedule, plus premiums for after-hours and comprehensive care. AFTER: A fixed sum per enrolled patient per period, adjusted for age and sex, covered a defined basket of services; a reduced share of the usual fee was paid for basket services, and services outside the basket kept their fee. OTHER CHANGES: Premiums for after-hours care existed under both arrangements. COMPARISON: Physicians who moved to the second arrangement and physicians who stayed in the first, followed over several years.
+  z079 | outcome: Volume of after-hours services | good direction: up
+
+SETTING: PROVIDER: A software company that builds systems for client firms in other countries. PAYER: The client firms. BEFORE: Under one contract type the client paid for staff time and materials used on the project. AFTER: Under the other contract type the client paid a price agreed in advance for the whole project. OTHER CHANGES: None stated; both contract types were in use at the same time. COMPARISON: One hundred completed projects from the same vendor, comparing those under fixed-price contracts with those under time and materials contracts.
+  z080 | outcome: quality of the delivered software | good direction: up
+  z081 | outcome: training level of staff assigned | good direction: up
+
+SETTING: PROVIDER: Dental practices. PAYER: Public health service, with charges for some patients. BEFORE: Practices were paid a fee for each item of treatment after it was given. AFTER: Practices received a fixed sum per registered patient, set in advance. OTHER CHANGES: The practices with the fixed sum were newly opened by a company in areas where finding a dentist had been hard. COMPARISON: The new practices and a matched group of established practices that stayed on fees for each item, over between three and four years of claims.
+  z082 | outcome: Likelihood of visiting the dentist | good direction: up
+  z083 | outcome: Preventive activity | good direction: up
+
+SETTING: PROVIDER: Health plans and the clinicians they work with. PAYER: Public insurance programme for low-income people. BEFORE: Clinicians and hospitals were paid a fee for each service given to an older person. AFTER: One of seven health plans received a fixed sum per member to provide the care covered by this programme; care covered by a second public programme was not included in the sum. OTHER CHANGES: None stated. COMPARISON: Eight hundred older people living at home, assigned at random to a prepaid plan or to the usual arrangement and followed for one year.
+  z084 | outcome: Number of deaths | good direction: down
+  z085 | outcome: Share in fair or poor health | good direction: down
+  z086 | outcome: Physical functioning and activities of daily living | good direction: up
+  z087 | outcome: Blood pressure and blood sugar control | good direction: up
+
+SETTING: PROVIDER: Hospitals performing hip and knee replacement. PAYER: Public insurance programme for older people. BEFORE: The hospital, physicians, rehabilitation facilities, nursing facilities and home health agencies were each paid separately for the care they gave. AFTER: Separate payments continued, but the hospital was held to a target sum for the whole episode, from admission to ninety days after discharge. OTHER CHANGES: The hospital received a bonus or paid a penalty for the difference between actual spending and the target. COMPARISON: Metropolitan areas chosen at random for compulsory participation, set against other metropolitan areas, before and after the start.
+  z088 | outcome: Institutional spending per episode | good direction: down
+  z089 | outcome: Complications after surgery | good direction: down
+  z090 | outcome: Share of procedures performed in high-risk patients | good direction: up
+
+SETTING: PROVIDER: All hospitals in one region, mostly public. PAYER: Regional public health service. BEFORE: Hospitals were funded mainly by budgets based on past spending, with daily rates for some private hospitals. AFTER: Hospitals were paid a set sum per admission according to the diagnosis group of the patient, with separate rates for day hospital treatment. OTHER CHANGES: None stated. COMPARISON: All discharges from the region's hospitals in the two years before and the two years around and after the change, with nine common medical and surgical conditions examined in detail and rates calculated per head of population.
+  z091 | outcome: In-hospital mortality | good direction: down
+  z092 | outcome: Readmission | good direction: down
+
+SETTING: PROVIDER: Outpatient dialysis facilities. PAYER: Public insurance programme covering kidney failure. BEFORE: Facilities were paid separately for each dose of anemia drugs, in addition to a basic rate per treatment. AFTER: Facilities received one fixed bundled sum per treatment for all dialysis-related care, including the drugs. OTHER CHANGES: A payment incentive tied to a measured result discouraged keeping patients' red blood cell levels above a stated threshold. COMPARISON: Use of the drugs in patients just above and just below blood-level cut-offs, before and after the change, in national records of patients receiving hemodialysis.
+  z093 | outcome: Share of patients above the blood-level threshold given anemia drugs | good direction: down
+
+SETTING: PROVIDER: Interns who enter data for a business. PAYER: The employer. BEFORE: Workers were paid by time, with no link to the number of records entered. AFTER: Workers were paid a set amount for each record entered, less a fine for errors that were found. OTHER CHANGES: The share of work checked for errors was high for one group and low for another. COMPARISON: Groups of workers followed over time as pay moved from time rates to pay per record, comparing the closely checked and the loosely checked groups.
+  z094 | outcome: accuracy of records with low checking | good direction: up
+  z095 | outcome: accuracy of records with close checking | good direction: up
+
+SETTING: PROVIDER: Freelancers who carry out data analysis projects found through an online platform. PAYER: Clients who post projects on the platform. BEFORE: Under one contract type the client paid for the time and materials the freelancer used. AFTER: Under the other contract type the client paid a price agreed in advance for the project. OTHER CHANGES: None stated; both contract types were in use at the same time. COMPARISON: Completed analysis projects under the fixed-price contract compared with completed projects under the time-and-materials contract, also split by the skill level required.
+  z096 | outcome: client rating of performance | good direction: up
+
+SETTING: PROVIDER: Agents who help owners sell homes. PAYER: Home sellers. BEFORE: Traditional agents were paid a commission when the home was sold. AFTER: Online agents were paid a low fee at the start, whether or not the home was later sold. OTHER CHANGES: Online agents left the viewings to the seller, while traditional agents carried them out. COMPARISON: Homes listed on the same platform across one country, comparing sellers who used online agents with sellers who used traditional agents.
+  z097 | outcome: sale price obtained | good direction: up
+  z098 | outcome: time to sale | good direction: down
+  z099 | outcome: switching to another agent or not selling | good direction: down
+
+SETTING: PROVIDER: Dialysis facilities belonging to small organizations. PAYER: Public insurance programme covering kidney failure. BEFORE: Facilities received a basic rate per treatment and billed separately for each dose of injectable drugs. AFTER: Facilities that opted in fully received one bundled sum per treatment, set in advance, covering dialysis and drugs. OTHER CHANGES: None stated. COMPARISON: Facilities that opted in fully, set against facilities that chose a phase-in, under which one quarter of the payment followed the bundled sum and three quarters followed the earlier rules in the first year; patients were followed for twelve months.
+  z100 | outcome: Hospitalization | good direction: down
+  z101 | outcome: Mortality | good direction: down
+
+SETTING: PROVIDER: Hospitals and physicians performing heart and orthopedic surgery. PAYER: Public insurance programme for older people. BEFORE: The hospital was paid a set sum for the admission, and each physician was paid a separate fee for each service during it. AFTER: One bundled sum, agreed in advance, covered all hospital and physician services during the surgical admission. OTHER CHANGES: Hospitals joined voluntarily. COMPARISON: Hospitals outside the arrangement, matched on earlier volume, risk-adjusted payments and patient outcomes; both groups were followed before and after the start, over about six years of claims.
+  z102 | outcome: Total payments within 30 days | good direction: down
+  z103 | outcome: Death within 30 days | good direction: down
+  z104 | outcome: Payments for post-acute care within 30 days | good direction: down
+
+SETTING: PROVIDER: Private health plans that arrange care for low-income insured people. PAYER: State public insurance programme. BEFORE: The programme paid doctors and hospitals directly, with a fee for each service. AFTER: The programme paid a plan a fixed sum per member per month, and the plan arranged and paid for the member's care. OTHER CHANGES: Plans also set provider networks and rules for referral. COMPARISON: Members of plans and people in the fee-paid programme, across metropolitan areas with a larger or smaller share of insured people in such plans and over several survey years.
+  z105 | outcome: Racial and ethnic gap in having any doctor visit in the last year | good direction: down
+  z106 | outcome: Racial and ethnic gap in having a usual source of care | good direction: down
+  z107 | outcome: Racial gap in emergency room use | good direction: down
+  z108 | outcome: Racial and ethnic gaps in other access measures | good direction: down
+
+SETTING: PROVIDER: Skilled nursing facilities in urban areas. PAYER: Public insurance programme for older people. BEFORE: Facilities were repaid the costs they incurred, including the cost of therapy services. AFTER: Facilities received a daily rate set in advance, adjusted for the care needs of the resident and covering therapy within the rate. OTHER CHANGES: None stated. COMPARISON: The same large sample of facilities over about ten years, before and after the change, allowing for ownership and chain membership; there was no separate group outside the programme.
+  z109 | outcome: Facilities offering no rehabilitation therapy | good direction: down
+
+SETTING: PROVIDER: Family physicians in group practice. PAYER: Single public insurer. BEFORE: A fee was paid for each service delivered, set in a published schedule, together with some premiums. AFTER: A fixed sum per enrolled patient per period, adjusted for age and sex, covered a defined basket of services, with a reduced share of the usual fee also paid for each basket service. OTHER CHANGES: None stated. COMPARISON: Physicians who moved to the second arrangement, set against physicians who stayed in the first, weighted to be alike and followed over about eight years.
+  z110 | outcome: Cost of specialist referrals | good direction: down
+
+SETTING: PROVIDER: Health plans and the clinicians they contract with. PAYER: Public insurance programme for low-income people. BEFORE: The programme paid clinicians and hospitals directly, mostly by a fee for each service. AFTER: Children were enrolled in a regional health plan, which received a fixed sum per member per month. OTHER CHANGES: Plans also manage care and choose networks. COMPARISON: Areas where plans started and areas of the same state where they had not yet started, with the same children followed monthly over two and a half years.
+  z111 | outcome: Racial and ethnic gap in professional visits | good direction: down
+  z112 | outcome: Racial and ethnic gap in outpatient and inpatient use | good direction: down
+
+SETTING: PROVIDER: General hospitals of middle and high level. PAYER: Public health insurance funds of cities. BEFORE: Hospitals were paid a fee for each service and drug supplied. AFTER: In two pilot cities hospitals were paid a set sum per admission according to the diagnosis group of the patient. OTHER CHANGES: None stated. COMPARISON: Ten hospitals in the pilot cities and twenty-seven hospitals in three other cities of the same province that stayed on fees for each service, followed over five years spanning the change.
+  z113 | outcome: Total expenditure on antibiotics | good direction: down
+  z114 | outcome: Share of first-choice antibiotics in total antibiotic use | good direction: up
+  z115 | outcome: Share of antibiotics with higher resistance risk in total antibiotic use | good direction: down
+  z116 | outcome: Ratio of first-choice to higher-risk antibiotics | good direction: up
+
+SETTING: PROVIDER: Office-based primary care physicians treating children. PAYER: Public insurance programme for low-income families. BEFORE: A set fee was paid for each visit at the regular programme rate; a second experimental arm received visit fees at twice that rate. AFTER: A fixed sum per enrolled child per period, with the physician sharing financial risk for the cost of care used. OTHER CHANGES: Physicians in both experimental arms agreed to manage their patients' use of services. COMPARISON: Participating physicians were assigned at random to doubled fees or the per-child sum; both were also compared with the regular programme.
+  z117 | outcome: Primary care visits to office-based physicians | good direction: up
+
+SETTING: PROVIDER: Skilled nursing facilities. PAYER: Public insurance programme for older people, covering short stays after hospital. BEFORE: Facilities were reimbursed for the costs they incurred, with limits on routine costs. AFTER: Facilities received a fixed sum for each day of a covered stay, set in advance and adjusted for the care needs of the resident, covering nursing, therapy and other costs. OTHER CHANGES: Two later rounds of legislation raised the daily rates. COMPARISON: The same facilities over seven years, before and after each payment change, with adjustment for ownership, staffing, local market and other public payment rates.
+  z118 | outcome: Efficiency score, unadjusted | good direction: up
+  z119 | outcome: Efficiency score, adjusted for resident needs and quality | good direction: up
+
+SETTING: PROVIDER: Public acute care hospitals. PAYER: Local public purchasers funded from taxes. BEFORE: Hospitals received locally negotiated contracts, mostly a lump sum for a broad block of care with limited adjustment for volume. AFTER: Hospitals were paid a fixed national price for each case treated, set by case-mix group. OTHER CHANGES: None stated. COMPARISON: Hospitals that came under the fixed price earlier, set against hospitals in the same country that came under it later and hospitals in a neighbouring jurisdiction that did not adopt it, using patient-level records over several years.
+  z120 | outcome: In-hospital mortality | good direction: down
+  z121 | outcome: Death within 30 days of surgery | good direction: down
+  z122 | outcome: Emergency readmission after hip fracture treatment | good direction: down
+
+SETTING: PROVIDER: Local telephone companies serving households and firms. PAYER: Retail customers, under rules set by state regulators. BEFORE: Prices were set so that the company recovered its costs plus an allowed return. AFTER: Regulators set a ceiling on prices or froze them, without reference to the company's own yearly return. OTHER CHANGES: Some areas also removed price rules, and new competitors entered some markets. COMPARISON: Company service measures over nine years, comparing companies and years under the newer rules with those under the older rule in regression models.
+  z123 | outcome: service quality | good direction: up
+  z124 | outcome: service quality in markets with a dominant firm and small rivals | good direction: up
+
+SETTING: PROVIDER: Workers who fit replacement car windows for a large company. PAYER: The employer. BEFORE: Workers were paid an hourly wage that did not depend on the number of windows fitted. AFTER: Workers were paid a set amount for each window fitted. OTHER CHANGES: None stated. COMPARISON: Output records of individual workers in one company, before and after it shifted from the hourly wage to pay per unit.
+  z125 | outcome: profit of the firm | good direction: up
+
+SETTING: PROVIDER: Health plans and the long-term care providers they contract with. PAYER: Public insurance programme for low-income people. BEFORE: The programme paid providers of long-term services directly, by a fee for each service. AFTER: Health plans received a fixed sum per member per month to arrange long-term services. OTHER CHANGES: Plans also manage care and choose networks. COMPARISON: Counties where the plans started and counties where they had not yet started, in two states, for people aged sixty-five and over covered by two public programmes.
+  z126 | outcome: Hospitalizations | good direction: down
+  z127 | outcome: Influenza vaccination | good direction: up
+
+SETTING: PROVIDER: Dentists working in one long-established dental clinic. PAYER: The clinic, which pays its dentists. BEFORE: Dentists received a salary that did not depend on the number or type of treatments performed. AFTER: Dentists were paid a fee for each service they performed. OTHER CHANGES: None stated. COMPARISON: Treatment records of thirty-six dentists in the salary period and in the fee period, about one year apart; twelve dentists worked in both periods, twelve only in the salary period and twelve only in the fee period; no other clinic was included.
+  z128 | outcome: Preventive dental services | good direction: up
+
+SETTING: PROVIDER: Workers who plant trees for a planting company. PAYER: The employer. BEFORE: On some jobs workers were paid a fixed wage that did not depend on the number of trees planted. AFTER: On other jobs workers were paid a set amount for each tree planted. OTHER CHANGES: None stated; the company chose the form of pay according to site conditions. COMPARISON: Daily payroll records of workers under both forms of pay, with a model that accounts for how the company chose between them.
+  z129 | outcome: quality of planting | good direction: up
+
+SETTING: PROVIDER: Hospitals of one state treating heart failure, stroke and heart attack. PAYER: All insurers, public and private. BEFORE: Hospitals earned regulated charges for the services they delivered, so revenue rose with volume. AFTER: Each hospital had an overall yearly budget, whatever volume was delivered. OTHER CHANGES: Payments linked to quality measures went along with the budget. COMPARISON: The same hospitals before and after the start, using trends over about five years; no separate group of hospitals is described.
+  z130 | outcome: Readmission within 30 days after heart attack | good direction: down
+  z131 | outcome: Mortality for the three conditions | good direction: down
+  z132 | outcome: Hospital charges for the three conditions | good direction: down
+
+SETTING: PROVIDER: Hospitals treating people with heart disease. PAYER: Public health insurance fund. BEFORE: Hospitals were paid a fee for each service, within a budget set for each hospital. AFTER: Hospitals of one city were paid per case, by combination of diagnosis and treatment, for insured inpatients. OTHER CHANGES: The spending cap moved from the hospital to the whole area. COMPARISON: Insured residents treated inside the city and matched insured residents treated in two neighbouring cities, where fees for each service stayed in force, before and after the start.
+  z133 | outcome: Total spending per case | good direction: down
+  z134 | outcome: Patient payments per case | good direction: down
+  z135 | outcome: Share of spending paid by the patient | good direction: down
+  z136 | outcome: Patient payments for partly covered items | good direction: down
+  z137 | outcome: Share of patient payments for partly covered items | good direction: down
+  z138 | outcome: Patient payments for uncovered items | good direction: down
+
+SETTING: PROVIDER: Lawyers who defend people unable to pay in criminal courts. PAYER: The national court system. BEFORE: Private panel lawyers were paid an hourly rate for time spent on each case. AFTER: Employed public defenders received a salary that did not vary with cases or hours. OTHER CHANGES: The two arrangements ran side by side; lawyers also differed in employment status, experience and caseload. COMPARISON: Cases assigned at random to the salaried lawyers or to the hourly lawyers within the same court districts.
+  z139 | outcome: conviction of the defendant | good direction: down
+  z140 | outcome: sentence length | good direction: down
+
+SETTING: PROVIDER: Local school districts that teach pupils with disabilities. PAYER: State governments. BEFORE: State money for special education followed other formulas, such as those tied to the pupils identified or the services and costs involved. AFTER: State money was a set amount based on the total number of pupils enrolled, whatever number had a disability. OTHER CHANGES: None stated. COMPARISON: States that moved to the enrolment formula compared with states that did not, over about twelve years.
+  z141 | outcome: requests for dispute resolution | good direction: down
+
+SETTING: PROVIDER: Operators of urban public transport services. PAYER: Local public transport authorities. BEFORE: Under one type of contract the authority reimbursed the operator for its observed costs. AFTER: Under the other type the operator received a payment fixed in advance and kept or bore any difference from actual costs. OTHER CHANGES: None stated; both contract types were in use at the same time. COMPARISON: Operators under the two contract types compared in a model that estimates at the same time how the authority chooses the contract and how the operator behaves.
+  z142 | outcome: operating costs | good direction: down
+
+SETTING: PROVIDER: Acute care hospitals. PAYER: Compulsory public health insurance. BEFORE: Hospitals were paid a set fee for each service, test, drug and day, from a national schedule. AFTER: Some inpatient services were covered by a sum set in advance according to diagnosis group, while other procedures, such as surgery, and all outpatient services continued to be paid by a fee for each item. OTHER CHANGES: None stated. COMPARISON: Patients in hospitals that came under the hybrid arrangement, set against patients in hospitals that remained on fees for each item, before and after its introduction.
+  z143 | outcome: Total cost of care | good direction: down
+  z144 | outcome: Probability of symptoms being cured at discharge | good direction: up
+
+SETTING: PROVIDER: Family physicians treating people with diabetes. PAYER: Single public insurer. BEFORE: A fee was paid for each service delivered, set in a published schedule, together with some premiums. AFTER: A fixed sum per enrolled patient per period, adjusted for age and sex, covered a defined basket of services, with a reduced share of the usual fee also paid for basket services. OTHER CHANGES: None stated. COMPARISON: Physicians who moved to the second arrangement, set against physicians who stayed in the first, weighted by their likelihood of moving and followed over about ten years.
+  z145 | outcome: Blood sugar and lipid testing | good direction: up
+  z146 | outcome: Kidney disease screening | good direction: up
+  z147 | outcome: Statin prescribing | good direction: up
+  z148 | outcome: Estimated risk of mortality | good direction: down
+  z149 | outcome: Annual eye examination and prescribing of blood-pressure drugs that protect the kidney | good direction: up
+  z150 | outcome: Risk of avoidable diabetes-related hospitalization | good direction: down
+
+SETTING: PROVIDER: Contractors that bid for government work. PAYER: Government buying offices. BEFORE: Under one contract type the contractor was paid a bid price for each unit of work. AFTER: Under the other contract type the contractor was paid one bid price for the whole job. OTHER CHANGES: None stated; both contract types were in use at the same time. COMPARISON: Electronic tender records over four years, comparing jobs let under the two contract types in a regression.
+  z151 | outcome: gap between the owner's cost estimate and the winning bid | good direction: up
+  z152 | outcome: length of the tender process | good direction: down
+
+SETTING: PROVIDER: Clinics and hospitals giving primary outpatient care. PAYER: National health insurance scheme. BEFORE: Facilities were paid a set sum per treated case according to diagnosis group, with separate fees for medicines. AFTER: In one pilot region, facilities received a fixed sum per enrolled person per month for a defined package of primary outpatient care, whatever number of visits was made. OTHER CHANGES: None stated. COMPARISON: Two other regions that stayed on the earlier arrangement, with claims from all three regions examined over a five-year period that spans the start of the pilot.
+  z153 | outcome: Claims expenditure | good direction: down
+
+SETTING: PROVIDER: Private lawyers assigned by courts to defend people who cannot afford counsel in criminal cases. PAYER: A public body that funds defence. BEFORE: Lawyers billed an hourly rate for the hours they reported on each case. AFTER: Lawyers received one flat fee for each case disposed, with the amount set by case type from average hours previously billed. OTHER CHANGES: None stated. COMPARISON: Counties required to move to the flat fee compared with counties that kept hourly pay, before and after the switch.
+  z154 | outcome: conviction of the defendant | good direction: down
+  z155 | outcome: incarceration of the defendant | good direction: down
+
+SETTING: PROVIDER: Primary care physicians. PAYER: Single public insurer. BEFORE: A fee was paid for each service, with some extra payments for selected activities. AFTER: A fixed sum per enrolled patient covered a defined basket of services, with a reduced fee for each basket service and similar extra payments. OTHER CHANGES: One further group under the second arrangement also worked in teams with other professions. COMPARISON: Physicians in the first arrangement, in the second, and in the second with teams, weighted to be alike and followed over about ten years.
+  z156 | outcome: Avoidable hospitalization for angina | good direction: down
+  z157 | outcome: Avoidable hospitalization for heart failure | good direction: down
+
+SETTING: PROVIDER: Skilled nursing facilities. PAYER: Public insurance programme for older people. BEFORE: Facilities were repaid the costs they incurred, including the cost of therapy. AFTER: Facilities received a daily rate set in advance, which stepped up with the amount of therapy time given to the resident. OTHER CHANGES: None stated. COMPARISON: Residents covered by the programme and residents of the same facilities covered by other payers, among all older people admitted in two states in the year of the change and the year after.
+  z158 | outcome: Likelihood of receiving therapy | good direction: up
+
+SETTING: PROVIDER: Freestanding rehabilitation hospitals and hospital rehabilitation units. PAYER: Public insurance programme for older and disabled people. BEFORE: Facilities were reimbursed for the costs they incurred for each stay, up to limits. AFTER: Facilities received one sum per rehabilitation stay, set in advance according to the patient's impairment, functional status and age. OTHER CHANGES: None stated. COMPARISON: Patients who received speech and language treatment in the same 96 facilities before the change and after it, within a one-year interval; no group of facilities outside the new arrangement was included in the analysis.
+  z159 | outcome: Share of patients gaining multiple levels of speech and language function | good direction: up
+
+SETTING: PROVIDER: Acute care hospitals that discharge patients to skilled nursing facilities. PAYER: Public insurance programme for older people. BEFORE: Hospitals were reimbursed for the costs they incurred in treating each patient. AFTER: Hospitals received one fixed sum per admission, set in advance by diagnosis group, whatever the length of stay or services used. OTHER CHANGES: None stated. COMPARISON: Patients entering skilled nursing facilities in one region for the first time after a hospital stay, in two periods before and one period after the change, with patients insured by this payer set against patients with other coverage.
+  z160 | outcome: Deaths in the skilled nursing facility | good direction: down
+  z161 | outcome: Return from the nursing facility to hospital | good direction: down
+
+SETTING: PROVIDER: Primary care physicians in group practices with enrolled patients. PAYER: Single public insurer. BEFORE: A fee was paid for each service, set in a published schedule, with some added premiums. AFTER: A fixed sum per enrolled patient per period, plus a reduced fee for some services. OTHER CHANGES: One group moving to the per-patient sum also received funding for teams of nurses and other health professionals. COMPARISON: Patients of practices with the per-patient sum and teams, patients of practices with the per-patient sum without teams, and patients of practices that stayed on enhanced fees, followed over ten years.
+  z162 | outcome: Recommended diabetes monitoring | good direction: up
+  z163 | outcome: Cervical cancer screening | good direction: up
+  z164 | outcome: Breast and colorectal cancer screening | good direction: up
+
+SETTING: PROVIDER: Home health agencies. PAYER: Public insurance programme for older and disabled people. BEFORE: Agencies were reimbursed for the cost of each visit, subject to limits per visit and per patient. AFTER: Agencies received one sum per sixty-day episode of care, set in advance and adjusted for the patient's condition and for whether therapy visits passed a set number. OTHER CHANGES: None stated. COMPARISON: National random samples of care episodes before the change and in the early period after it, with adjustment for patient risk; there was no group of agencies outside the change.
+  z165 | outcome: Improvement in functioning and in breathing difficulty | good direction: up
+  z166 | outcome: Discharge to the community | good direction: up
+  z167 | outcome: Hospitalization and emergency care during the episode | good direction: down
+  z168 | outcome: Stabilization (no worsening) of patient conditions | good direction: up
+  z169 | outcome: Improvement in wounds, incontinence, and cognitive and emotional outcomes | good direction: up
+
+SETTING: PROVIDER: Public acute care hospitals. PAYER: One public hospital authority that allocates tax funding internally. BEFORE: Each hospital received a global budget for all inpatient care. AFTER: Funds for inpatient care were allocated to hospitals according to the number of cases treated, with a set weight per admission by diagnosis group; about three years later allocation returned to the global budget. OTHER CHANGES: None stated. COMPARISON: The level and trend of monthly outcomes for patients aged 45 or older before the case-based allocation, during it, and after its withdrawal, with adjustment for earlier trends.
+  z170 | outcome: In-hospital mortality | good direction: down
+  z171 | outcome: Emergency readmission within one month | good direction: down
+
+SETTING: PROVIDER: Home health agencies. PAYER: Public insurance programme for older and disabled people. BEFORE: Agencies were reimbursed for the cost of visits, under temporary limits per visit and on average annual payment per patient. AFTER: Agencies received one sum per sixty-day episode of care, set in advance and adjusted for the patient's condition, whatever number of visits was made. OTHER CHANGES: The average amount paid per patient was raised at the same time, while the added payment for one more visit was lowered. COMPARISON: Patients discharged from hospital in areas and periods more exposed or less exposed to the changes in payment.
+  z172 | outcome: Home health costs | good direction: down
+  z173 | outcome: Readmission | good direction: down
+  z174 | outcome: Mortality | good direction: down
+
+SETTING: PROVIDER: Acute care hospitals that discharge patients to nursing homes. PAYER: Public insurance programme for older people. BEFORE: Hospitals were reimbursed for the costs they incurred in treating each patient. AFTER: Hospitals received one fixed sum per admission, set in advance by diagnosis group, whatever the length of stay. OTHER CHANGES: None stated; the way nursing homes themselves were paid did not change in the same step. COMPARISON: All nursing homes in one state, surveyed twice in the years before the change and twice in the years after it, with no group outside the change.
+  z175 | outcome: Full-time registered nurse staffing | good direction: up
+  z176 | outcome: Part-time registered nurse staffing | good direction: up
+
+SETTING: PROVIDER: A long-distance telephone company. PAYER: Retail customers, under rules set by state regulators. BEFORE: Prices were set so that the company recovered its costs plus an allowed return. AFTER: The company could set its own prices, in some places below a maximum rate set by the regulator. OTHER CHANGES: None stated. COMPARISON: Prices for calls within a state compared between states that used the newer rule and states that kept the older rule, in an econometric analysis.
+  z177 | outcome: price of long-distance calls | good direction: down
+
+SETTING: PROVIDER: Private health plans that arrange care for low-income pregnant women and infants. PAYER: State public insurance programme. BEFORE: The programme paid doctors and hospitals directly, with a fee for each service. AFTER: In counties that adopted the arrangement, the programme paid a plan a fixed sum per member per month and the plan arranged care; some counties instead kept fees and paid doctors a small sum to coordinate care. OTHER CHANGES: Plans set provider networks and rules for referral. COMPARISON: Births to women in counties with and without these arrangements, over several years, using national birth records.
+  z178 | outcome: Number of prenatal care visits | good direction: up
+  z179 | outcome: Adequacy of prenatal care index | good direction: up
+  z180 | outcome: Low birth weight | good direction: down
+  z181 | outcome: Preterm birth | good direction: down
+
+SETTING: PROVIDER: Hospitals and other health facilities in one region. PAYER: National health insurance scheme. BEFORE: Facilities received a fixed sum per enrolled person per month for primary outpatient care, while inpatient care was paid by diagnosis group. AFTER: The per-person sum was withdrawn, and outpatient care was again paid by a set sum per treated case according to diagnosis group, with separate fees for medicines. OTHER CHANGES: None stated. COMPARISON: Monthly figures for the region during thirty-one months under the per-person sum and twenty-nine months after its withdrawal; no outside control region was used.
+  z182 | outcome: Hospital deaths of children under five per 1000 live births | good direction: down
+
+SETTING: PROVIDER: Freelancers who carry out projects found through an online platform. PAYER: Clients who post projects on the platform. BEFORE: Under hourly contracts the client paid for each hour logged. AFTER: Under fixed-price contracts the client paid an agreed amount for the project, released on approval of the work. OTHER CHANGES: Hourly contracts also came with software that records the freelancer at work. COMPARISON: Over one hundred thousand completed projects, comparing the two contract types within the same freelancer or within the same client, with controls for project features.
+  z183 | outcome: project success as rated by the freelancer | good direction: up
+  z184 | outcome: project success as rated by the client | good direction: up
+
+SETTING: PROVIDER: Outpatient dialysis facilities. PAYER: Public insurance programme covering kidney failure. BEFORE: Facilities received a basic rate per treatment and billed separately for each dose of injectable drugs and for some tests. AFTER: Facilities received one bundled sum per treatment, set in advance and adjusted for patient characteristics, that covered dialysis, injectable drugs and tests. OTHER CHANGES: The safety label of the main anemia drug was revised in the same year, and payment penalties for rehospitalization applied. COMPARISON: Event rates in the two years after the change, set against rates expected from the six years before it.
+  z185 | outcome: All-cause mortality | good direction: down
+  z186 | outcome: Cardiovascular mortality | good direction: down
+  z187 | outcome: Myocardial infarction | good direction: down
+  z188 | outcome: Stroke | good direction: down
+
+SETTING: PROVIDER: Private health plans that arrange care for low-income insured people. PAYER: State public insurance programmes. BEFORE: The programme paid doctors, hospitals and other providers directly, with a fee for each service at state-set rates. AFTER: State or local rules required most insured people to join a plan; most plans received a fixed sum per member per month and bore the cost of care, while others only coordinated care. OTHER CHANGES: Plans set provider networks and negotiated their own provider prices. COMPARISON: States and counties that adopted such requirements at different dates or not at all, over eighteen years.
+  z189 | outcome: Public programme spending | good direction: down
+
+SETTING: PROVIDER: Nursing facilities. PAYER: Public insurance programme for low-income people. BEFORE: Facilities were paid a daily rate that was not adjusted for how much care each resident needed. AFTER: The daily rate was tied to a classification of residents by care needs, so that a resident with heavier needs brought a higher rate. OTHER CHANGES: None stated. COMPARISON: The same facilities in two states in a year before and a year after the change, allowing for facility characteristics; there was no group of facilities outside those states.
+  z190 | outcome: Average care needs of residents | good direction: up
+  z191 | outcome: Hospitalization from the nursing facility | good direction: down
+
+SETTING: PROVIDER: Voluntary agencies that place and support children in foster care. PAYER: City and state government. BEFORE: Agencies were paid a set amount for each day a child was in care. AFTER: Agencies received a flat amount for an identified group of children for three years, projected from the agency's past days of care. OTHER CHANGES: Agencies could spend the money on any mix of placement and social services, including support after a child left. COMPARISON: Children in the flat-payment group compared with children paid for by the day, with random assignment in three agencies.
+  z192 | outcome: days in foster care | good direction: down
+  z193 | outcome: discharge from foster care | good direction: up
+  z194 | outcome: family and child functioning | good direction: up
+
+SETTING: PROVIDER: Contractors that build and resurface roads. PAYER: A state transport department. BEFORE: Under one contract type the contractor was paid a bid price for each unit of work or material actually used. AFTER: Under the other contract type the contractor was paid one bid price for the whole project. OTHER CHANGES: None stated; both contract types were in use at the same time. COMPARISON: 581 projects paid by unit and 189 paid by one sum, compared in a regression with project size, duration, location and type of work.
+  z195 | outcome: change orders during construction | good direction: down
+
+SETTING: PROVIDER: Workers who thin trees in an orchard or plantation. PAYER: The employer. BEFORE: Workers were paid an hourly wage that did not depend on the number of trees done. AFTER: Workers were paid a set amount for each unit of work completed. OTHER CHANGES: None stated. COMPARISON: In one trial a randomly chosen half of the workers moved to pay per unit while the rest stayed on hourly pay; in a second trial all workers moved at once and were compared with their earlier records.
+  z196 | outcome: quality of the work | good direction: up
+
+SETTING: PROVIDER: Clinics and hospitals giving primary care. PAYER: National health insurance scheme. BEFORE: Facilities were paid a set sum per treated case by diagnosis group, with separate fees for medicines. AFTER: In a pilot region facilities received a fixed sum per enrolled person for primary care services. OTHER CHANGES: Enrolled people chose a preferred provider. COMPARISON: Insured people who had visited a facility in the past six months, in the pilot region and elsewhere, matched on their characteristics in one national household survey taken during the pilot.
+  z197 | outcome: Probability of paying out of pocket | good direction: down
+  z198 | outcome: Overall patient satisfaction | good direction: up
+  z199 | outcome: Perceived friendliness of staff | good direction: up
+  z200 | outcome: Perceived adequacy of consultation time | good direction: up
+
+SETTING: PROVIDER: Hospitals and clinics giving outpatient care to people with diabetes. PAYER: Public health insurance of one city. BEFORE: Providers were paid a fee for each service and drug supplied. AFTER: Pilot providers received a fixed sum per enrolled patient for a year of outpatient diabetes care. OTHER CHANGES: The list of covered drugs also changed. COMPARISON: Patients enrolled with pilot providers and patients who stayed under the earlier arrangement, in the year before and the year after the start, using insurance records.
+  z201 | outcome: Total outpatient spending | good direction: down
+  z202 | outcome: Drug spending | good direction: down
+  z203 | outcome: Examination spending | good direction: down
+  z204 | outcome: Treatment spending | good direction: down
+  z205 | outcome: Other outpatient spending | good direction: down
+
+SETTING: PROVIDER: Hospitals of one state. PAYER: All insurers, public and private. BEFORE: Hospitals earned regulated charges for the inpatient and outpatient services they delivered, so revenue rose with volume. AFTER: Each hospital had an overall yearly budget for inpatient, outpatient and emergency care, whatever volume was delivered. OTHER CHANGES: None stated. COMPARISON: Residents of eight areas with hospitals under the budget and residents of twenty-seven matched areas elsewhere, over five years before and two years after, for older people in a public insurance programme.
+  z206 | outcome: Return hospital stays within 30 days | good direction: down
+  z207 | outcome: Primary care visits | good direction: up
+  z208 | outcome: Primary care visits soon after a hospital stay | good direction: up
+
+SETTING: PROVIDER: Rural hospitals in one state. PAYER: Public insurers and several private insurers taking part in the arrangement. BEFORE: Hospitals were paid according to the volume of admissions and services delivered. AFTER: Participating hospitals received a fixed global budget for inpatient and outpatient hospital care, set in advance mainly from past revenue. OTHER CHANGES: Participation was voluntary, and hospitals joined at different dates. COMPARISON: Rural hospitals in the same state that did not take part or had not yet joined, followed over nine years with adjustment for hospital characteristics, finances and local population.
+  z209 | outcome: Risk-adjusted 30-day readmission | good direction: down
+  z210 | outcome: Risk-adjusted in-hospital mortality | good direction: down
+
+SETTING: PROVIDER: Employees in many jobs, with a focus on manual workers. PAYER: Their employers. BEFORE: Workers were paid by time, without pay per piece or bonuses. AFTER: Workers were paid by the piece or received bonuses. OTHER CHANGES: None stated. COMPARISON: Survey records that follow the same workers over time, comparing periods with and without pay per piece or bonuses for the same worker and for the same worker with the same employer.
+  z211 | outcome: workplace injury among manual workers | good direction: down

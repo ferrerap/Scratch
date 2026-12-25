@@ -1,0 +1,535 @@
+SETTING: Upper secondary schools are funded by local government with a payment per pupil and charge no fees. Some are run by municipalities, others by private operators, most of them companies that may distribute profit. Oversubscribed programmes admit applicants by grade score. Applicants just below the cutoff for a municipal school who enter a privately managed school are compared with applicants just above it. Later voting is taken from population registers and test marks from national records.
+  x001 | outcome: Turnout in national elections in adulthood | good direction: up
+  x002 | outcome: Turnout in local elections in adulthood | good direction: up
+  x003 | outcome: Average mark on national school tests | good direction: up
+
+SETTING: Physician group practices and hospitals perform hip and knee replacements paid for by a public insurer for older people. Participants volunteered for a model in which the insurer sets a target price for all care within 90 days of the operation; they keep savings below the target and repay losses above it. The insurer calculates spending from claims. Patients treated by participating physicians or hospitals are compared with patients of matched non-participants, before and after the start.
+  x004 | outcome: Surgical complications after joint replacement | good direction: down
+  x005 | outcome: Mortality after joint replacement | good direction: down
+  x006 | outcome: Use of institutional post-acute care after discharge | good direction: down
+  x007 | outcome: Total payer spending per 90-day episode | good direction: down
+  x008 | outcome: Hospital readmission after joint replacement | good direction: down
+
+SETTING: Employees in many industries are paid by their employers. Some receive part of their pay on the basis of assessed or measured performance; others receive fixed pay. A national household panel survey records pay arrangements and marital status each year. Married couples in which the husband or the wife receives performance-based pay are compared with couples without it, using the share of workers with such pay in the same occupation or industry as an instrument.
+  x009 | outcome: Separation or divorce when the husband has performance-based pay | good direction: down
+  x010 | outcome: Separation or divorce when the wife has performance-based pay | good direction: down
+
+SETTING: Acute hospitals perform common general surgical operations on older patients and are paid by a public insurer per case. Some hospitals were bought by private equity firms, which seek a return for investors within several years. Insurance claims supply deaths and complications. Patients operated on in purchased hospitals are compared with patients in hospitals never owned by private equity, before and after the purchase.
+  x011 | outcome: Surgical complications | good direction: down
+  x012 | outcome: Death within 30 days after surgery | good direction: down
+  x013 | outcome: Death within 30 days after planned surgery | good direction: down
+  x014 | outcome: Death after a surgical complication | good direction: down
+
+SETTING: Life insurance companies invest customers' premiums, partly in mortgages, and owners receive the return above what is owed to policyholders. Some insurers were bought by private equity firms, some of which also control a home-loan origination or servicing business. State regulators collect loan-by-loan filings and set capital rules. Researchers measure new lending and loan repayment from these filings. Acquired insurers are compared with insurers not owned by private equity, before and after purchase.
+  x015 | outcome: Repayment performance of residential loans held (delinquency, foreclosure) | good direction: down
+  x016 | outcome: New residential mortgage lending as a share of assets | good direction: up
+
+SETTING: Two public hospitals of traditional medicine treat inpatients covered mainly by public health insurance. At one, the insurance fund began paying a fixed amount per case according to diagnosis group; the other continued to be paid per item of service. A hospital keeps the difference between the case payment and its cost. Stays, costs and treatments are taken from a provincial health records platform. The two hospitals are compared before and after the change.
+  x017 | outcome: Expense per hospital stay | good direction: down
+  x018 | outcome: Number of hospital stays per patient per year | good direction: down
+  x019 | outcome: Share of inpatient expense on traditional medicine services | good direction: up
+
+SETTING: Nonprofit and public hospitals give drugs to outpatients and bill insurers for them. Hospitals whose share of low-income patients is above a legal threshold may buy these drugs from manufacturers at a discount while billing insurers at negotiated prices, and keep the difference. Claims from three commercial insurers supply prices and volumes. Hospitals just above the eligibility threshold are compared with hospitals just below it.
+  x020 | outcome: Negotiated unit price for commercial insurers | good direction: down
+  x021 | outcome: Volume of drugs billed | good direction: down
+  x022 | outcome: Hospital drug revenue from commercial insurers | good direction: down
+
+SETTING: Providers are community pharmacies and office-based physicians selling prescription drugs that are reimbursed by health insurers. A rule change in two cities allowed physicians to dispense drugs to their own patients and earn the sales margin, so pharmacies and physicians compete for the same prescriptions. No quality payment or closure rule is attached. Outcomes come from pharmacy sales and survey data and administrative physician data analysed by the researcher. Affected cities are compared with places where the dispensing rules stayed the same.
+  x023 | outcome: Pharmacy provision of health services | good direction: up
+  x024 | outcome: Total drug costs | good direction: down
+
+SETTING: The provider is the chief executive of a listed state-owned company, paid by the company under rules set by government. A national regulation capped base salary at a multiple of average employee pay, capped the bonus at a multiple of base salary and limited long-term incentive pay as a share of total pay. Innovation is measured by researchers from public patent records. State-owned companies covered by the caps are compared with listed companies outside state ownership, before and after the caps.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x025 | outcome: Corporate innovation output (patent applications) | good direction: up
+
+SETTING: Hospitals in one city treat inpatients with cerebral infarction and are paid by a public insurance fund. Payment moved from a fee for each service to points per diagnosis group; the value of a point is set at year end by dividing the regional budget by all hospitals' points, so a hospital gains when its cost is below the case payment and loses when above. Hospital records supply the outcomes. Patients under the new payment are compared with patients outside it, before and after.
+  x026 | outcome: Hospital cost per case | good direction: down
+  x027 | outcome: Readmission within 30 days | good direction: down
+  x028 | outcome: Comorbidity score of admitted patients | good direction: up
+  x029 | outcome: Length of stay | good direction: down
+  x030 | outcome: Readmission within 14 days | good direction: down
+
+SETTING: Public hospitals treat older patients with hip fracture and are paid by the national health service. In one country the payer lowered the base price per patient and added a bonus, rising to over a thousand pounds, for each patient who received every one of a set of nine recommended care steps. Hospitals record the steps in a national clinical audit. The other country kept lump-sum budgets with no bonus. Patients in the two countries are compared before and after.
+  x031 | outcome: Share of patients having surgery within 36 hours | good direction: up
+  x032 | outcome: Delivery of later care steps once an earlier step was missed | good direction: up
+  x033 | outcome: Share of patients having a cognitive test before surgery | good direction: up
+  x034 | outcome: Share of patients receiving all recommended care steps | good direction: up
+
+SETTING: Providers are companies in several industries that receive investment from private equity firms, which gain from company profits and from the later resale of their stake. No payment is tied to how employees are treated. Employee well-being is captured by an index that researchers build from a commercial database of company indicators, supplemented by posts and staff responses on a professional networking site. Companies are compared before and after the investment with matched companies without such an investor.
+  x035 | outcome: Employee well-being index | good direction: up
+
+SETTING: Private hospitals in one city provide inpatient care and are paid by the public medical insurance fund. Five pilot hospitals moved from payment after the fact for services to a fixed amount per disease group; a hospital keeps any surplus when its cost is below the amount and absorbs any excess. Insurance claims records supply the outcomes. The pilot hospitals are compared with three private hospitals outside the pilot, before and after the change.
+  x036 | outcome: Outpatient visits around the hospital stay | good direction: down
+  x037 | outcome: Length of stay | good direction: down
+  x038 | outcome: Share of admissions that are mild cases | good direction: down
+  x039 | outcome: Total expenditure per admission | good direction: down
+  x040 | outcome: Readmission rate | good direction: down
+
+SETTING: Providers are public hospitals in a tax-funded health service that pays them a fixed national price per treatment. Patients can choose their hospital, so hospitals compete on distance and waiting time. The treatment is a merger between neighbouring hospital organisations, which lowers the number of independent rivals. Some hospitals hold a legal status with more financial autonomy, including the right to retain surpluses. Waiting times come from routine national records. Merged hospitals are compared with hospitals that did not merge, before and after.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x041 | outcome: Waiting time, mergers involving hospitals with financial autonomy | good direction: down
+  x042 | outcome: Waiting time, all mergers | good direction: down
+
+SETTING: Hospitals treat patients covered by a region's public health insurance fund. The fund introduced a scheme that pays each hospital by points per admission, set by the recorded diagnosis, within a total yearly budget fixed in advance for all hospitals together; the value of a point falls as total points rise. Hospitals record the diagnoses themselves. Researchers measure recorded diagnoses, admissions and payments from insurance records, comparing hospitals and patients exposed to the scheme with others, before and after.
+  x043 | outcome: Recording of higher-paid diagnosis groups | good direction: down
+  x044 | outcome: Gap between hospitals in payments received | good direction: down
+  x045 | outcome: Total number of admissions | good direction: down
+
+SETTING: Nursing facilities give short-term rehabilitation and nursing after a hospital stay, paid per day by a public insurer. The insurer replaced a daily rate based mainly on minutes of therapy with one based on patient characteristics, including the diagnoses that the facility itself records. Researchers count diagnoses on facility claims. These are compared with diagnoses on the hospital claims for the same patients' preceding stays, before and after the change was announced and introduced.
+  x046 | outcome: Probability of recording five payment-relevant conditions | good direction: down
+  x047 | outcome: Number of diagnoses recorded on facility claims | good direction: down
+  x048 | outcome: Comorbidity score from recorded diagnoses | good direction: down
+
+SETTING: Providers are hospitals that join a contract in which a group of hospitals and physicians takes joint responsibility for a set of patients insured by a national public insurer. If yearly spending on those patients falls below a target and quality standards are met, the group receives a share of the savings; usual payments per service continue. Researchers measure costs, deaths and surgical complications from state discharge data and compare joining hospitals, by maturity of the group, with matched hospitals that did not join.
+  x049 | outcome: Heart attack mortality, hospitals in groups at the lowest maturity | good direction: down
+  x050 | outcome: Inpatient treatment costs | good direction: down
+  x051 | outcome: Accidental punctures and lacerations, by rising group maturity | good direction: down
+  x052 | outcome: Blood clots around surgery, hospitals in groups at the lowest maturity | good direction: down
+
+SETTING: Providers are hospitals performing cancer surgery on the digestive system for older patients covered by a national public insurer that pays a fixed amount per admission. Private equity firms buy the hospital and gain from its profits and later resale. No payment depends on the outcomes studied. Researchers take staffing and patient mix from hospital reports, and infections, complications and deaths from linked registry and claims records, and compare purchased hospitals with matched hospitals without such owners, before and after purchase.
+  x053 | outcome: 90-day mortality | good direction: down
+  x054 | outcome: Registered nurse and physician staffing | good direction: up
+  x055 | outcome: Perioperative complications | good direction: down
+  x056 | outcome: Publicly insured low-income patients treated | good direction: up
+  x057 | outcome: Hospital-acquired infections | good direction: down
+
+SETTING: The government subsidises fertiliser for small farmers, who receive it through state-run outlets. In a pilot in nine of 28 districts, private fertiliser dealers were also allowed to distribute the subsidised fertiliser and earn income from doing so. A household panel survey asked farmers when they obtained fertiliser, how they used it and what they harvested. Farmers in pilot districts are compared with farmers in other districts, before and after the pilot.
+  x058 | outcome: Obtaining subsidised fertiliser early in the planting season | good direction: up
+  x059 | outcome: Timely application of fertiliser | good direction: up
+  x060 | outcome: Maize yield | good direction: up
+  x061 | outcome: Any use of inorganic fertiliser | good direction: up
+
+SETTING: The people paid are employees across many industries, and the payer is their employer. Under performance pay, part of a worker's earnings depends on an individual performance assessment carried out by the employer. Feelings of loneliness and satisfaction with social life are self-reported in a national household survey, are not seen by the employer and do not affect pay. Workers with performance pay are compared with workers without it, using the share of performance pay in the occupation as an instrument.
+  x062 | outcome: Worker loneliness | good direction: down
+  x063 | outcome: Worker satisfaction with social life | good direction: up
+
+SETTING: Providers are hospitals paid by the public medical insurance fund. Three cities moved to settlement by diagnosis group, where each admission earns a preset amount linked to its case weight whatever the hospital spends, with special rules for very costly cases. Three other cities in the same province kept earlier case-based and packaged payment arrangements. Spending per admission, divided by case weight, is computed by researchers from insurance settlement records for each hospital and month, and the two groups of cities are compared before and after.
+  x064 | outcome: Mean standardised inpatient spending per admission | good direction: down
+  x065 | outcome: Tail heaviness of standardised spending (excess kurtosis) | good direction: down
+  x066 | outcome: Within-hospital spread of standardised spending (standard deviation) | good direction: down
+
+SETTING: Providers are regional, city and district public hospitals paid by the state. Payment moved from a fee for each service to a nationally set price per case by diagnosis group, first in a small set of pilot hospitals and later everywhere. Hospitals with financial autonomy may keep all surplus. Payment does not depend on outcomes. Researchers measure weekly admissions, stay and deaths in hospital from ministry discharge data and compare pilot hospitals with matched hospitals that changed payment later.
+  x067 | outcome: Average length of stay | good direction: down
+  x068 | outcome: Standardised in-hospital mortality | good direction: down
+  x069 | outcome: Total hospital admissions | good direction: down
+
+SETTING: Private health plans receive a fixed, risk-adjusted payment per member from the national public insurer and arrange post-hospital care in nursing facilities and at home, keeping what they do not spend. In the public scheme, the insurer pays facilities directly without a plan in between. Use of care, readmission, death and function are measured by researchers from administrative records and routine assessments. People enrolled in private plans are compared with similar people in the public scheme, across an earlier and a later year.
+  x070 | outcome: Improvement in daily living function within 30 days | good direction: up
+  x071 | outcome: Mortality | good direction: down
+  x072 | outcome: 100-day hospital readmission | good direction: down
+  x073 | outcome: Days spent in the community after discharge | good direction: up
+  x074 | outcome: Days in skilled nursing facilities | good direction: down
+
+SETTING: Private health plans cover older people and receive from a public insurer a fixed amount per member, adjusted for the member's health risk; the plan keeps what it does not spend. A law lowered the benchmark for these amounts, and the cut was phased in faster in some counties than others according to a cut-off rule. Insurance claims and public enrolment files supply the outcomes. Counties just on either side of the cut-off are compared before and after.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x075 | outcome: Gap between payment intended for sicker members and spending on them | good direction: down
+  x076 | outcome: Average health risk of enrolled members | good direction: up
+
+SETTING: The people paid are agents in a company call centre. Management replaced a yearly bonus based on supervisor ratings with a quarterly bonus of up to twelve percent of wages, paid when an agent's average customer survey score passes published thresholds. Call handling time is recorded by the phone system and carries no bonus. Agents can see their own score at any time. Agents under the individual bonus are compared with agents who received a department-level bonus, before and after.
+  x077 | outcome: Customer-rated service quality, higher-skilled agents | good direction: up
+  x078 | outcome: Average call handling time, all agents | good direction: down
+  x079 | outcome: Customer-rated service quality, all agents | good direction: up
+
+SETTING: Providers are large public hospitals paid by the public medical insurance fund. In pilot cities payment moved from a fee for each service to a preset price per admission by diagnosis group, so a hospital keeps the difference when its costs are lower and bears the loss when they are higher. Revenue and expenditure are taken from yearly hospital financial records by researchers. Hospitals under the new payment are compared with matched hospitals in other cities still paid mainly by service.
+  x080 | outcome: Medical service share of hospital revenue | good direction: up
+  x081 | outcome: Hospital total expenditure growth | good direction: down
+  x082 | outcome: Hospital revenue-to-cost ratio | good direction: up
+  x083 | outcome: Drug share of hospital revenue | good direction: down
+
+SETTING: A public health insurance programme for people on low income can be run by the state itself or by private insurance companies under contract. Contracted companies receive a set payment per member and keep what they do not spend on care; the state sets the contract terms. The study combines statistical comparison of contracted and state-run coverage, interviews, and a national survey experiment in which respondents rate the effort of dealing with a programme described as privately or publicly run.
+  x084 | outcome: Perceived administrative burden for users | good direction: down
+  x085 | outcome: Access to care and service quality for members | good direction: up
+
+SETTING: Public hospitals are owned and funded by government and treat patients free of charge. In some, day-to-day management was handed to private nonprofit organisations under renewable contracts with the government, giving them control over staff and purchasing; the others stayed under direct public administration. Admissions, deaths and case severity come from national hospital billing records, which hospitals complete themselves. Contracted hospitals are compared with matched directly run hospitals before and after the handover, using several estimation methods.
+  x086 | outcome: Mortality in the municipality | good direction: down
+  x087 | outcome: Hospital quality of care indicators | good direction: up
+  x088 | outcome: Number of hospital admissions recorded | good direction: up
+
+SETTING: Schools in a national choice system receive a government subsidy for each enrolled pupil, and families may apply to any school. A reform raised the subsidy paid for pupils of low socioeconomic status at schools that joined the scheme; schools could stay out. Schools gain revenue when such pupils enrol and lose it when they leave. Administrative enrolment and pupil background records provide the outcomes. Admission patterns are compared across the change in subsidy and between joining and non-joining schools.
+  x089 | outcome: Socioeconomic segregation across schools | good direction: down
+  x090 | outcome: Selection of pupils by socioeconomic background at admission | good direction: down
+
+SETTING: Providers are private for-profit nursing homes that set their own accommodation prices, paid by residents, while care is largely publicly funded. Facilities compete for residents with non-profit and public homes within driving distance. The treatment is a higher local market power index for a for-profit home, meaning fewer rival places from other sectors nearby. Quality indices are built by researchers from a facility survey and national health claims. Homes with higher and lower instrumented market power are compared.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x091 | outcome: Building quality index | good direction: up
+  x092 | outcome: Caring staff quality index | good direction: up
+  x093 | outcome: Accommodation price paid by residents | good direction: down
+  x094 | outcome: Care process quality index | good direction: up
+  x095 | outcome: Resident outcome quality index (hospital admissions, readmissions and emergency visits) | good direction: up
+
+SETTING: Public primary health centres received government and donor money into their own bank account, with freedom to spend it, supervision and community oversight. The amount depended on the quantity of services delivered and on scores from a quarterly quality checklist, and part could be paid to staff as bonuses. Researchers surveyed centres on services offered, equipment and medicines after three years. Centres in districts with these payments are compared with centres in matched states without them.
+  x096 | outcome: Number of general medicines in stock | good direction: up
+  x097 | outcome: Provision of routine immunisation and HIV services | good direction: up
+  x098 | outcome: Number of services offered by the centre | good direction: up
+  x099 | outcome: Equipment and supplies needed for services offered | good direction: up
+
+SETTING: Nursing homes care for long-stay and short-stay residents and are paid by public insurers, private insurers and residents. Some homes were sold to a new owner. A public website gives each home an overall star rating built from state inspections, staffing records and quality measures, part of which the home reports itself. Homes that changed owner are compared with homes that did not, before and after the sale.
+  x100 | outcome: Published quality measure rating | good direction: up
+  x101 | outcome: Published health inspection rating | good direction: up
+  x102 | outcome: Published overall star rating | good direction: up
+  x103 | outcome: Published staffing rating | good direction: up
+
+SETTING: Family doctors in public primary care each read one of two randomly assigned descriptions of a city health commission's assessment scheme. In one, pay depends on the quality of combined clinical and preventive care over the whole course of illness. In the other, pay depends on two separate assessments: preventive services by number delivered and completeness of records, clinical services by correct use of insurance funds. Doctors then rated their own willingness on a questionnaire. Actual pay did not change.
+  x104 | outcome: Stated willingness to provide combined clinical and preventive care | good direction: up
+
+SETTING: Hospitals perform hip and knee replacements. In randomly selected metropolitan areas, a public insurer made hospitals responsible for the cost of its patients from operation to 90 days after discharge: hospitals received a bonus or repaid money according to spending against a target and quality scores. This study follows patients covered by other payers, for whom the target did not apply. Hospital discharge records in one state are used to compare selected with unselected areas, before and after.
+  x105 | outcome: Discharge to home among White patients with private plans for older people | good direction: up
+  x106 | outcome: Discharge to home among Hispanic patients with private plans for older people | good direction: up
+  x107 | outcome: Length of hospital stay among Hispanic patients of other payers | good direction: down
+
+SETTING: The provider is one large prison that had been run by a private company under a long government contract. After an official inspection, the justice ministry stepped in, replaced the management and later ended the contract, so the prison moved to direct public management. The ministry pays in both periods, and official inspectors and ministry statistics track prison performance. Performance after the change is compared with a weighted combination of other prisons whose management stayed the same.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x108 | outcome: Order in the prison | good direction: up
+  x109 | outcome: Confinement conditions | good direction: up
+  x110 | outcome: Prison safety | good direction: up
+
+SETTING: Counties run upper secondary schools and pay for them from public funds. In two urban counties, admission moved from a rule based on home address to a rule under which pupils apply to any school and places are given by earlier grades, so that schools compete for applicants. Official pupil registers supply the outcomes. The two counties are compared with counties that kept address-based admission, before and after the change.
+  x111 | outcome: Segregation between schools by ethnicity | good direction: down
+  x112 | outcome: Segregation between schools by academic performance | good direction: down
+  x113 | outcome: Segregation between schools by socioeconomic background | good direction: down
+
+SETTING: Providers are established physicians treating older patients under a national public insurer that pays a fee for each service. When the area where a physician practises is officially designated as short of primary care, the insurer adds a ten percent bonus to its payments for outpatient physician services there. The bonus follows from location and is not tied to quality or patient numbers. The researcher measures patients and services from insurer data and compares physicians before and after becoming eligible with others.
+  x114 | outcome: Volume of services delivered to beneficiaries per physician | good direction: up
+  x115 | outcome: Number of beneficiaries treated per physician | good direction: up
+
+SETTING: Physician groups and hospitals treat older patients with dementia and are paid by a public insurer for each service. Groups that join a voluntary contract also share in savings when total spending on their patients falls below a target, subject to quality scores. Insurance claims supply the outcomes, all measured near the end of life. Patients assigned to groups that joined are compared with patients of groups that did not, before and after joining.
+  x116 | outcome: Total health spending in last six months of life | good direction: down
+  x117 | outcome: High-intensity care in last 30 days of life | good direction: down
+  x118 | outcome: Hospice use in last six months of life | good direction: up
+  x119 | outcome: Billed advance care planning | good direction: up
+  x120 | outcome: Palliative care counselling in last six months of life | good direction: up
+
+SETTING: Store managers of a discount supermarket chain earn a base wage set by the company. The company randomly gave some managers a bonus that depended on the increase in their store's profit, and gave others an unconditional lump sum presented as a gift. Store profit is measured by the company's own accounts, which are used to calculate the bonus. Stores whose managers received the profit-based bonus are compared with stores whose managers received the gift.
+  x121 | outcome: Store profit | good direction: up
+
+SETTING: Listed drug manufacturers sell medicines to public hospitals. A national purchasing body introduced tenders in which firms bid a price for a guaranteed volume; winners supply at the bid price, on average about three quarters below the earlier price, and losers have little access to that volume. Research spending is taken from company accounts and patents from patent records; neither affects the tender. Firms that won a tender are compared with firms that had not, before and after.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x122 | outcome: Average value of patents | good direction: up
+  x123 | outcome: Number of invention patent applications | good direction: up
+  x124 | outcome: Degree of technological novelty of patents | good direction: up
+  x125 | outcome: Research spending relative to revenue | good direction: up
+
+SETTING: Home health agencies send nurses, therapists and aides to patients at home and are paid mainly by a public insurer. Agencies were sold to new for-profit owners; most had been for-profit before and some had been nonprofit or public. A public star rating is built from assessments filled in by the agency's own staff; hospital and emergency use come from insurance claims. Agencies that changed owner are compared with matched agencies that did not, before and after the sale.
+  x126 | outcome: Insurer payment per patient | good direction: down
+  x127 | outcome: Hospital admission within 60 days | good direction: down
+  x128 | outcome: Emergency department visit within 60 days | good direction: down
+  x129 | outcome: Registered nurse staffing level | good direction: up
+  x130 | outcome: Published quality star rating | good direction: up
+
+SETTING: Older patients leaving hospital after a stroke or hip fracture need rehabilitation or nursing care. Under the public insurer, providers are paid directly for the care given. Private plans instead receive a fixed risk-adjusted amount per member from the public insurer and arrange care themselves. Outcomes come from national insurance and death records. In counties where private plans grew quickly, patients who likely moved into a private plan are compared with patients who likely stayed in the public one.
+  x131 | outcome: Discharge to an inpatient rehabilitation facility | good direction: up
+  x132 | outcome: Hospital readmission within 30 days | good direction: down
+  x133 | outcome: Death within 90 days after hip fracture | good direction: down
+  x134 | outcome: Death within 30 days after stroke | good direction: down
+
+SETTING: Public health facilities and their staff in six low- and middle-income countries received payments, funded by government and donors, that depended on the quantity and quality of services delivered. Areas or facilities were assigned, by lottery in some countries and by matching in others, to these payments, to unconditional facility grants, to extra supervision, or to usual arrangements. Researchers surveyed health workers before and after. Survey answers did not affect payment.
+  x135 | outcome: Overall health worker motivation, versus unconditional facility grants or extra supervision | good direction: up
+  x136 | outcome: Overall health worker motivation, versus usual arrangements | good direction: up
+  x137 | outcome: Overall health worker job satisfaction, versus usual arrangements | good direction: up
+
+SETTING: Hospitals treat patients covered by city public health insurance funds. In pilot cities the fund replaced payment per item of service with a fixed payment per case according to diagnosis group, so a hospital keeps any difference between payment and cost. Spending, length of stay and use of different levels of hospital come from yearly city statistics that do not affect payment. Pilot cities are compared with other cities over ten years, before and after the change.
+  x138 | outcome: Average length of hospital stay | good direction: down
+  x139 | outcome: Use of primary-level hospitals by patients | good direction: up
+  x140 | outcome: Growth in health spending per rural resident | good direction: down
+
+SETTING: Acute hospitals are paid by a public insurer. National programmes made part of that payment depend on scores for quality, readmissions and hospital-acquired conditions, with results published; a further programme set a target price for a whole joint-replacement episode in selected areas. Hospitals report their yearly costs to the insurer. Hospitals covered by the programmes are compared with hospitals paid under other systems, and covered joint-replacement hospitals with those not covered, before and after the start.
+  x141 | outcome: Hospital administrative costs under quality-linked payment | good direction: down
+  x142 | outcome: Hospital administrative costs under episode-based payment | good direction: down
+
+SETTING: Hospitals are paid by a public insurer a fixed amount per case, with an extra payment for unusually costly cases that is calculated from the hospital's own listed charges. Some hospitals raised their listed charges sharply and received larger extra payments. Hospital accounts, claims and death records supply the outcomes. Hospitals that received the larger payments are compared with other hospitals over time, separately for nonprofit and for-profit owners.
+  x143 | outcome: Patient mortality at for-profit hospitals | good direction: down
+  x144 | outcome: Patient mortality at nonprofit hospitals | good direction: down
+  x145 | outcome: Total hospital revenue | good direction: down
+
+SETTING: Providers are government corporations and their employees. The finance ministry pays annual bonuses according to a grade set by an independent committee: the three upper grades bring bonuses scaled to monthly pay, the two lower grades bring no bonus, and two consecutive low grades can lead to dismissal of top managers. Grades are used publicly to judge executives. Employee reports of conduct come from a yearly survey by an anti-corruption agency. Corporations just below the bonus cutoff are compared with those just above.
+  x146 | outcome: Employee-reported abuse of operating expenses | good direction: down
+  x147 | outcome: Employee-reported abuse of project expenses | good direction: down
+  x148 | outcome: Employee-reported abuse of benefit allowances | good direction: down
+
+SETTING: Outpatient addiction treatment facilities prescribe a daily medicine for opioid dependence, paid for by public and private insurers or by patients in cash. Some facilities were bought by private equity firms, which share in facility profit and usually plan to resell. Researchers measure patients, payment type and length of treatment from pharmacy claims; these measures do not affect payment. Acquired facilities are compared with facilities never acquired, in the four quarters before and after purchase.
+  x149 | outcome: Share of treatment episodes lasting at least 180 days | good direction: up
+  x150 | outcome: Share of treatment episodes lasting at least 90 days | good direction: up
+  x151 | outcome: Share of prescriptions paid in cash | good direction: down
+  x152 | outcome: Number of patients receiving the medicine per facility | good direction: up
+
+SETTING: The provider is a designated tuberculosis hospital in one city. For patients covered by the city's public medical insurance, payment moved from a fee for each service to a preset price per admission by diagnosis group; the hospital keeps any surplus and covers any deficit. Other patients in the same hospital stayed on fee-for-service. Researchers measure spending, admissions and stay from hospital and disease-registry records of patients who finished treatment, and compare the two patient groups before and after.
+  x153 | outcome: Treatment duration | good direction: down
+  x154 | outcome: Number of hospitalisations per patient | good direction: down
+  x155 | outcome: Length of stay per hospitalisation | good direction: down
+  x156 | outcome: Patient out-of-pocket expenditure | good direction: down
+  x157 | outcome: Total medical expenditure per patient | good direction: down
+
+SETTING: Hospitals in one city admit newborns with jaundice. For babies covered by the city's insurance, payment moved from a fee for each service to a fixed amount per disease group within a regional budget; the amount does not vary with birth weight or age. Other babies stayed on a fee for each service. Hospital records supply the outcome. Babies under the new payment are compared with other babies in the same hospitals, before and after the change.
+  x158 | outcome: Share of admissions with high predicted cost | good direction: up
+
+SETTING: General practitioners in twelve primary care centres of one regional health authority were paid by the authority a fee for each service. In six centres they moved, at different dates, to salaried employment, in which pay does not depend on the number of services; the other six kept fees. Tests ordered are read from monthly appointment records against a list set by the authority. Centres that switched are compared with those that did not, before and after.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x159 | outcome: Ordering of tests on a predefined low-value list | good direction: down
+
+SETTING: Commercial banks pay their executives partly on the basis of yearly performance. The banking regulator issued rules requiring that a larger part of performance pay be held back and paid out over several years, so that money is not received at once for current results. Bank accounts supply the outcomes. Banks more affected by the rules are compared with banks less affected, before and after the rules were issued.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x160 | outcome: Bank stability | good direction: up
+  x161 | outcome: Bank profitability | good direction: up
+  x162 | outcome: Bank lending | good direction: up
+  x163 | outcome: Share of non-performing loans | good direction: down
+
+SETTING: Teachers and head teachers in rural public primary schools are government employees whose promotion normally follows seniority. In randomly chosen schools, local education officials made unannounced visits and scored attendance, teaching practice and pupils' oral mathematics; the best scorer in each district group was to be promoted a year earlier and the lowest a year later. Researchers ran separate surveys and tests at the start and end of the school year. Incentive schools are compared with schools under usual arrangements.
+  x164 | outcome: Pupil attendance | good direction: up
+  x165 | outcome: Teacher and head teacher attendance | good direction: up
+  x166 | outcome: Teaching practices in class and support to pupils | good direction: up
+  x167 | outcome: Pupil mathematics test score | good direction: up
+
+SETTING: General practices belonging to one primary care organisation are paid by a health insurer. A new contract replaced a mix of enrolment, visit and disease payments with one fixed amount per enrolled patient. The organisation also shares in savings or losses when its patients' total health spending falls below or above a target, provided quality targets are met. The insurer's claims supply spending. Patients of these practices are compared with patients of practices outside the contract, before and after.
+  x168 | outcome: Total health care spending per patient | good direction: down
+  x169 | outcome: Spending on medical specialist and pharmaceutical care | good direction: down
+
+SETTING: County hospitals, township health centres and village clinics form one network serving insured county residents. In some counties the public insurance fund pays the network a prepaid yearly sum based on the number of insured residents; the network decides how to use it and may keep what is left. Other counties kept earlier payment methods. Expenses, incomes and satisfaction scores come from national monitoring of county networks. Counties with and without the prepaid sum are compared before and after.
+  x170 | outcome: Average expense per discharged inpatient | good direction: down
+  x171 | outcome: Satisfaction of health workers | good direction: up
+  x172 | outcome: Share of inpatient expense reimbursed to the patient | good direction: up
+  x173 | outcome: Patient satisfaction in the county | good direction: up
+  x174 | outcome: Average expense per outpatient visit | good direction: down
+
+SETTING: Providers are acute hospitals paid by a national public insurer for older people. Each year hospitals are ranked on a score of hospital-acquired conditions drawn from claims and chart-abstracted infection reports, and the worst-scoring quarter receives a one percent cut in all payments from that insurer. Two surgical procedures count toward the score. The researcher measures infections from diagnosis codes in a national discharge sample and compares the two scored procedures with procedures outside the score, before and after penalties began.
+  x175 | outcome: Surgical site infection after colon procedures | good direction: down
+  x176 | outcome: Surgical site infection after abdominal hysterectomy | good direction: down
+
+SETTING: Primary schools teach children from first grade to the end of primary school. The state funds both public schools and private schools; private schools may choose their pupils and draw families who select them, and lose enrolment and funding when families leave. Standardised tests in mathematics and French are given to a national sample at entry and at the end. Pupils in publicly funded private schools are compared with pupils in public schools, using entry scores and local supply of private schools.
+  x177 | outcome: French test score at end of primary school | good direction: up
+  x178 | outcome: Mathematics test score at end of primary school | good direction: up
+
+SETTING: Employees doing cleaning, catering and security work on a company's site were moved from the company's own payroll to a contractor. The client pays the contractor an agreed price, contractors compete for the contract, and the contractor's profit is the price less its wage bill. Researchers follow earnings, days and hours worked in administrative payroll records for years before and after the move. Outsourced employees are compared with similar employees whose jobs were not outsourced.
+  x179 | outcome: Days worked per year and hours worked per week | good direction: up
+  x180 | outcome: Yearly earnings of affected employees | good direction: up
+  x181 | outcome: Employment of affected workers | good direction: up
+
+SETTING: Providers are general hospitals with maternity care. Private equity firms buy the hospital, usually planning to sell it within several years, and gain from its profits and resale value. Deliveries for low-income women are paid by a public insurance programme at rates below those of commercial insurers. No payment depends on the outcomes studied. The researcher measures volume and care from national public insurance claims and compares acquired hospitals with matched hospitals never bought by such firms, before and after purchase.
+  x182 | outcome: Low-risk caesarean rate | good direction: down
+  x183 | outcome: Severe maternal morbidity | good direction: down
+  x184 | outcome: Share of the local market's publicly insured deliveries handled by the hospital | good direction: up
+  x185 | outcome: Length of stay for delivery | good direction: down
+
+SETTING: Providers are public hospitals paid by the public medical insurance fund. Cities in one province moved, at different times, from a fee for each service to points per admission by diagnosis group, within a yearly regional budget; the value of a point is fixed after the year ends. Hospitals keep the difference between payment and cost. Researchers measure admissions, stay and spending from county health statistics and compare counties in cities that had changed payment with counties that had not yet done so.
+  x186 | outcome: Average expenditure per hospitalisation | good direction: down
+  x187 | outcome: Conversion of outpatient visits to admissions | good direction: down
+  x188 | outcome: Average length of stay | good direction: down
+  x189 | outcome: Public hospital hospitalisation rate in the population | good direction: down
+
+SETTING: Providers are privately managed schools that receive a public payment for each enrolled pupil, and municipal schools run by public authorities. Private operators' income depends on how many pupils enrol. When a school has more applicants than places, a central admission system breaks ties at random. Achievement is measured in standardised tests in later grades. Pupils offered a place at a privately managed school are compared with applicants who had the same chance of an offer and were placed elsewhere.
+  x190 | outcome: Test achievement in 4th grade | good direction: up
+  x191 | outcome: Test achievement in 10th and 12th grade | good direction: up
+
+SETTING: Hospitals perform hip and knee replacements under yearly budget contracts with health insurers. One insurer offered a voluntary contract that sets a spending target for the operation and related hospital care, including complications, for a year; the hospital shares savings below the target and losses above it, and may treat more patients outside its budget if quality targets are met. The insurer measures spending and complications from claims. Participating hospitals are compared with non-participating hospitals before and after.
+  x192 | outcome: Complications after the operation | good direction: down
+  x193 | outcome: Insurer spending per operation episode | good direction: down
+  x194 | outcome: Number of care activities per episode | good direction: down
+  x195 | outcome: Number of operations performed | good direction: down
+
+SETTING: A specialised children's hospital provides inpatient care. Public health insurance pays for insured children; other families pay themselves. Payment for insured children moved to a case-based system: each diagnosis group carries points based on past costs, and the value of a point is set by dividing the yearly insurance budget by all points. Hospital records supply spending and care outcomes. Insured children are compared with uninsured children, who stayed on payment for each service, before and after the change.
+  x196 | outcome: Length of stay | good direction: down
+  x197 | outcome: Out-of-pocket inpatient expenditure | good direction: down
+  x198 | outcome: Readmission to the same hospital within 7 days | good direction: down
+  x199 | outcome: Total inpatient expenditure per stay | good direction: down
+  x200 | outcome: Recovery rate at discharge | good direction: up
+
+SETTING: A national programme paid mothers in cash for giving birth in a health facility and paid village health workers a fee for each facility birth they arranged, after registering the woman, accompanying her to check-ups and escorting her to the facility. The government paid and local health offices recorded births. The sex and survival of children come from a national household survey and were not part of payment. States with full eligibility are compared with states with limited eligibility, before and after.
+  x201 | outcome: Likelihood that a birth is a girl | good direction: up
+  x202 | outcome: Under-5 mortality of girls of higher birth order | good direction: down
+
+SETTING: Low-income older and disabled people can hold two public insurance covers at once. New private plans were launched in some counties to manage both covers together. Each plan receives one pooled, risk-adjusted amount per member per month and may enrol people holding both covers; a member who loses the second cover leaves the plan. Public enrolment records supply the outcomes. Residents of poor areas in counties with the plans are compared with residents of similar areas without them, before and after launch.
+  x203 | outcome: Continuous 12-month enrolment in the low-income public cover | good direction: up
+  x204 | outcome: Monthly enrolment in the low-income public cover | good direction: up
+
+SETTING: Providers are formal private firms in many sectors, paid by their customers. A national competition authority gained stronger powers to make municipalities remove unlawful local rules on licences, technical requirements and fees that restricted opening a business. After removal, incumbent firms face possible entry by rivals in their local market. Productivity and markups are computed by researchers from firm survey accounts. Firms in municipalities and sectors where rules were removed are compared with firms in the same sector where rules were unchanged.
+  x205 | outcome: Firm total factor productivity (revenue based) | good direction: up
+  x206 | outcome: Firm price markup over marginal cost | good direction: down
+
+SETTING: Providers are public and accredited private hospitals paid by regional health services a fixed tariff per admission by diagnosis group. A national decree lowered the maximum tariff, so regions whose tariff for a type of delivery was above the new ceiling had to cut it, while regions already below kept theirs. Quality indicators are calculated by a national agency and published by hospital; payment does not depend on them. Hospitals facing a tariff cut are compared with hospitals without one.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x207 | outcome: Readmission after a vaginal delivery | good direction: down
+  x208 | outcome: Readmission after a caesarean delivery | good direction: down
+  x209 | outcome: Vaginal deliveries among women with a previous caesarean | good direction: up
+
+SETTING: Providers are hospitals doing hip and knee replacements. In randomly chosen areas, the national public insurer set one target price for the operation and the care that follows; hospitals under the target with an adequate quality score receive a reconciliation payment. The arrangement applies to patients in the public scheme and leaves payment for privately insured patients unchanged. Researchers measure stay and discharge destination from state discharge records and compare hospitals in chosen and other areas, before and after, by patient insurance group.
+  x210 | outcome: Hospital length of stay, patients covered by the bundle | good direction: down
+  x211 | outcome: Discharge to home, privately managed older patients outside the bundle | good direction: up
+  x212 | outcome: Discharge to home, patients with other insurance outside the bundle | good direction: up
+  x213 | outcome: Hospital length of stay, patients with other insurance outside the bundle | good direction: down
+  x214 | outcome: Discharge to home, patients covered by the bundle | good direction: up
+
+SETTING: Providers are hospitals in one region, paid by the public medical insurance fund. Payment moved to points per admission by diagnosis and treatment within a yearly regional budget, with the value of a point fixed at year end; hospitals keep a surplus or absorb a loss on each case. The insurer screens data for low-need or split admissions and deducts points for them. Researchers use hospital records and compare the region with hospitals elsewhere in the province, before and after.
+  x215 | outcome: Actual available bed days | good direction: down
+  x216 | outcome: Hospital inpatient volume | good direction: down
+  x217 | outcome: Outpatient volume | good direction: down
+
+SETTING: Providers are large tertiary hospitals in one city, paid by the public medical insurance fund. In pilot hospitals chosen by government, payment moved from a fee for each service to a preset amount per admission by diagnosis group, within a yearly city budget that lowers the price when volume rises. Some critically ill or new-technology cases stay on fee-for-service. Researchers measure care and outcomes from insurance claims and compare pilot hospitals with other tertiary hospitals, before and after.
+  x218 | outcome: Share of operations done laparoscopically | good direction: up
+  x219 | outcome: Waiting time for surgery | good direction: down
+  x220 | outcome: 30-day all-cause mortality | good direction: down
+  x221 | outcome: 30-day readmission | good direction: down
+  x222 | outcome: Use of low-value drugs | good direction: down
+
+SETTING: General hospitals, mostly for-profit, sold their land and buildings to investment trusts and rented them back under long leases in which the hospital also pays taxes, insurance and upkeep. The trusts must pass most income to shareholders. Hospitals continue to be paid by insurers for treatment. Researchers measure finances from cost reports filed with the public insurer, and deaths, readmissions and patient ratings from its claims and surveys. Hospitals sold are compared with matched hospitals not sold.
+  x223 | outcome: Patient satisfaction rating | good direction: up
+  x224 | outcome: Risk-adjusted 30-day mortality (heart attack, heart failure, pneumonia) | good direction: down
+  x225 | outcome: Hospital closure or bankruptcy | good direction: down
+  x226 | outcome: 30-day readmission rate (heart attack, heart failure, pneumonia) | good direction: down
+  x227 | outcome: Total fixed assets of the hospital | good direction: up
+
+SETTING: Public hospitals treat inpatients insured by a city's employee health insurance fund. For pilot hospitals the fund replaced payment per item of service with a payment per case, using over fourteen thousand groups defined by diagnosis and procedure; an annual spending cap per hospital applied before and after. Researchers calculate outcomes from hospital discharge records. Pilot hospitals are compared with other hospitals in the city that kept payment per item, before and after the change.
+  x228 | outcome: In-hospital mortality | good direction: down
+  x229 | outcome: Readmission for any cause within 30 days | good direction: down
+  x230 | outcome: Surgical complications or adverse events | good direction: down
+  x231 | outcome: Mortality of surgical patients | good direction: down
+
+SETTING: Providers are listed pharmaceutical manufacturers selling to public hospitals, with drugs paid for by the public insurance fund and patients. Purchasing moved to national sealed-bid auctions in which the quantity to be bought is announced in advance and the lowest bidder wins the contract volume. Earlier auctions set prices without a guaranteed quantity. Markups and sales are computed by researchers from company accounts. Drug manufacturers are compared with listed manufacturers in other industries, before and after the purchasing change.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x232 | outcome: Drug manufacturer markup over marginal cost | good direction: down
+  x233 | outcome: Drug manufacturer sales | good direction: up
+
+SETTING: Cancer doctors' practices prescribe costly tablets that patients usually collect from outside pharmacies. Some practices opened their own pharmacy, so that the practice earns the margin between the price paid by the insurance plan and the purchase cost of each prescription it dispenses. Plans negotiate prices with pharmacies. Researchers measure prices, prescriptions and refills from public-programme claims for older people. Practices that opened a pharmacy are compared with practices that did not, before and after opening.
+  x234 | outcome: Medication adherence in the year after starting | good direction: up
+  x235 | outcome: Share of patients starting a new costly cancer tablet | good direction: up
+  x236 | outcome: Drug spending per treated patient | good direction: down
+  x237 | outcome: Speed of first prescription fill after the consultation | good direction: up
+  x238 | outcome: Price per prescription paid by insurance plans | good direction: down
+
+SETTING: Providers are public hospitals funded by a state government. Funding for some hospitals changed to an activity basis, where revenue follows the number and type of patients treated at a set price per case, in place of a budget unrelated to current activity. A hospital treating more cases at lower cost improves its financial position. Researchers calculate technical efficiency, the amount of output for given inputs, from hospital administrative data and compare hospitals exposed to the change with others, before and after.
+  x239 | outcome: Technical efficiency of hospitals | good direction: up
+
+SETTING: Eight hospitals in one city treat inpatients with selected conditions using traditional medicine. The public medical insurance fund pays them. For designated conditions, payment moved from a standard case-based amount to a pathway that links reimbursement to patient outcomes and care quality. Hospital and insurance records, plus questionnaires completed at discharge, supply the outcome data. Admissions settled under the outcome-linked pathway are compared with similar admissions settled under standard case-based payment, before and after the change.
+  x240 | outcome: Health-related quality of life score | good direction: up
+  x241 | outcome: In-hospital complications | good direction: down
+  x242 | outcome: Total hospital expenditure per admission | good direction: down
+  x243 | outcome: Readmission within 30 days | good direction: down
+  x244 | outcome: Composite patient-centred value index | good direction: up
+
+SETTING: Physician practices had been bought by private equity firms, which aim to resell within several years. Practices earn fees from insurers and patients; on resale the investor takes its return and the practice passes to a new owner, often another investment firm or a larger company. National billing files show where each physician works. Physicians in practices that were resold are compared with physicians of the same specialty, region and practice size in practices not resold, before and after the sale.
+  x245 | outcome: Physician stays in the same practice two years later | good direction: up
+  x246 | outcome: Physician moves to a large practice | good direction: down
+  x247 | outcome: Physician retirement | good direction: down
+
+SETTING: Public hospitals treat insured inpatients and are paid by the city's public health insurance fund. In one city the fund replaced payment per item of service with a fixed payment per case set by diagnosis group; the hospital keeps the difference between payment and its cost. Outcomes come from hospital inpatient records and annual reports held in a national case system. Public hospitals in this city are compared with those in a neighbouring city that kept itemised payment, before and after.
+  x248 | outcome: Antibiotic use rate among inpatients | good direction: down
+  x249 | outcome: 31-day readmission rate | good direction: down
+  x250 | outcome: In-hospital mortality rate | good direction: down
+  x251 | outcome: Share of stays following a clinical pathway | good direction: up
+  x252 | outcome: Total expense per hospital stay | good direction: down
+
+SETTING: Private health plans cover older people and receive a monthly amount per member from a public insurer. A national law restructured these payments, changing the benchmark amounts and adding bonuses tied to quality ratings. The outcome comes from official state-level statistics on output and labour. States with a larger share of older people in private plans before the law are compared with states with a smaller share, before and after the law.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x253 | outcome: State-level labour productivity | good direction: up
+
+SETTING: Private ambulance companies take kidney patients to and from regular dialysis sessions and are paid by a public insurer for each ride. Rides are payable for patients who meet a medical need rule. In some states the insurer began to require approval before it would pay for repeated rides. Insurance claims supply spending and patient health. States and periods with the approval rule are compared with those without it, as the rule was rolled out at different times.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x254 | outcome: Patient health | good direction: up
+  x255 | outcome: Insurer spending on ambulance rides | good direction: down
+
+SETTING: Companies in many industries sell goods and services to customers. Some are owned by private equity firms, which seek a return on resale; the others have different owners. Annual company accounts and the official insolvency register supply the outcomes. Companies already owned by private equity when a pandemic began are compared with companies of similar size, debt, profitability and industry under other ownership, before and during the pandemic.
+  x256 | outcome: Entry into financial distress among vulnerable companies | good direction: down
+  x257 | outcome: Company sales | good direction: up
+  x258 | outcome: Company earnings | good direction: up
+  x259 | outcome: Number of employees | good direction: up
+
+SETTING: Hospitals in one province perform hip replacements. For patients insured in the same city, public insurance moved city by city from a fee for each service to a fixed amount per case, so hospitals keep or bear the difference from their cost. For patients insured in another city, the fee for each service remained. Hospital discharge records supply the costs. Costs in cities that had made the change are compared with costs before it and in cities yet to change, for both patient groups.
+  x260 | outcome: Total hospital cost, patients still under fee for each service | good direction: down
+  x261 | outcome: Treatment charges, patients still under fee for each service | good direction: down
+  x262 | outcome: Total hospital cost, patients covered by case payment | good direction: down
+  x263 | outcome: Implant and consumable costs, patients covered by case payment | good direction: down
+
+SETTING: Providers are physician organisations treating older patients under a national public insurer. The insurer introduced a new fee, paid for each patient who receives a set bundle of follow-up services within thirty days of leaving hospital, including a visit and coordination by phone. The fee depends on delivering the services and is not tied to patient outcomes. Researchers measure outcomes from insurer claims. Organisations that billed the fee often are compared with organisations that rarely billed it, before and after introduction.
+  x264 | outcome: 30-day hospital readmission | good direction: down
+  x265 | outcome: Post-discharge mortality | good direction: down
+  x266 | outcome: 90-day hospital readmission | good direction: down
+
+SETTING: Specialist physicians in hospitals are paid by a public insurer. Under the earlier system they received a fee for every service. A reform let hospital departments vote to move to a mixed scheme: a fixed amount for each half-day of hospital work plus a reduced fee per service. Payment does not depend on patient results. Hospital and death records supply the outcomes. Patients treated in departments that switched are compared with patients in departments that stayed on full fees, before and after.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x267 | outcome: Death in hospital | good direction: down
+  x268 | outcome: Death within one year after discharge | good direction: down
+  x269 | outcome: Readmission within 30 days with the same diagnosis | good direction: down
+
+SETTING: Specialty mental health and addiction treatment facilities are paid by a public insurer for each service. Some were bought by private equity firms and others by other for-profit companies, often hospital or health system operators. National insurance claims supply spending, patient numbers and care measures. Facilities bought by each type of buyer are compared with matched facilities that were never bought, before and after the purchase.
+  x270 | outcome: Follow-up care, treatment continuity and medication adherence, other for-profit buyer | good direction: up
+  x271 | outcome: Number of patients served, other for-profit buyer | good direction: up
+  x272 | outcome: Follow-up care, treatment continuity and medication adherence, private equity buyer | good direction: up
+  x273 | outcome: Spending per patient, private equity buyer | good direction: down
+  x274 | outcome: Spending per patient, other for-profit buyer | good direction: down
+
+SETTING: Providers are nursing homes whose long-stay residents can join a private health plan designed for people living in institutions. The national public insurer pays the plan a fixed amount per member, and the plan covers members' hospital and medical care, so it gains when spending stays below that amount. Researchers measure outcomes from insurer claims and routine resident assessments. Homes where at least a third of eligible long-stay residents joined are compared with homes with no members, before and after.
+  x275 | outcome: Need for help with daily living activities | good direction: down
+  x276 | outcome: Falls | good direction: down
+  x277 | outcome: Pressure ulcers | good direction: down
+  x278 | outcome: Hospitalisation rate of residents | good direction: down
+  x279 | outcome: Antipsychotic use | good direction: down
+
+SETTING: Providers are public hospitals and clinics joined in county medical alliances and paid by the public medical insurance fund. Each alliance receives a yearly lump-sum budget and keeps any surplus while sharing deficits; within it, admissions are paid at preset prices per diagnosis group, so hospitals keep savings and bear overspending. Use of beds, admissions and spending per visit are measured by researchers from institutional records. Counties that adopted the arrangement earlier are compared with counties that adopted it later.
+  x280 | outcome: Average expenditure per outpatient or emergency visit | good direction: down
+  x281 | outcome: Average expenditure per inpatient admission | good direction: down
+  x282 | outcome: Ratio of inpatient admissions to outpatient visits | good direction: down
+  x283 | outcome: Average length of stay | good direction: down
+  x284 | outcome: Bed occupancy rate | good direction: up
+
+SETTING: County public hospitals earn income from insurers, patients and, before the change, a 15% margin on medicines they sold. In pilot counties the government ended the medicine margin, offered subsidies, and changed hospital governance and managers' pay. Researchers calculated efficiency scores from hospital inputs (beds, staff) and outputs (visits, stays); the scores were not used for payment. Hospitals in pilot counties are compared with hospitals in matched non-pilot counties, before and after the pilot began.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x285 | outcome: Average length of hospital stay | good direction: down
+  x286 | outcome: Overall technical efficiency score of the hospital | good direction: up
+  x287 | outcome: Scale efficiency score of the hospital | good direction: up
+  x288 | outcome: Pure technical efficiency score of the hospital | good direction: up
+
+SETTING: Hospitals in one city treat outpatients with diabetes and are paid by the public medical insurance fund. Under a pilot, a hospital receives a fixed yearly amount for each enrolled patient, keeps any money left over and bears any overspend. Patients chose whether to enrol. Other patients stayed on payment for each service. Diagnoses recorded in the hospital information system supply the outcomes. Enrolled patients are compared with matched patients on payment for each service, before and after the pilot began.
+  x289 | outcome: Occurrence of diabetic nephropathy | good direction: down
+  x290 | outcome: Occurrence of diabetic foot | good direction: down
+  x291 | outcome: Occurrence of cardiovascular disease | good direction: down
+  x292 | outcome: Occurrence of peripheral neuropathy | good direction: down
+  x293 | outcome: Occurrence of retinopathy | good direction: down
+
+SETTING: Providers are self-employed general practitioners paid by public regions through a yearly amount per listed patient plus a fee for each service. An extra yearly amount per patient was added for practices whose patients have above-average complexity, and a further amount for practices in areas short of doctors. The extra money depends on the patient list and is not tied to activity or outcomes. Researchers use national registers and compare paid practices with practices that qualified after the fixed budget ran out.
+  x294 | outcome: Specialist care cost per patient | good direction: down
+  x295 | outcome: Patients per doctor, practices with the complexity payment alone | good direction: up
+  x296 | outcome: Contacts per patient, practices with both extra payments | good direction: up
+  x297 | outcome: Patients per doctor, practices with both extra payments | good direction: up
+
+SETTING: Providers are primary, secondary and tertiary hospitals in one city, paid by the public medical insurance fund. Payment moved to points per admission based on diagnosis and treatment, multiplied by a coefficient for hospital level, within a yearly regional budget; the money value of a point is settled at year end. Hospitals bear costs above the payment. Discharges and spending are taken from official yearly statistics by researchers. The city is compared with a weighted combination of other cities in the province.
+  x298 | outcome: Hospital discharge rate in the region | good direction: down
+  x299 | outcome: Total regional inpatient expenditure | good direction: down
+
+SETTING: Health plans insure the whole population and organise its care. The state pays each plan a yearly amount per member under a national formula. A reform changed the formula so that plans receive more for members who live in peripheral districts. Health is measured by residents' own answers in a yearly national survey. Peripheral districts are compared with central districts before and after the formula change.
+  x300 | outcome: Gap in self-rated health between peripheral and central districts | good direction: down
+
+SETTING: Physicians treat older people covered by a public insurer, which pays a fee per service. Under a new payment law, participating physicians have their fees adjusted up or down according to scores on quality, cost, technology use and improvement activities, or they join alternative payment models. The insurer computes the scores. Charges, payments and patient numbers come from the insurer's public files. Participating physicians are compared with non-participating physicians before and after the law took effect.
+  x301 | outcome: Ratio of charges to payments | good direction: down
+  x302 | outcome: Total submitted charges per physician per year | good direction: down
+  x303 | outcome: Total payer payments per physician per year | good direction: down
+  x304 | outcome: Average payer payment per patient | good direction: down
+  x305 | outcome: Number of insured patients treated per physician | good direction: up
+
+SETTING: Doctors and hospitals outside an insurer's network could bill privately insured patients for the gap between their charge and the insurer's payment. A national law banned such bills for emergency care and for certain care at in-network hospitals, leaving provider and insurer to settle the price. Spending is reported by households in a national survey. Privately insured adults in states newly covered by the ban are compared with those in states that already had comprehensive bans.
+  (CODE FOR THE REVERSE CHANGE: the incentive made stronger)
+  x306 | outcome: Share of adults with medical spending above 10% of family income | good direction: down
+  x307 | outcome: Out-of-pocket spending by insured adults | good direction: down
+  x308 | outcome: Insurance premium spending | good direction: down
+
+SETTING: Private clinics sell magnetic resonance scans and set their own prices. Patients pay most of the price and national health insurance refunds a small part. Two free websites were launched some years apart: the first showed average prices by municipality, the second showed prices for each clinic. Insurance reimbursement records supply the prices. Scan types shown on a website are compared with procedures not shown, before and after each launch.
+  x309 | outcome: Price after the municipality-level website | good direction: down
+  x310 | outcome: Clinic price after the clinic-level website | good direction: down
+  x311 | outcome: Average market price after the clinic-level website | good direction: down
+
+SETTING: Gastroenterology practices perform colonoscopies for people with employer or other commercial insurance, which pays a negotiated price per procedure. Some practices were bought by private equity firms, which share in practice profit and usually plan to resell. Prices, volume and care measures are calculated by researchers from insurance claims and are not used for payment. Physicians at acquired practices are compared with physicians at independent practices, before and after acquisition.
+  x312 | outcome: Polyp removal rate during colonoscopy | good direction: up
+  x313 | outcome: Colonoscopy spending per physician | good direction: down
+  x314 | outcome: Price per colonoscopy paid by insurers and patients | good direction: down
+  x315 | outcome: Incomplete colonoscopy rate | good direction: down
+  x316 | outcome: Any adverse event after colonoscopy | good direction: down
+
+SETTING: The provider is one large tertiary teaching hospital paid by the city's public medical insurance fund. Payment moved from a fee for each service to a weight per admission that rises with the recorded complexity of the diagnosis and treatment, within a yearly regional budget. The weight is derived from codes entered by the hospital. Patients covered by the city insurance are compared with patients of the same hospital insured elsewhere and outside the new payment, month by month before and after.
+  x317 | outcome: Recorded case complexity weight per admission | good direction: up
+
+SETTING: Providers are public, private non-profit and private for-profit hospitals that treat inpatients and draw revenue from insurers and patients according to the number they attract. The treatment is a higher level of local competition, measured by how evenly patients are spread across hospitals, overall and among hospitals of the same or different ownership type. Researchers measure stay, readmission and death from individual inpatient records. Patients in areas with more and less instrumented competition are compared, with adjustment for patient characteristics.
+  x318 | outcome: Length of stay, overall hospital competition | good direction: down
+  x319 | outcome: Inpatient care quality, competition among private non-profit hospitals | good direction: up
+  x320 | outcome: Readmission, overall hospital competition | good direction: down
+
+SETTING: Rural hospitals perform common general surgery for older people covered by a public insurer, which pays a set amount per admission. Some hospitals were bought by private equity firms, which share in hospital profit and usually plan to resell. Researchers calculate patient outcomes from insurance records of four types of operation. Each acquired hospital is matched with up to ten similar rural hospitals not acquired, and the two groups are compared before and after purchase.
+  x321 | outcome: Serious complications after surgery | good direction: down
+  x322 | outcome: 30-day mortality after surgery | good direction: down
+  x323 | outcome: Complications after surgery | good direction: down

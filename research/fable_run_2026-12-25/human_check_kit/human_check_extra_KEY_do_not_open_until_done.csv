@@ -1,0 +1,10 @@
+item,bid,sample,study,first_model_both_yes,second_model_both_yes,study_found_harm
+E1,x130,holdout,Zhang-2024-homehealthCHOW,1,0,0
+E2,x003,holdout,LarssonTaghizadeh-2024-schoolturnout,1,0,0
+E3,x245,holdout,Berquist-2025-PEexit,1,0,1
+E4,y073,confirm,Maqsood-2025-ceopayfraud,1,0,1
+E5,x190,holdout,Bennett-2025-voucherschools,1,0,0
+E6,x270,holdout,Thornburg-2026-behavioralacq,1,0,0
+E7,x191,holdout,Bennett-2025-voucherschools,1,0,0
+E8,x246,holdout,Berquist-2025-PEexit,1,0,1
+E9,x076,holdout,She-2024-crosssubsidy,1,0,1

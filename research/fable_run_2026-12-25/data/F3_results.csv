@@ -1,0 +1,234 @@
+part,source,group,measure,year,value,unit,note
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Average post-tax national income,1980,43015.7,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Medicare plus Medicaid,1980,1068.1,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Average post-tax national income minus Medicare and Medicaid,1980,41947.6,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,All adults,Average post-tax disposable cash income,1980,31340.1,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Average post-tax national income,2019,72866.2,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Medicare plus Medicaid,2019,5581.6,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Average post-tax national income minus Medicare and Medicaid,2019,67284.6,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,All adults,Average post-tax disposable cash income,2019,54468.6,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: post-tax national income",1980-2019,69.4,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: post-tax national income",1980-2019,1.36,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: post-tax national income minus Medicare and Medicaid",1980-2019,60.4,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1980-2019,1.22,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: post-tax disposable cash income",1980-2019,73.8,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: post-tax disposable cash income",1980-2019,1.43,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: Medicare plus Medicaid",1980-2019,422.6,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: Medicare plus Medicaid",1980-2019,4.33,percent per year,Compound
+A,Computed from PSZ TC3b,All adults,Dollar increase: post-tax national income,1980-2019,29850.5,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,All adults,Dollar increase: Medicare plus Medicaid,1980-2019,4513.5,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,All adults,Share of dollar increase that is Medicare plus Medicaid,1980-2019,15.1,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Average post-tax national income,1980,22021.2,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Medicare plus Medicaid,1980,1126.9,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Average post-tax national income minus Medicare and Medicaid,1980,20894.2,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Bottom 50%,Average post-tax disposable cash income,1980,15943.8,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Average post-tax national income,2019,27917.2,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Medicare plus Medicaid,2019,3217.9,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Average post-tax national income minus Medicare and Medicaid,2019,24699.3,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Bottom 50%,Average post-tax disposable cash income,2019,19953.0,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: post-tax national income",1980-2019,26.8,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: post-tax national income",1980-2019,0.61,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: post-tax national income minus Medicare and Medicaid",1980-2019,18.2,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1980-2019,0.43,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: post-tax disposable cash income",1980-2019,25.1,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: post-tax disposable cash income",1980-2019,0.58,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: Medicare plus Medicaid",1980-2019,185.5,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: Medicare plus Medicaid",1980-2019,2.73,percent per year,Compound
+A,Computed from PSZ TC3b,Bottom 50%,Dollar increase: post-tax national income,1980-2019,5896.0,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Bottom 50%,Dollar increase: Medicare plus Medicaid,1980-2019,2091.0,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Bottom 50%,Share of dollar increase that is Medicare plus Medicaid,1980-2019,35.5,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Average post-tax national income,1980,48554.8,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Medicare plus Medicaid,1980,973.4,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Average post-tax national income minus Medicare and Medicaid,1980,47581.4,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Middle 40%,Average post-tax disposable cash income,1980,35606.9,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Average post-tax national income,2019,76244.8,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Medicare plus Medicaid,2019,8155.7,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Average post-tax national income minus Medicare and Medicaid,2019,68089.0,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Middle 40%,Average post-tax disposable cash income,2019,56513.2,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: post-tax national income",1980-2019,57.0,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: post-tax national income",1980-2019,1.16,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: post-tax national income minus Medicare and Medicaid",1980-2019,43.1,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1980-2019,0.92,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: post-tax disposable cash income",1980-2019,58.7,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: post-tax disposable cash income",1980-2019,1.19,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: Medicare plus Medicaid",1980-2019,737.8,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: Medicare plus Medicaid",1980-2019,5.6,percent per year,Compound
+A,Computed from PSZ TC3b,Middle 40%,Dollar increase: post-tax national income,1980-2019,27689.9,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Middle 40%,Dollar increase: Medicare plus Medicaid,1980-2019,7182.3,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Middle 40%,Share of dollar increase that is Medicare plus Medicaid,1980-2019,25.9,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Average post-tax national income,1980,125831.6,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Medicare plus Medicaid,1980,1152.6,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Average post-tax national income minus Medicare and Medicaid,1980,124679.0,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Top 10%,Average post-tax disposable cash income,1980,91254.0,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Average post-tax national income,2019,284097.2,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Medicare plus Medicaid,2019,7103.5,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Average post-tax national income minus Medicare and Medicaid,2019,276993.7,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Top 10%,Average post-tax disposable cash income,2019,218868.4,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: post-tax national income",1980-2019,125.8,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: post-tax national income",1980-2019,2.11,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: post-tax national income minus Medicare and Medicaid",1980-2019,122.2,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1980-2019,2.07,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: post-tax disposable cash income",1980-2019,139.8,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: post-tax disposable cash income",1980-2019,2.27,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: Medicare plus Medicaid",1980-2019,516.3,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: Medicare plus Medicaid",1980-2019,4.77,percent per year,Compound
+A,Computed from PSZ TC3b,Top 10%,Dollar increase: post-tax national income,1980-2019,158265.7,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Top 10%,Dollar increase: Medicare plus Medicaid,1980-2019,5950.9,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Top 10%,Share of dollar increase that is Medicare plus Medicaid,1980-2019,3.8,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Average post-tax national income,1979,44306.6,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Medicare plus Medicaid,1979,1008.7,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,All adults,Average post-tax national income minus Medicare and Medicaid,1979,43297.9,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,All adults,Average post-tax disposable cash income,1979,32066.6,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: post-tax national income",1979-2019,64.5,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: post-tax national income",1979-2019,1.25,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: post-tax national income minus Medicare and Medicaid",1979-2019,55.4,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1979-2019,1.11,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: post-tax disposable cash income",1979-2019,69.9,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: post-tax disposable cash income",1979-2019,1.33,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, total: Medicare plus Medicaid",1979-2019,453.4,percent,
+A,"Computed from PSZ TC3b, TC3e",All adults,"Real growth, annual: Medicare plus Medicaid",1979-2019,4.37,percent per year,Compound
+A,Computed from PSZ TC3b,All adults,Dollar increase: post-tax national income,1979-2019,28559.7,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,All adults,Dollar increase: Medicare plus Medicaid,1979-2019,4572.9,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,All adults,Share of dollar increase that is Medicare plus Medicaid,1979-2019,16.0,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Average post-tax national income,1979,22624.2,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Medicare plus Medicaid,1979,1092.5,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Bottom 50%,Average post-tax national income minus Medicare and Medicaid,1979,21531.7,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Bottom 50%,Average post-tax disposable cash income,1979,16328.2,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: post-tax national income",1979-2019,23.4,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: post-tax national income",1979-2019,0.53,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: post-tax national income minus Medicare and Medicaid",1979-2019,14.7,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1979-2019,0.34,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: post-tax disposable cash income",1979-2019,22.2,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: post-tax disposable cash income",1979-2019,0.5,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, total: Medicare plus Medicaid",1979-2019,194.5,percent,
+A,"Computed from PSZ TC3b, TC3e",Bottom 50%,"Real growth, annual: Medicare plus Medicaid",1979-2019,2.74,percent per year,Compound
+A,Computed from PSZ TC3b,Bottom 50%,Dollar increase: post-tax national income,1979-2019,5293.0,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Bottom 50%,Dollar increase: Medicare plus Medicaid,1979-2019,2125.4,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Bottom 50%,Share of dollar increase that is Medicare plus Medicaid,1979-2019,40.2,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Average post-tax national income,1979,49412.9,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Medicare plus Medicaid,1979,899.2,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Middle 40%,Average post-tax national income minus Medicare and Medicaid,1979,48513.7,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Middle 40%,Average post-tax disposable cash income,1979,35916.3,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: post-tax national income",1979-2019,54.3,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: post-tax national income",1979-2019,1.09,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: post-tax national income minus Medicare and Medicaid",1979-2019,40.4,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1979-2019,0.85,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: post-tax disposable cash income",1979-2019,57.3,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: post-tax disposable cash income",1979-2019,1.14,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, total: Medicare plus Medicaid",1979-2019,807.0,percent,
+A,"Computed from PSZ TC3b, TC3e",Middle 40%,"Real growth, annual: Medicare plus Medicaid",1979-2019,5.67,percent per year,Compound
+A,Computed from PSZ TC3b,Middle 40%,Dollar increase: post-tax national income,1979-2019,26831.8,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Middle 40%,Dollar increase: Medicare plus Medicaid,1979-2019,7256.5,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Middle 40%,Share of dollar increase that is Medicare plus Medicaid,1979-2019,27.0,percent,
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Average post-tax national income,1979,132292.9,2018 US$ per adult (national income deflator),Includes health and other in-kind transfers and allocated collective spending; equals sheet TC3
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Medicare plus Medicaid,1979,1027.3,2018 US$ per adult (national income deflator),Valued at cost; the two programmes are not separated by group
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3b,Top 10%,Average post-tax national income minus Medicare and Medicaid,1979,131265.5,2018 US$ per adult (national income deflator),Computed; no re-ranking of adults
+A,PSZ 2022 Appendix Tables II (Distrib) sheet TC3e,Top 10%,Average post-tax disposable cash income,1979,95359.7,2018 US$ per adult (national income deflator),Excludes in-kind transfers and collective spending
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: post-tax national income",1979-2019,114.7,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: post-tax national income",1979-2019,1.93,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: post-tax national income minus Medicare and Medicaid",1979-2019,111.0,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: post-tax national income minus Medicare and Medicaid",1979-2019,1.88,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: post-tax disposable cash income",1979-2019,129.5,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: post-tax disposable cash income",1979-2019,2.1,percent per year,Compound
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, total: Medicare plus Medicaid",1979-2019,591.4,percent,
+A,"Computed from PSZ TC3b, TC3e",Top 10%,"Real growth, annual: Medicare plus Medicaid",1979-2019,4.95,percent per year,Compound
+A,Computed from PSZ TC3b,Top 10%,Dollar increase: post-tax national income,1979-2019,151804.3,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Top 10%,Dollar increase: Medicare plus Medicaid,1979-2019,6076.2,2018 US$ per adult (national income deflator),
+A,Computed from PSZ TC3b,Top 10%,Share of dollar increase that is Medicare plus Medicaid,1979-2019,4.0,percent,
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet TSA11,US total,Medicare,1980,36.201,billion current US$,Aggregate only
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet TSA11,US total,Medicaid,1980,23.855,billion current US$,Aggregate only
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet TSA11,US total,Other in-kind social transfers,1980,16.486,billion current US$,Aggregate only
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet TSA11,US total,Medicare,2019,785.703,billion current US$,Aggregate only
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet TSA11,US total,Medicaid,2019,614.03,billion current US$,Aggregate only
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet TSA11,US total,Other in-kind social transfers,2019,121.47,billion current US$,Aggregate only
+A,PSZ 2022 Appendix Tables I (Aggreg) sheet DataIncome,US total,Other medical assistance (general assistance and state child health programs),2019,12.618,billion current US$,Kept outside the Medicaid line; CHIP is therefore probably not in the Medicare plus Medicaid amounts
+A,CBO Distribution of Household Income workbook,Lowest quintile,Income after transfers and taxes,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Income after transfers and taxes,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Medicare,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Medicare,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Medicaid plus CHIP,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Medicaid plus CHIP,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Real growth with health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Real growth without health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Lowest quintile,Share of dollar increase that is government-paid health care,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Income after transfers and taxes,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Income after transfers and taxes,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Medicare,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Medicare,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Medicaid plus CHIP,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Medicaid plus CHIP,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Real growth with health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Real growth without health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Second quintile,Share of dollar increase that is government-paid health care,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Income after transfers and taxes,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Income after transfers and taxes,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Medicare,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Medicare,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Medicaid plus CHIP,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Medicaid plus CHIP,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Real growth with health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Real growth without health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Middle quintile,Share of dollar increase that is government-paid health care,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Income after transfers and taxes,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Income after transfers and taxes,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Medicare,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Medicare,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Medicaid plus CHIP,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Medicaid plus CHIP,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Real growth with health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Real growth without health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,Highest quintile,Share of dollar increase that is government-paid health care,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Income after transfers and taxes,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Income after transfers and taxes,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Medicare,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Medicare,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Medicaid plus CHIP,1979,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Medicaid plus CHIP,2019,not available,constant US$ per household,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Real growth with health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Real growth without health amounts,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+A,CBO Distribution of Household Income workbook,All households,Share of dollar increase that is government-paid health care,1979-2019,not available,percent,cbo.gov returned HTTP 403 with captcha; source stopped
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Total expenditures,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Health care,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Health insurance,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Education,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Life and other personal insurance,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Budget share: Health care,2019,not available,percent,BLS input not available
+B,BLS and CBO,Average of lowest two quintiles,Budget share including care paid on the household's behalf: Health care,2019,not available,percent,BLS and CBO inputs not available
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Budget share: Education,2019,not available,percent,BLS input not available
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Budget share: Insurance and financial services,2019,not available,percent,BLS input not available
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,Budget share: Sum of the three,2019,not available,percent,BLS input not available
+B,BLS and CBO,Average of lowest two quintiles,Budget share including care paid on the household's behalf: Sum of the three,2019,not available,percent,BLS and CBO inputs not available
+B,BLS Consumer Expenditure Survey,Average of lowest two quintiles,"Child care, legal fees, bank charges, funeral expenses",2019,not available,US$ per consumer unit,"Table not seen, so whether it lists them is unknown"
+B,BLS Consumer Expenditure Survey,Highest quintile,Total expenditures,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Highest quintile,Health care,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Highest quintile,Health insurance,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Highest quintile,Education,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Highest quintile,Life and other personal insurance,2019,not available,US$ per consumer unit,bls.gov returned HTTP 403 Access Denied; source stopped
+B,BLS Consumer Expenditure Survey,Highest quintile,Budget share: Health care,2019,not available,percent,BLS input not available
+B,BLS and CBO,Highest quintile,Budget share including care paid on the household's behalf: Health care,2019,not available,percent,BLS and CBO inputs not available
+B,BLS Consumer Expenditure Survey,Highest quintile,Budget share: Education,2019,not available,percent,BLS input not available
+B,BLS Consumer Expenditure Survey,Highest quintile,Budget share: Insurance and financial services,2019,not available,percent,BLS input not available
+B,BLS Consumer Expenditure Survey,Highest quintile,Budget share: Sum of the three,2019,not available,percent,BLS input not available
+B,BLS and CBO,Highest quintile,Budget share including care paid on the household's behalf: Sum of the three,2019,not available,percent,BLS and CBO inputs not available
+B,BLS Consumer Expenditure Survey,Highest quintile,"Child care, legal fees, bank charges, funeral expenses",2019,not available,US$ per consumer unit,"Table not seen, so whether it lists them is unknown"
+B,BEA NIPA Table 2.5.5 line 1,US total,Total personal consumption expenditures,2019,14437.543,billion current US$,Series DPCERC. 
+B,BEA NIPA Table 2.5.5 line 37,US total,Health,2019,3028.274,billion current US$,Series DHLTRC. Understood to include care paid by third parties such as Medicare and Medicaid (BEA convention; not verified in this download)
+B,BEA NIPA Table 2.5.5 line 37,US total,Share of consumer spending: Health,2019,21.0,percent,Computed
+B,BEA NIPA Table 2.5.5 line 95,US total,Education,2019,300.77,billion current US$,Series DEDURC. 
+B,BEA NIPA Table 2.5.5 line 95,US total,Share of consumer spending: Education,2019,2.1,percent,Computed
+B,BEA NIPA Table 2.5.5 line 105,US total,Financial services and insurance,2019,1134.965,billion current US$,Series DIFSRC. 
+B,BEA NIPA Table 2.5.5 line 105,US total,Share of consumer spending: Financial services and insurance,2019,7.9,percent,Computed
+B,BEA NIPA Table 2.5.5 line 106,US total,of which financial services,2019,712.837,billion current US$,Series DFNLRC. 
+B,BEA NIPA Table 2.5.5 line 106,US total,Share of consumer spending: of which financial services,2019,4.9,percent,Computed
+B,BEA NIPA Table 2.5.5 line 109,US total,of which insurance (net),2019,422.128,billion current US$,Series DINSRC. 
+B,BEA NIPA Table 2.5.5 line 109,US total,Share of consumer spending: of which insurance (net),2019,2.9,percent,Computed
+B,BEA NIPA Table 2.5.5 line 112,US total,of which net health insurance,2019,231.994,billion current US$,Series DHINRC. 
+B,BEA NIPA Table 2.5.5 line 112,US total,Share of consumer spending: of which net health insurance,2019,1.6,percent,Computed
+B,BEA NIPA Table 2.5.5 line 122,US total,Legal services,2019,108.34,billion current US$,Series DGALRC. 
+B,BEA NIPA Table 2.5.5 line 122,US total,Share of consumer spending: Legal services,2019,0.8,percent,Computed
+B,BEA NIPA Table 2.5.5 line 126,US total,Funeral and burial services,2019,26.243,billion current US$,Series DFUNRC. 
+B,BEA NIPA Table 2.5.5 line 126,US total,Share of consumer spending: Funeral and burial services,2019,0.2,percent,Computed
+B,BEA NIPA underlying detail Table 2.4.5U line 316,US total,Child care,2019,45.361,billion current US$,Series DCHCRC. 
+B,BEA NIPA underlying detail Table 2.4.5U line 316,US total,Share of consumer spending: Child care,2019,0.3,percent,Computed
+B,"BEA NIPA Table 2.5.5 lines 37, 95, 105",US total,"Share of consumer spending: health, education, financial services and insurance",2019,30.9,percent,Computed
+B,"BEA NIPA Table 2.5.5 lines 37, 95, 105, 112",US total,Share of consumer spending: health plus net health insurance,2019,22.6,percent,Computed; net health insurance is also inside financial services and insurance

@@ -1,0 +1,52 @@
+ROWS {'confirm': 107, 'holdout': 322} | non-cost {'confirm': 98, 'holdout': 248}
+
+-- 1. Agreement on gain_from_neglect (all rows)
+  confirm  cross-model mean agree 0.893 kappa 0.760 | opus A-B 0.897/0.776 | new A-B 0.888/0.741 | share yes: opus 0.35 new 0.32
+  holdout  cross-model mean agree 0.905 kappa 0.806 | opus A-B 0.938/0.875 | new A-B 0.929/0.850 | share yes: opus 0.45 new 0.39
+  both     cross-model mean agree 0.902 kappa 0.797 | opus A-B 0.928/0.853 | new A-B 0.918/0.826 | share yes: opus 0.43 new 0.37
+
+-- recognition: rows flagged by new coders {'confirm': 14, 'holdout': 11} by opus {'confirm': 14, 'holdout': 20} | studies with any flag {'confirm': 9, 'holdout': 8}
+
+-- 2. PRIMARY: non-cost rows, studies no coder recognised
+== confirm: 34 studies, 78 rows, weighted harm rate 0.32
+  Neglect (new)    0.784 [0.65,0.90] p=0.0005  harm if yes 0.72, if no 0.14
+  Forecast (new)   0.808 [0.68,0.94] p=0.0005  harm if yes 0.94, if no 0.15
+  Neglect (opus)   0.787 [0.68,0.88] p=0.0005  harm if yes 0.64, if no 0.11
+  Forecast (opus)  0.724 [0.59,0.85] p=0.0005  harm if yes 0.70, if no 0.19
+== holdout: 79 studies, 229 rows, weighted harm rate 0.27
+  Neglect (new)    0.673 [0.59,0.75] p=0.0005  harm if yes 0.46, if no 0.16
+  Forecast (new)   0.647 [0.57,0.74] p=0.0005  harm if yes 0.55, if no 0.20
+  Neglect (opus)   0.698 [0.62,0.78] p=0.0005  harm if yes 0.45, if no 0.13
+  Forecast (opus)  0.666 [0.60,0.74] p=0.0005  harm if yes 0.62, if no 0.19
+
+-- sensitivity: row-level exclusion (24 December method plus new flags)
+== confirm: 37 studies, 83 rows, weighted harm rate 0.35
+  Neglect (new)    0.810 [0.69,0.90] p=0.0010  harm if yes 0.77, if no 0.14
+  Forecast (new)   0.837 [0.72,0.94] p=0.0010  harm if yes 0.95, if no 0.15
+== holdout: 81 studies, 232 rows, weighted harm rate 0.26
+  Neglect (new)    0.665 [0.58,0.74] p=0.0010  harm if yes 0.44, if no 0.16
+  Forecast (new)   0.649 [0.57,0.73] p=0.0010  harm if yes 0.55, if no 0.19
+
+-- sensitivity: 24 December frame (opus flags only)
+== confirm: 39 studies, 85 rows, weighted harm rate 0.38
+  Neglect (new)    0.811 [0.69,0.91] p=0.0010  harm if yes 0.79, if no 0.15
+  Forecast (new)   0.841 [0.74,0.93] p=0.0010  harm if yes 0.96, if no 0.16
+  Neglect (opus)   0.775 [0.67,0.87] p=0.0010  harm if yes 0.70, if no 0.16
+  Forecast (opus)  0.751 [0.63,0.86] p=0.0010  harm if yes 0.78, if no 0.21
+== holdout: 81 studies, 234 rows, weighted harm rate 0.27
+  Neglect (new)    0.662 [0.59,0.74] p=0.0010  harm if yes 0.44, if no 0.17
+  Forecast (new)   0.645 [0.57,0.72] p=0.0010  harm if yes 0.55, if no 0.19
+  Neglect (opus)   0.689 [0.61,0.77] p=0.0010  harm if yes 0.44, if no 0.14
+  Forecast (opus)  0.664 [0.59,0.74] p=0.0010  harm if yes 0.62, if no 0.19
+
+-- by source read
+== confirm fulltext: 12 studies, 37 rows, weighted harm rate 0.21
+  Neglect (new)    0.630 [0.37,0.84] p=0.1349  harm if yes 0.37, if no 0.15
+== confirm abstract: 22 studies, 41 rows, weighted harm rate 0.39
+  Neglect (new)    0.845 [0.68,0.96] p=0.0010  harm if yes 0.87, if no 0.14
+== holdout fulltext: 53 studies, 166 rows, weighted harm rate 0.21
+  Neglect (new)    0.667 [0.57,0.77] p=0.0020  harm if yes 0.36, if no 0.12
+== holdout abstract: 26 studies, 63 rows, weighted harm rate 0.39
+  Neglect (new)    0.709 [0.59,0.83] p=0.0010  harm if yes 0.70, if no 0.24
+
+VERDICT: HOLDS | confirm pass True holdout pass True

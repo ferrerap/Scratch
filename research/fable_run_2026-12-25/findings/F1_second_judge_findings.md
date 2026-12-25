@@ -17,7 +17,7 @@ Scores run from 0.50 (chance) to 1.00 (perfect).
 | Harm found where the Fable coders said yes, and where they said no | 72% and 14% | 46% and 16% |
 
 - **Agreement.** A Fable coder and an Opus coder gave the same answer on 90% of 429 outcomes (kappa 0.80). The pass mark was 80%. Two Opus coders agreed with each other on 93%, two Fable coders on 92%.
-- **The Fable coders said yes less often:** 37% of outcomes against 43%. All 13 clear disagreements ran one way: both Opus coders yes, both Fable coders no. Harm was found in 38% of those, which is closer to the rate for yes answers than for no answers.
+- **The Fable coders said yes less often:** 37% of outcomes against 43%. Among the outcomes in the test there are 13 clear disagreements, and all ran one way: both Opus coders yes, both Fable coders no. Harm was found in 38% of those, which is closer to the rate for yes answers than for no answers. Across all 429 outcomes there are 15 clear disagreements, 14 of them in that direction.
 
 ## What did not change
 - **The question still does no better than a capable coder's own guess.** The Fable coders' own forecasts scored 0.81 in the third sample and 0.65 in the holdout. In the third sample, 94% of the outcomes they expected to be harmed were harmed. Either such results are predictable from the setting, or the model half-remembers studies it does not flag as recognised. The question's value is as a simple rule people can apply, not as a better predictor than informed judgement.
@@ -29,3 +29,6 @@ Scores run from 0.50 (chance) to 1.00 (perfect).
 - The test drops every study that any of the four coders recognised, which is stricter than on 24 December. In the 24 December frame the scores are 0.81 and 0.66.
 - One of the four code files (coder A, holdout) was made at the session's maximum effort before the run paused. The other three were made by fresh coders at High effort.
 - The check on deaths and complications was not repeated.
+- **An interim look took place.** When the run paused, one Fable coder's answers on the holdout were scored before the other three code files existed (data/F1_partial_output.txt). The planned test and its marks were not changed afterwards.
+- The coders' instruction was the 24 December instruction for the third sample, word for word apart from file names and row counts. The holdout coders on 24 December had a near-identical instruction; any difference is a limitation.
+- 322 of the 323 holdout outcomes are in the 24 December scored file. The remaining one was not scored then and is not scored now.

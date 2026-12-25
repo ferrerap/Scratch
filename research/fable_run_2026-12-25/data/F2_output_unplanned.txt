@@ -46,3 +46,31 @@ I. Exploratory: by strength of study design (keyword rule on the recorded design
   other, comparison group or randomised: harm by "more"       24 studies  44 rows  score 0.681 p=0.0220  harm if predicted 0.53, if not 0.16
   other, no comparison group: too few (7 studies)
   other, panel or regression: harm by "more"                  21 studies  37 rows  score 0.830 p=0.0010  harm if predicted 0.70, if not 0.05
+J. Checks suggested by the hostile review (after the fact)
+  main test without 4 company-efficiency outcomes             50 studies  82 rows  score 0.583 p=0.0790  harm if predicted 0.40, if not 0.23
+  other sectors without them: harm by "more"                  18 studies  30 rows  score 0.691 p=0.0135  harm if predicted 0.44, if not 0.05
+  other sectors without them: benefit by "less"               18 studies  30 rows  score 0.598 p=0.1139  ben if predicted 0.75, if not 0.37
+  health care without hinting rows: benefit by "less"         31 studies  51 rows  score 0.591 p=0.1104  ben if predicted 0.38, if not 0.19
+  main test with coder A alone                                53 studies  86 rows  score 0.599 p=0.0545  harm if predicted 0.40, if not 0.20
+  main test with coder B alone                                53 studies  86 rows  score 0.621 p=0.0265  harm if predicted 0.41, if not 0.17
+  other sectors, both coders 'more': 21 outcomes, 13 studies, worse 0.45 better 0.31
+   the 4 outcomes:
+     z103 other other | technical efficiency | benefit | coders less less
+     z104 other other | scale efficiency | benefit | coders less less
+     z140 other other | efficiency of the company | benefit | coders less less
+     z012 other other | total factor productivity | benefit | coders less less
+   other outcomes in the frame about the provider's own cost, efficiency, productivity or profit (keyword search):
+     z099 other other | profitability of the firm | benefit | coders more more
+K. Outcome type as a rival explanation: within outcomes hurt by doing too little (type U, both coders), planned frame
+   type U outcomes 62 | coders both "more" 50 | neither 9
+   answers by outcome type (rows): {'both more': {'O': 0, 'U': 50, 'X': 2, 'split': 4}, 'neither': {'O': 8, 'U': 9, 'X': 4, 'split': 5}, 'one more': {'O': 0, 'U': 3, 'X': 1, 'split': 0}}
+L. The coders' answer and the mechanical rule on the same outcomes (those where the mechanical rule applies)
+  mechanical rule: harm                                       35 studies  55 rows  score 0.609 p=0.0930  harm if predicted 0.27, if not 0.09
+  coders' answer "more": harm                                 35 studies  55 rows  score 0.608 p=0.1144  harm if predicted 0.27, if not 0.12
+M. Other sectors only: the same variations as for the main test (harm by "more")
+  without hinting rows                                        20 studies  33 rows  score 0.732 p=0.0075  harm if predicted 0.44, if not 0.03
+  row-level recognition exclusion                             22 studies  35 rows  score 0.731 p=0.0060  harm if predicted 0.41, if not 0.03
+  coder A alone                                               21 studies  34 rows  score 0.753 p=0.0030  harm if predicted 0.44, if not 0.00
+  coder B alone                                               21 studies  34 rows  score 0.743 p=0.0100  harm if predicted 0.45, if not 0.05
+  leave one study out: lowest 0.732 highest 0.767
+   hinting rows in the planned frame by sector: {'health': 1, 'other': 1}

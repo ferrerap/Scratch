@@ -81,3 +81,36 @@ for ln in ('health','other'):
         d=q[(q.lane==ln)&(q.dcls==k)]
         if d.study.nunique()>=8 and 0<d.harm.sum()<len(d): test(d,f'{ln}, {k}: harm by "more"','p_harm','harm',1000)
         else: print(f'  {ln}, {k}: too few ({d.study.nunique()} studies)')
+print('J. Checks suggested by the hostile review (after the fact)')
+kk=pd.read_csv(f'{D}/F2_key.csv',dtype=str); 
+eff=['z012','z103','z104','z140']
+test(fr[~fr.bid.isin(eff)],'main test without 4 company-efficiency outcomes','p_harm','harm')
+test(fr[(fr.lane=='other')&(~fr.bid.isin(eff))],'other sectors without them: harm by "more"','p_harm','harm')
+test(fr[(fr.lane=='other')&(~fr.bid.isin(eff))],'other sectors without them: benefit by "less"','p_ben','ben')
+test(fr[(fr.lane=='health')&(~fr.hintf)],'health care without hinting rows: benefit by "less"','p_ben','ben')
+for x in 'AB':
+    f2=fr.copy(); f2['pa']=(f2[f'neglect_change_{x}']=='more')*1.; test(f2,f'main test with coder {x} alone','pa','harm')
+w=wt(fr[fr.lane=='other'].copy()); g=w[w.p_harm==1]
+print(f"  other sectors, both coders 'more': {len(g)} outcomes, {g.study.nunique()} studies, worse {np.average(g.harm,weights=g.w):.2f} better {np.average(g.ben,weights=g.w):.2f}")
+print('   the 4 outcomes:'); 
+for r in fr[fr.bid.isin(eff)].itertuples(): print('    ',r.bid,r.lane,r.outcome_kind,'|',str(r.outcome_neutral)[:70],'|',r.effect_sign,'| coders',r.neglect_change_A,r.neglect_change_B)
+print('   other outcomes in the frame about the provider\'s own cost, efficiency, productivity or profit (keyword search):')
+m=fr[fr.outcome_neutral.astype(str).str.lower().str.contains('efficien|productiv|profit|cost')&~fr.bid.isin(eff)]
+for r in m.itertuples(): print('    ',r.bid,r.lane,r.outcome_kind,'|',str(r.outcome_neutral)[:70],'|',r.effect_sign,'| coders',r.neglect_change_A,r.neglect_change_B)
+print('K. Outcome type as a rival explanation: within outcomes hurt by doing too little (type U, both coders), planned frame')
+u=fr[fr.typ=='U']; print('   type U outcomes',len(u),'| coders both "more"',int((u.p_harm==1).sum()),'| neither',int((u.p_harm==0).sum()))
+print('   answers by outcome type (rows): '+str(pd.crosstab(fr.typ,fr.p_harm.map({1.:'both more',.5:'one more',0.:'neither'})).to_dict()))
+print('L. The coders\' answer and the mechanical rule on the same outcomes (those where the mechanical rule applies)')
+m=fr[(fr.move!='unclear')&(fr.typ.isin(['U','O']))].copy(); m['p_m']=((m.move=='coarser')==(m.typ=='U'))*1.
+test(m,'mechanical rule: harm','p_m','harm'); test(m,'coders\' answer "more": harm','p_harm','harm')
+print('M. Other sectors only: the same variations as for the main test (harm by "more")')
+ot=fr[fr.lane=='other']
+test(ot[~ot.hintf],'without hinting rows','p_harm','harm')
+test(q[(q.lane=='other')&(~q.rec)],'row-level recognition exclusion','p_harm','harm')
+for x in 'AB':
+    f2=ot.copy(); f2['pa']=(f2[f'neglect_change_{x}']=='more')*1.; test(f2,f'coder {x} alone','pa','harm')
+sc=[]
+for s in ot.study.unique():
+    g=wt(ot[ot.study!=s].copy()); sc.append(ba(g,g.p_harm.values,'harm'))
+print(f"  leave one study out: lowest {min(sc):.3f} highest {max(sc):.3f}")
+print('   hinting rows in the planned frame by sector:',fr[fr.hintf].lane.value_counts().to_dict())

@@ -23,3 +23,8 @@
 - 05:05 Published and checked. Drive IDs: final checkpoint 1Wx8ctSaJdR4Zjh588LhOo_v-x6HaTc0d; bundle 1BhQD26RnYbjBD7lDrDtdnFyCHC43esKu; kit instructions 1idwAt7TCdh3my6tAOecAnkblHp0QX-xs; rater sheets (Google Sheets) 1wnPIl8qjm9BaG7yIZH2HA8QCbEgIONj8HlqZ0D0xIyU and 1YFOnwKefaCRtQRZ9zhMuSq9FSn7dSIpFMqN-U1mmo5M; key 17FAizyHnKZcpZ3bQsJvBkQkKWO65IgOz; F1 partial output 1Z3-XmMm8_4HGfNx5k3f64g9SvsPtear6; checkpoint 1 1D7B2Csq5fxKdyoZKPY_82PGkqzg-UJe_; amendment 1m7G_Zwo5hTAKvaGgMNR4r_zEHlbOtUTG.
 - Downloaded copies of the final checkpoint and the bundle match by SHA-256. Rater sheet 1 exported from Drive has 60 rows with the same item text.
 - Nothing is running.
+
+## Resumed 05:08 UTC on the owner's instruction "Continue now"
+- The owner chose to continue under the weekly-limit warning, with coders at High effort. New stop rule: stop at once if overage is in use or the limit is reached. New ceiling for this second part: 07:40 UTC, closeout by 07:10 UTC. Usage at resume (05:06): status "allowed_warning", overage not in use, list-price equivalent 171.16 US dollars.
+- 05:08 started: fresh coder B, both files, High effort (agent a5d494a23a938256e, output f1/out_B); fresh coder for coder A's third-sample file, High effort (agent ab3d2acb10fada654, output f1/out_A/confirm_codes_A.csv; coder A's holdout file from the first part is kept); other-sectors collector batch 2 (agent a93e55b8310e89fb9, output f2/N2/lane_N2.csv).
+- Queue: F3 data agent (Opus, plan 13) when a slot frees; after N2: rebuild blind file with all four lane files, two F2 coders at High effort with code/F2_coder_instruction.md, then code/F2_test.py; sign audit of 40 rows; hostile review; findings; memo update; final checkpoint 3.

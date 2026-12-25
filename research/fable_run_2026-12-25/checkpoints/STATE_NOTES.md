@@ -7,3 +7,6 @@
 - F2: collectors H and N started 04:19 (Opus), files f2/H/lane_H.csv and f2/N/lane_N.csv. Then code/F2_blind_make.py, two blind Fable coders, code/F2_test.py, sign audit.
 - F3: agent not started.
 - Agent tokens observed so far: none reported yet.
+- 04:24 F4 deterministic check: all stored analysis outputs of 24 December reproduce line for line from stored data and code (L2 holdout, confirm, pool; L4 analyse, robust; L5 analyse with L5_duplicates.txt, strict, final). 9 of 9. L5_analyse needs the second argument (rows to drop); the usage line in the script does not say so.
+- Kit builder (code/F1b_kit_make.py) and scorer written and self-tested; main sample of 60 is fixed by seed and does not depend on the second model's codes.
+- F2 scripts self-tested on synthetic data only.

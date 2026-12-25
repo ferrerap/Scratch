@@ -1,0 +1,51 @@
+"""F2 checks that were NOT in the plan. Written after the planned output (data/F2_output.txt) had been seen.
+Treat as description only. Usage: F2_unplanned.py DIR  (DIR holds F2_scored.csv written by F2_test.py)"""
+import pandas as pd,numpy as np,sys
+D=sys.argv[1]; rng=np.random.default_rng(1227)
+cd=pd.read_csv(f'{D}/F2_scored.csv',keep_default_na=False,low_memory=False)
+for c in ('harm','ben','p_harm','p_ben'): cd[c]=cd[c].astype(float)
+for c in ('rec','study_rec','hardf','hintf'): cd[c]=cd[c].astype(str).eq('True')
+q=cd[(~cd.outcome_kind.isin(['activity_volume','spending_or_price']))].copy()
+def wt(d):
+    d=d.reset_index(drop=True); d['w']=1/d.groupby('study').study.transform('size'); return d
+def ba(d,p,t):
+    w,H=d.w.values,d[t].values; return ((w*H*p).sum()/(w*H).sum()+(w*(1-H)*(1-p)).sum()/(w*(1-H)).sum())/2
+def test(d,label,pc,t,n=2000):
+    d=wt(d); u=d.study.unique(); G=[np.where(d.study.values==x)[0] for x in u]; b=np.concatenate(G); p=d[pc].values; o=ba(d,p,t); c=0
+    for _ in range(n):
+        z=np.empty(len(d)); z[b]=p[np.concatenate([G[j] for j in rng.permutation(len(u))])]; c+=ba(d,z,t)>=o-1e-12
+    a,zz=(p*d.w).sum(),((1-p)*d.w).sum()
+    print(f"  {label:58} {len(u):3} studies {len(d):3} rows  score {o:.3f} p={(c+1)/(n+1):.4f}  {t} if predicted {(d[t]*p*d.w).sum()/a:.2f}, if not {(d[t]*(1-p)*d.w).sum()/zz:.2f}")
+print('A. Recognition: studies in the frame before the recognition filter',q.study.nunique())
+ra=q.groupby('study').recognised_A.apply(lambda s:(s=='yes').any()); rb=q.groupby('study').recognised_B.apply(lambda s:(s=='yes').any())
+print('   flagged by coder A only',int((ra&~rb).sum()),'| coder B only',int((rb&~ra).sum()),'| both',int((ra&rb).sum()),'| neither',int((~ra&~rb).sum()))
+print('B. Primary test under other recognition rules')
+fr=q[~q.study_rec]; test(fr,'planned frame (study dropped if either coder flags a row)','p_harm','harm')
+both=q.groupby('study').apply(lambda g:((g.recognised_A=='yes')&(g.recognised_B=='yes')).any(),include_groups=False); test(q[~q.study.map(both)],'study dropped only if both coders flag the same row','p_harm','harm')
+test(q[~q.rec],'row-level exclusion','p_harm','harm')
+print('C. By sector')
+for ln in ('health','other'):
+    for lab,d in (('planned frame',fr[fr.lane==ln]),('recognised kept',q[q.lane==ln])):
+        test(d,f'{ln}, {lab}: harm by "more"','p_harm','harm'); test(d,f'{ln}, {lab}: benefit by "less"','p_ben','ben')
+print('D. Hard and other outcomes, recognised studies kept')
+test(q[q.hardf],'hard outcomes: harm by "more"','p_harm','harm'); test(q[~q.hardf],'other outcomes: harm by "more"','p_harm','harm')
+test(fr[~fr.hardf],'other outcomes, planned frame: harm by "more"','p_harm','harm')
+print('E. Other rule changes stated or not, outcomes where a coder expects harm (planned frame, then recognised kept)')
+for lab,d in (('planned frame',fr),('recognised kept',q)):
+    w=wt(d[d.p_harm>0].copy()); w['safe']=~w.other_changes.astype(str).str.lower().str.strip().isin(['none stated','none',''])
+    st=w.groupby('study').agg(h=('harm','mean'),s=('safe','max')); o=st[st.s].h.mean()-st[~st.s].h.mean(); x=st.h.values; s=st.s.values; c=0
+    for _ in range(4000):
+        z=rng.permutation(s); c+=abs(x[z].mean()-x[~z].mean())>=abs(o)-1e-12
+    print(f"  {lab:16} studies with other changes {int(s.sum()):3} harm {st[st.s].h.mean():.2f} | without {int((~s).sum()):3} harm {st[~st.s].h.mean():.2f} | difference {o:+.2f} two-sided p={(c+1)/4001:.3f}")
+    for ln in ('health','other'):
+        g=w[w.lane==ln].groupby('study').agg(h=('harm','mean'),s=('safe','max')); print(f"     {ln:7} with {int(g.s.sum()):3} harm {g[g.s].h.mean():.2f} | without {int((~g.s).sum()):3} harm {g[~g.s].h.mean():.2f}")
+print('F. Outcomes hurt by doing too little (type U, both coders), pay moved to a coarser unit')
+for lab,d in (('planned frame',fr),('recognised kept',q)):
+    for ln in ('health','other','all'):
+        g=wt(d[(d.typ=='U')&(d.move=='coarser')&((d.lane==ln)|(ln=='all'))].copy())
+        if len(g): print(f"  {lab:16} {ln:7} {g.study.nunique():3} studies {len(g):3} rows  harm {np.average(g.harm,weights=g.w):.2f} null {1-np.average(g.harm+g.ben,weights=g.w):.2f} benefit {np.average(g.ben,weights=g.w):.2f}")
+print('G. Leave one study out, planned frame: range of the primary score')
+w=wt(fr.copy()); sc=[]
+for s in w.study.unique():
+    g=wt(fr[fr.study!=s].copy()); sc.append(ba(g,g.p_harm.values,'harm'))
+print(f"  lowest {min(sc):.3f} highest {max(sc):.3f}; below 0.60 in {sum(x<0.60 for x in sc)} of {len(sc)} cases")

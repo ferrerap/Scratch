@@ -211,24 +211,24 @@ B,BLS Consumer Expenditure Survey,Highest quintile,Budget share: Insurance and f
 B,BLS Consumer Expenditure Survey,Highest quintile,Budget share: Sum of the three,2019,not available,percent,BLS input not available
 B,BLS and CBO,Highest quintile,Budget share including care paid on the household's behalf: Sum of the three,2019,not available,percent,BLS and CBO inputs not available
 B,BLS Consumer Expenditure Survey,Highest quintile,"Child care, legal fees, bank charges, funeral expenses",2019,not available,US$ per consumer unit,"Table not seen, so whether it lists them is unknown"
-B,BEA NIPA Table 2.5.5 line 1,US total,Total personal consumption expenditures,2019,14437.543,billion current US$,Series DPCERC. 
-B,BEA NIPA Table 2.5.5 line 37,US total,Health,2019,3028.274,billion current US$,Series DHLTRC. Understood to include care paid by third parties such as Medicare and Medicaid (BEA convention; not verified in this download)
-B,BEA NIPA Table 2.5.5 line 37,US total,Share of consumer spending: Health,2019,21.0,percent,Computed
-B,BEA NIPA Table 2.5.5 line 95,US total,Education,2019,300.77,billion current US$,Series DEDURC. 
-B,BEA NIPA Table 2.5.5 line 95,US total,Share of consumer spending: Education,2019,2.1,percent,Computed
-B,BEA NIPA Table 2.5.5 line 105,US total,Financial services and insurance,2019,1134.965,billion current US$,Series DIFSRC. 
-B,BEA NIPA Table 2.5.5 line 105,US total,Share of consumer spending: Financial services and insurance,2019,7.9,percent,Computed
-B,BEA NIPA Table 2.5.5 line 106,US total,of which financial services,2019,712.837,billion current US$,Series DFNLRC. 
-B,BEA NIPA Table 2.5.5 line 106,US total,Share of consumer spending: of which financial services,2019,4.9,percent,Computed
-B,BEA NIPA Table 2.5.5 line 109,US total,of which insurance (net),2019,422.128,billion current US$,Series DINSRC. 
-B,BEA NIPA Table 2.5.5 line 109,US total,Share of consumer spending: of which insurance (net),2019,2.9,percent,Computed
-B,BEA NIPA Table 2.5.5 line 112,US total,of which net health insurance,2019,231.994,billion current US$,Series DHINRC. 
-B,BEA NIPA Table 2.5.5 line 112,US total,Share of consumer spending: of which net health insurance,2019,1.6,percent,Computed
-B,BEA NIPA Table 2.5.5 line 122,US total,Legal services,2019,108.34,billion current US$,Series DGALRC. 
-B,BEA NIPA Table 2.5.5 line 122,US total,Share of consumer spending: Legal services,2019,0.8,percent,Computed
-B,BEA NIPA Table 2.5.5 line 126,US total,Funeral and burial services,2019,26.243,billion current US$,Series DFUNRC. 
-B,BEA NIPA Table 2.5.5 line 126,US total,Share of consumer spending: Funeral and burial services,2019,0.2,percent,Computed
-B,BEA NIPA underlying detail Table 2.4.5U line 316,US total,Child care,2019,45.361,billion current US$,Series DCHCRC. 
-B,BEA NIPA underlying detail Table 2.4.5U line 316,US total,Share of consumer spending: Child care,2019,0.3,percent,Computed
-B,"BEA NIPA Table 2.5.5 lines 37, 95, 105",US total,"Share of consumer spending: health, education, financial services and insurance",2019,30.9,percent,Computed
-B,"BEA NIPA Table 2.5.5 lines 37, 95, 105, 112",US total,Share of consumer spending: health plus net health insurance,2019,22.6,percent,Computed; net health insurance is also inside financial services and insurance
+B,BEA NIPA Table 2.5.5 line 1,US total,Total personal consumption expenditures,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DPCERC.
+B,BEA NIPA Table 2.5.5 line 37,US total,Health,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DHLTRC. Understood to include care paid by third parties such as Medicare and Medicaid (BEA convention; not verified in this download)
+B,BEA NIPA Table 2.5.5 line 37,US total,Share of consumer spending: Health,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 95,US total,Education,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DEDURC.
+B,BEA NIPA Table 2.5.5 line 95,US total,Share of consumer spending: Education,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 105,US total,Financial services and insurance,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DIFSRC.
+B,BEA NIPA Table 2.5.5 line 105,US total,Share of consumer spending: Financial services and insurance,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 106,US total,of which financial services,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DFNLRC.
+B,BEA NIPA Table 2.5.5 line 106,US total,Share of consumer spending: of which financial services,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 109,US total,of which insurance (net),2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DINSRC.
+B,BEA NIPA Table 2.5.5 line 109,US total,Share of consumer spending: of which insurance (net),2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 112,US total,of which net health insurance,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DHINRC.
+B,BEA NIPA Table 2.5.5 line 112,US total,Share of consumer spending: of which net health insurance,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 122,US total,Legal services,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DGALRC.
+B,BEA NIPA Table 2.5.5 line 122,US total,Share of consumer spending: Legal services,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA Table 2.5.5 line 126,US total,Funeral and burial services,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DFUNRC.
+B,BEA NIPA Table 2.5.5 line 126,US total,Share of consumer spending: Funeral and burial services,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,BEA NIPA underlying detail Table 2.4.5U line 316,US total,Child care,2019,withdrawn,billion current US$,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Series DCHCRC.
+B,BEA NIPA underlying detail Table 2.4.5U line 316,US total,Share of consumer spending: Child care,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,"BEA NIPA Table 2.5.5 lines 37, 95, 105",US total,"Share of consumer spending: health, education, financial services and insurance",2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed
+B,"BEA NIPA Table 2.5.5 lines 37, 95, 105, 112",US total,Share of consumer spending: health plus net health insurance,2019,withdrawn,percent,WITHDRAWN FROM THE FINDINGS: downloaded from a path that the site's robots file does not allow; found afterwards. Computed; net health insurance is also inside financial services and insurance

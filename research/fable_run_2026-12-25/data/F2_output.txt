@@ -1,0 +1,72 @@
+CODER AGREEMENT {'neglect_change': '0.90/0.82', 'type': '0.92/0.85', 'hard': '0.97/0.94', 'forecast': '0.88/0.81', 'recognised': '0.92/0.83', 'hint': '0.99/0.72'}
+FRAME: rows with a good direction 255 | after dropping volume/spending, used-before and recognised studies: 86 rows, 53 studies | recognised studies dropped 61 | used before 0
+
+-- PRIMARY
+== T1 all sectors: 53 studies, 86 rows | weighted: harm 0.33 benefit 0.36 null 0.31
+  T1a harm by "more"     0.610 [0.52,0.70] p=0.0330  harm rate if predicted 0.40, if not 0.19
+  T1b benefit by "less"  0.657 [0.54,0.77] p=0.0015  ben rate if predicted 0.65, if not 0.26
+  forecast harm          0.683 [0.56,0.78] p=0.0010  harm rate if predicted 0.64, if not 0.22
+  forecast benefit       0.708 [0.62,0.80] p=0.0005  ben rate if predicted 0.79, if not 0.23
+
+-- sensitivity
+== without rows flagged as hinting: 51 studies, 84 rows | weighted: harm 0.34 benefit 0.33 null 0.33
+  T1a harm by "more"     0.593 [0.49,0.69] p=0.0819  harm rate if predicted 0.40, if not 0.21
+  T1b benefit by "less"  0.625 [0.51,0.74] p=0.0110  ben rate if predicted 0.58, if not 0.26
+== recognised studies kept: 105 studies, 200 rows | weighted: harm 0.33 benefit 0.37 null 0.30
+  T1a harm by "more"     0.615 [0.54,0.68] p=0.0020  harm rate if predicted 0.41, if not 0.18
+  T1b benefit by "less"  0.669 [0.59,0.75] p=0.0010  ben rate if predicted 0.67, if not 0.26
+== full text read: 9 studies, 17 rows | weighted: harm 0.24 benefit 0.39 null 0.37
+  T1a harm by "more"     0.581 [0.24,0.84] p=0.4645  harm rate if predicted 0.31, if not 0.19
+  T1b benefit by "less"  0.680 [0.43,0.95] p=0.0969  ben rate if predicted 0.63, if not 0.26
+== abstract only: 44 studies, 69 rows | weighted: harm 0.35 benefit 0.35 null 0.30
+  T1a harm by "more"     0.606 [0.50,0.70] p=0.0450  harm rate if predicted 0.42, if not 0.19
+  T1b benefit by "less"  0.651 [0.53,0.78] p=0.0050  ben rate if predicted 0.65, if not 0.26
+
+-- T3 hard outcomes
+== hard outcomes: 25 studies, 40 rows | weighted: harm 0.31 benefit 0.19 null 0.49
+  T1a harm by "more"     0.521 [0.35,0.65] p=0.4386  harm rate if predicted 0.32, if not 0.27
+  T1b benefit by "less"  0.453 [0.34,0.61] p=0.7652  ben rate if predicted 0.11, if not 0.21
+
+-- T4 sectors
+== lane health: 32 studies, 52 rows | weighted: harm 0.36 benefit 0.26 null 0.38
+  T1a harm by "more"     0.526 [0.39,0.66] p=0.3556  harm rate if predicted 0.38, if not 0.32
+  T1b benefit by "less"  0.630 [0.47,0.81] p=0.0390  ben rate if predicted 0.47, if not 0.19
+== lane other: 21 studies, 34 rows | weighted: harm 0.28 benefit 0.51 null 0.21
+  T1a harm by "more"     0.748 [0.62,0.86] p=0.0050  harm rate if predicted 0.44, if not 0.03
+  T1b benefit by "less"  0.702 [0.56,0.85] p=0.0070  ben rate if predicted 0.88, if not 0.37
+
+-- by coders' answer (study-weighted shares)
+  both more     rows  56 studies  36 harm 0.40 null 0.36 benefit 0.24
+  neither more  rows  26 studies  20 harm 0.16 null 0.24 benefit 0.60
+  one more      rows   4 studies   4 harm 0.50 null 0.17 benefit 0.33
+  both less     rows  17 studies  15 harm 0.09 null 0.19 benefit 0.73
+  neither less  rows  63 studies  41 harm 0.37 null 0.36 benefit 0.27
+  one less      rows   6 studies   4 harm 0.72 null 0.28 benefit 0.00
+
+-- T2 mechanical: move x outcome type (rows, studies, harm/null/benefit, study-weighted)
+  coarser  O: rows   8 studies   6 harm 0.00 null 0.12 benefit 0.88  (predicted benefit)
+  coarser  U: rows  41 studies  25 harm 0.28 null 0.41 benefit 0.31  (predicted harm)
+  finer    U: rows   6 studies   5 harm 0.20 null 0.40 benefit 0.40  (predicted benefit)
+  match among non-null results: 0.58 of 26 studies (30 rows) [0.38,0.77]; rows matching 17 of 30
+== T2 as a predictor of harm: 35 studies, 55 rows | weighted: harm 0.21 benefit 0.42 null 0.37
+  mechanical harm        0.609 [0.44,0.74] p=0.0889  harm rate if predicted 0.27, if not 0.09
+
+-- T5 blends against pure bases (rows where coders expect harm, p_harm>0)
+  new basis is a blend   expected harm    rows   8 studies   6 harm 0.67 benefit 0.17
+  new basis is a blend   all              rows   9 studies   7 harm 0.57 benefit 0.14
+  new basis is pure      expected harm    rows  52 studies  34 harm 0.36 benefit 0.26
+  new basis is pure      expected benefit rows  23 studies  17 harm 0.22 benefit 0.58
+  new basis is pure      all              rows  77 studies  46 harm 0.29 benefit 0.39
+
+-- T6 safeguard stated or not (rows where coders expect harm)
+  other rule changes stated=False: rows 28 studies 22 harm 0.52 benefit 0.12
+  other rule changes stated=True: rows 32 studies 18 harm 0.25 benefit 0.41
+
+-- CHECK activity volume by move (all studies, rows)
+reported_direction  down  null  up
+move                              
+coarser               46    23  20
+finer                  8     7  23
+unclear                8     2   6
+
+VERDICT T1a: SUPPORTED (np.float64(0.6101274312541918), np.float64(0.03298350824587706), 53)

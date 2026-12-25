@@ -1,31 +1,43 @@
 # F3 findings: how much of the bottom half's gain is health care paid by government?
 
-Fable run, 2026-12-25. Plan: 13_F3_SHARED_PROSPERITY_LINK_PLAN.md. Data: data/F3_results.csv. Code: code/F3_build.py.
+Fable run, 2026-12-25. Plan: 13_F3_SHARED_PROSPERITY_LINK_PLAN.md and its amendment (13b). Data: data/F3_results.csv and data/F3b_results.csv. Code: code/F3_build.py and code/F3b_build.py. Both scripts were rerun and reproduce their results files.
 
 ## Answer
-**About a third, not most.** The plan stated in advance that health care would account for most of the bottom half's measured growth. On the current tables it does not.
+**Between a third and a half, on two rival sets of estimates. Not most.** The plan stated in advance that health care would account for most of the bottom half's measured income growth. That was wrong.
 
-| Bottom half of US adults, 2018 dollars per adult | 1980 | 2019 | Growth |
-|---|---|---|---|
-| Income after taxes and transfers | 22,021 | 27,917 | 26.8% (0.61% a year) |
-| Medicare and Medicaid, valued at cost | 1,127 | 3,218 | |
-| Income without them | 20,894 | 24,699 | 18.2% (0.43% a year) |
-| Cash income after taxes | 15,944 | 19,953 | 25.1% (0.58% a year) |
+The two research teams disagree sharply about how fast the bottom half's income grew. They roughly agree on the share of the gain that is government-paid health care.
 
-- Medicare and Medicaid are **35.5%** of the bottom half's dollar gain (2,091 of 5,896). The share is 15.1% for all adults, 25.9% for the middle 40% and 3.8% for the top 10%. Starting in 1979, the bottom half's share is 40.2%.
-- **The gap to the average hardly moves.** Average income grew 1.36% a year against the bottom half's 0.61%, a gap of 0.75 points. Without Medicare and Medicaid on both sides the figures are 1.22% and 0.43%, a gap of 0.79 points.
-- Source: Piketty, Saez and Zucman, 2022 appendix tables II, sheets TC3b, TC3 and TC3e (gabriel-zucman.eu/usdina). The bottom-half and all-adult figures were checked against sheet TC3b by a second reading.
+| Bottom half of the US population | Piketty, Saez and Zucman | Auten and Splinter |
+|---|---|---|
+| Period | 1980 to 2019 | 1979 to 2019 |
+| Income after taxes and transfers, start | 22,021 | 13,257 |
+| Income after taxes and transfers, end | 27,917 | 23,360 |
+| Real growth | 26.8% (0.61% a year) | 76.2% (1.43% a year) |
+| Medicare and Medicaid as a share of the gain | 35.5% | 31% to 46% |
+| Growth without them | 18.2% (0.43% a year) | 43% to 57% |
+| Average growth for everyone | 1.36% a year | 1.77% a year |
+| Gap between the average and the bottom half | 0.75 points a year | 0.35 points a year |
+
+- Units differ. Piketty, Saez and Zucman: 2018 dollars per adult, national income, which includes spending such as defence and schools. Auten and Splinter: 2019 dollars per person, without that spending.
+- Auten and Splinter show Medicare by income group but not Medicaid, so their figure is a range. Medicare alone is 11.8% of the bottom half's gain. Medicare plus all other non-cash transfers, which include Medicaid and food assistance, is 40.4%.
+- For everyone, the share is about 15% on both sets of estimates (15.1%, and 13.3% to 14.8%).
 
 ## What it means for the project
-- A third of the bottom half's measured gain since 1980 arrives through health care, the sector where the 24 December evidence found the conflict of interest most often. The tables value that care at cost, so what it is worth to recipients depends on what the spending buys.
-- The bottom half's cash income also grew, by 25% in 39 years. So its measured gain is not only health care.
-- Across the whole economy in 2019, health care was 21.0% of consumer spending, education 2.1%, and financial services and insurance 7.9% (Bureau of Economic Analysis, table 2.5.5).
+- **A third to a half of the bottom half's measured gain since 1980 arrived as health care.** That is the sector where the 24 December evidence found the conflict of interest most often. Both sources value the care at what it cost, so what it is worth to the people who receive it depends on what the spending buys.
+- **The gain is not only health care.** The bottom half's cash income also grew: by 25% on the first source, and by 51% on the second after removing Medicare and every non-cash transfer.
+- **Removing health care does not close the gap to the average.** On the first source the gap stays at about 0.8 points a year. On the second it widens, because the bottom half's growth falls by more than the average's.
+- **Yesterday's range is roughly confirmed.** The memo put the gap at 0.3 to 0.7 points a year. The two sources give 0.35 and 0.75.
+
+## Sources
+- Piketty, Saez and Zucman, 2022 appendix tables II, sheets TC3b, TC3 and TC3e, from gabriel-zucman.eu/usdina.
+- Auten and Splinter, data workbook of the 2024 paper, sheets C1-Incomes, C0-Ref Stats and T-T2, from davidsplinter.com. The February 2026 update of the workbook gives similar figures (growth 77.9%).
 
 ## Not done
-- The Congressional Budget Office and Bureau of Labor Statistics sites refused automated access, and the agent stopped there. So the household-quintile version of the first question and the budget shares of lower-income households are not available. Someone would need to download the two files by hand.
+- **Household budgets.** The Congressional Budget Office and Bureau of Labor Statistics sites refused automated access, and the agents stopped there. The Bureau of Economic Analysis publishes spending by income group only as a total, with no categories. So the share of lower-income budgets going to health care, education and financial services is still unknown. A person would need to download the two refused files by hand.
+- **Whole-economy spending shares are withdrawn.** An earlier draft quoted them from a Bureau of Economic Analysis file. That file sits on a path which the site's instructions to automated programs do not allow. This was found afterwards, so the figures are not used.
 
 ## Limits
-- The tables cover adults ranked by income before tax, not households.
-- "Without" subtracts Medicare and Medicaid and does not re-rank adults.
-- Medicare and Medicaid are not shown separately by group. The children's health programme is probably excluded.
+- "Without" subtracts the health amounts and does not re-rank people.
+- The first source does not show Medicare and Medicaid separately by group and probably leaves out the children's health programme.
+- The two sources rank people differently and use different price indexes.
 - This is description. It does not show that better incentives in health care would raise the bottom half's income.

@@ -1,0 +1,35 @@
+A. Recognition: studies in the frame before the recognition filter 105
+   flagged by coder A only 5 | coder B only 2 | both 44 | neither 54
+B. Primary test under other recognition rules
+  planned frame (study dropped if either coder flags a row)   53 studies  86 rows  score 0.610 p=0.0345  harm if predicted 0.40, if not 0.19
+  study dropped only if both coders flag the same row         61 studies 107 rows  score 0.605 p=0.0235  harm if predicted 0.38, if not 0.17
+  row-level exclusion                                         61 studies  99 rows  score 0.574 p=0.0955  harm if predicted 0.38, if not 0.23
+C. By sector
+  health, planned frame: harm by "more"                       32 studies  52 rows  score 0.526 p=0.3788  harm if predicted 0.38, if not 0.32
+  health, planned frame: benefit by "less"                    32 studies  52 rows  score 0.630 p=0.0340  ben if predicted 0.47, if not 0.19
+  health, recognised kept: harm by "more"                     53 studies 108 rows  score 0.490 p=0.5802  harm if predicted 0.28, if not 0.30
+  health, recognised kept: benefit by "less"                  53 studies 108 rows  score 0.607 p=0.0185  ben if predicted 0.43, if not 0.19
+  other, planned frame: harm by "more"                        21 studies  34 rows  score 0.748 p=0.0040  harm if predicted 0.44, if not 0.03
+  other, planned frame: benefit by "less"                     21 studies  34 rows  score 0.702 p=0.0080  ben if predicted 0.88, if not 0.37
+  other, recognised kept: harm by "more"                      52 studies  92 rows  score 0.743 p=0.0005  harm if predicted 0.57, if not 0.10
+  other, recognised kept: benefit by "less"                   52 studies  92 rows  score 0.712 p=0.0005  ben if predicted 0.85, if not 0.35
+D. Hard and other outcomes, recognised studies kept
+  hard outcomes: harm by "more"                               56 studies  97 rows  score 0.563 p=0.1124  harm if predicted 0.35, if not 0.20
+  other outcomes: harm by "more"                              66 studies 103 rows  score 0.654 p=0.0030  harm if predicted 0.46, if not 0.18
+  other outcomes, planned frame: harm by "more"               33 studies  46 rows  score 0.674 p=0.0155  harm if predicted 0.46, if not 0.16
+E. Other rule changes stated or not, outcomes where a coder expects harm (planned frame, then recognised kept)
+  planned frame    studies with other changes  18 harm 0.24 | without  22 harm 0.50 | difference -0.26 two-sided p=0.085
+     health  with  10 harm 0.20 | without  15 harm 0.47
+     other   with   8 harm 0.29 | without   7 harm 0.57
+  recognised kept  studies with other changes  36 harm 0.23 | without  42 harm 0.53 | difference -0.30 two-sided p=0.004
+     health  with  22 harm 0.18 | without  21 harm 0.37
+     other   with  14 harm 0.31 | without  21 harm 0.70
+F. Outcomes hurt by doing too little (type U, both coders), pay moved to a coarser unit
+  planned frame    health   16 studies  28 rows  harm 0.25 null 0.52 benefit 0.23
+  planned frame    other     9 studies  13 rows  harm 0.28 null 0.28 benefit 0.44
+  planned frame    all      25 studies  41 rows  harm 0.26 null 0.43 benefit 0.31
+  recognised kept  health   32 studies  64 rows  harm 0.21 null 0.59 benefit 0.20
+  recognised kept  other    23 studies  42 rows  harm 0.39 null 0.13 benefit 0.48
+  recognised kept  all      55 studies 106 rows  harm 0.28 null 0.40 benefit 0.32
+G. Leave one study out, planned frame: range of the primary score
+  lowest 0.602 highest 0.635; below 0.60 in 0 of 53 cases

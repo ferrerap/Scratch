@@ -1,0 +1,41 @@
+row_id,lane,access,reported_direction,effect_sign,quote
+H-086,health,abstract,down,harm,part-time registered nurse staffing has declined
+N-041,other,abstract,up,harm,significantly lower quality on some dimensions (fewer installation commitments met and longer delays in resolving reported service problems)
+H-120,health,abstract,null,null,"the IRF PPS had little or no impact on costs in other sites of care, mortality, or the rate of return to community residence"
+H2-128,health,fulltext,down,benefit,Total spending on maternity care decreased by US$328 (5 percent) per pregnancy
+N-032,other,abstract,up,benefit,vendors consistently staff FP projects with better trained personnel because they face the most risk on these contracts
+N-038,other,abstract,down,benefit,"incentive regulation is associated with significantly higher service quality on several dimensions (e.g., more rapid installation of new telephone service, fewer trouble reports, and increased customer satisfaction)"
+N2-021,other,fulltext,up,benefit,incentivized units had 9.4 log points higher revenue than controls
+H2-057,health,abstract,up,harm,"An increase in examination expenses of ¥44.90 (95% CI, ¥19.11 to ¥70.68) was found in the pilot group versus the control group"
+H-064,health,abstract,null,null,"Observed rates of all-cause mortality, cardiovascular mortality, and myocardial infarction in 2011 and 2012 were consistent with expected rates."
+N2-039,other,fulltext,up,benefit,appears to increase job placements for more readily employable workers
+H-123,health,abstract,down,benefit,Program participation was associated with a decrease in total 30-day post-acute care payments
+H2-113,health,abstract,null,null,We did not find consistent evidence that Maryland's hospital global budget program was associated with reductions in hospital use or increases in primary care visits
+H2-066,health,abstract,up,harm,NHIS insured clients exposed to capitation had 10 percentage points higher probability of encountering out-of-pocket payments than their unexposed counterparts
+N-001,other,fulltext,up,harm,changing lawyer compensation from an hourly to a flat fee basis led to defendants being 11% more likely to be convicted and 37% more likely to be incarcerated
+N2-003,other,abstract,down,benefit,I find that public defenders reduce the probability of any prison sentence by 22% and the length of prison sentences by 10%.
+H-059,health,abstract,null,null,The analysis found no statistically significant average treatment effect of PARHM participation on either risk-adjusted readmission or in-hospital mortality rates across multiple robust model specifications.
+H2-092,health,abstract,null,null,initial reductions in inpatient expenses were followed by a steeper upward trend
+H-093,health,abstract,null,null,"we conclude that Medicaid managed care had virtually no causal effect on, prenatal care use, birth outcomes, and cesarean section"
+N2-034,other,abstract,down,harm,time on market (TOM) is shorter by about 80 days and the sale‐list price ratio is smaller by about 2.4% for properties listed with online agencies
+H-085,health,abstract,null,null,full-time registered nurse staffing has remained unchanged
+H2-018,health,abstract,up,benefit,we find a significant shift of inpatient utilization and expenditure from OOC hospitals to county hospitals
+N2-040,other,fulltext,null,null,it did not affect job duration
+N-085,other,abstract,up,harm,injury risk increases substantially when blue‐collar (manual) workers become paid by piece rates and bonuses
+H2-063,health,abstract,down,benefit,"examination and consultation fees were reduced by 23% (95% CI: -0.41 to -0.05, p < 0.05)"
+H-033,health,abstract,null,null,There was little or no change in mortality and readmission rates.
+H-112,health,fulltext,null,null,"FHG and FHO physicians were similar for annual eye examination, prescription of angiotensin-converting-enzyme inhibitors (or angiotensin II receptor blockers), and patients’ risk of avoidable diabetes-related hospitalizations."
+N-015,other,fulltext,down,benefit,public defenders reduce the murder conviction rate by 19%
+N2-047,other,fulltext,up,harm,results in a significant increase (30%) of operator reported failure rate
+H2-083,health,abstract,down,harm,Reduced provision also occurred for guideline-recommended process quality services
+H2-123,health,fulltext,null,null,"Hospitalization charges increased for ischemic stroke (Ptrend <0.0001), remained constant for congestive heart failure (Ptrend=0.1), and decreased for AMI (Ptrend=0.0005)"
+N-002,other,fulltext,up,harm,changing lawyer compensation from an hourly to a flat fee basis led to defendants being 11% more likely to be convicted and 37% more likely to be incarcerated
+N-031,other,abstract,up,benefit,"the incentive structure of FP contracts motivates a vendor to be more efficient in the software development process, which results in higher quality as compared to projects executed under a T&M contract"
+H-099,health,abstract,down,harm,"Preventive dental services and practices without treatment (visits, diagnostic radiography, and referrals) decreased"
+H2-104,health,fulltext,down,benefit,"The DIP payment reform resulted in a significant decrease of total expenditure per case in the entire sample (5.5%, P < 0.01)"
+H2-065,health,abstract,down,benefit,"the 30-day readmission rate decreased by 1% (95% CI: -0.01 to -0.00, p < 0.01)"
+N-021,other,fulltext,null,null,Both private non-directed and PDSO clients faced the same rate of imprisonment (15-16 per cent)
+N2-046,other,abstract,up,benefit,Our results are consistent with two mechanisms for reliability improvement under PBC: more frequent scheduled maintenance and better care performed in each maintenance event.
+H-043,health,abstract,down,benefit,"a 4.12% (95% CI, 1.89%-6.35%) reduction in in-hospital mortality"
+H2-008,health,abstract,null,null,the in-hospital death rate did not increase
+H2-042,health,abstract,up,harm,"The capitation-based model sometimes increases avoidable hospitalizations due to angina (by 7 per 100,000 patients) and congestive heart failure (40 per 100,000) relative to the blended-FFS-based model"

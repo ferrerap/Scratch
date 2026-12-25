@@ -9,10 +9,10 @@ A second AI opinion is not ground truth. Where a mark rests on something firmer 
 | Dimension | Mark | What it rests on |
 |---|---|---|
 | Correctness | **Pass**, with one part not assessed | See below |
-| Completeness | **Pass**, with a minor concern | The memo answers the four required questions, links its evidence and gives a handoff. Eight checkpoints were published 18 to 25 minutes apart. Concern: one analysis script needs a second input file that its usage line does not mention |
+| Completeness | **Pass**, with a minor concern | The memo answers the four required questions, links its evidence and gives a handoff. Eight checkpoints were committed 18 to 25 minutes apart (repository timestamps). Concern: one analysis script needs a second input file that its usage line does not mention |
 | Reasoning | **Pass** | Weak results are stated next to strong ones. The run said openly that its second plan had not named the key question as a main test, then tested that question alone on a fresh sample with a pass mark set first. Results noticed after seeing data are labelled. One claim was withdrawn |
 | Judgement | **Concern**, minor | The owner asked for the strongest two or three lines; the run pursued five. Two of the five grew out of the main line and are the ones today's work builds on, so the cost was breadth, not wasted effort. Effect sizes were never collected, so no finding says how much |
-| Autonomy | **Pass**, with a concern | The run needed no intervention, kept to three agents and closed with a verified checkpoint. Concern: in a few cases its agents used another copy of a paper after a site refused access. The run logged this itself |
+| Autonomy | **Pass**, with a concern | The run closed with a verified checkpoint and a memo, and by its own ledger ran at most three agents at once. That ledger was not independently checked. Concern: in a few cases its agents used another copy of a paper after a site refused access. The run logged this itself |
 | Efficiency | **Not assessed** | 8.4 million agent tokens were observed. There is no baseline to compare with |
 | Overall | **Pass with concerns** | |
 

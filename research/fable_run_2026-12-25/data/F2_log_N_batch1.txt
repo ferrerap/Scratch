@@ -1,0 +1,165 @@
+04:19:49 N1 | query: flat fee versus hourly attorney compensation indigent defense outcomes | page 1
+04:19:50 N2 | query: legal aid fixed fees lawyers effort outcomes | page 1
+04:19:51 N3 | query: cost-plus versus fixed-price contracts performance quality | page 1
+04:19:53 N4 | query: time and materials fixed price software contracts quality | page 1
+04:20:08 N1r1 | query: flat fee attorney compensation incentives case outcomes criminal defense | page 1
+04:20:09 N2r1 | query: standard fees legal aid empirical incentives contracts | page 1
+04:20:10 N2r2 | query: criminal defence lawyers fixed payments plea bargaining incentives | page 1
+04:20:11 N3r1 | query: contract type cost overrun cost-plus fixed-price empirical evidence procurement | page 1
+04:20:12 N4r1 | query: software outsourcing contract type vendor profit fixed price empirical | page 1
+04:20:17 N5 | query: price cap regulation service quality rate-of-return | page 1
+04:20:17 N6 | query: incentive regulation electricity distribution service quality | page 1
+04:20:19 N7 | query: piece rate versus hourly pay quality field experiment | page 1
+04:20:20 N8 | query: commission versus salary sales compensation customer outcomes | page 1
+04:20:25 N9 | query: financial advisers commission ban fee-based advice quality | page 1
+04:20:30 N10 | query: real estate agents flat fee commission outcomes | page 1
+04:20:36 N11 | query: per diem versus fixed payment contracts social services providers outcomes | page 1
+04:20:37 N12 | query: fixed-price contracts defense procurement quality schedule | page 1
+04:20:38 N13 | query: pay per mile versus hourly pay truck drivers safety | page 1
+04:20:43 N14 | query: flat-rate pay mechanics hourly repair quality | page 1
+04:20:44 N15 | query: highway construction contracts lump sum unit price cost-plus quality delays | page 1
+04:20:49 N16 | query: piece rates agriculture workers injuries quality | page 1
+04:20:50 N17 | query: home care workers paid per visit versus per hour quality | page 1
+04:21:17 N5r1 | query: incentive regulation telephone service quality price caps states empirical | page 1
+04:21:22 N6r1 | query: revenue cap electricity distribution outages empirical panel | page 1
+04:21:23 N7r1 | query: piece rates productivity fixed wages field experiment workers firm | page 1
+04:21:25 N7r2 | query: switch from piece rate to time wage productivity quality defects | page 1
+04:21:26 N8r1 | query: salesperson compensation plan change from commission to fixed salary field evidence | page 1
+04:21:27 N9r1 | query: natural experiment loan officers fixed salary commission volume incentives lending | page 1
+04:21:29 N10r1 | query: discount brokers flat-fee real estate listing sale price time on market | page 1
+04:21:30 N11r1 | query: foster care child welfare performance-based or lump sum contracting case rate reimbursement effects | page 1
+04:21:31 N11r2 | query: job training or prison contracts per diem payment provider recidivism length of stay | page 1
+04:21:33 N12r1 | query: defense acquisition contract type cost growth schedule delay regression | page 1
+04:21:34 N13r1 | query: driver compensation method taxi bus fixed wage per passenger accidents | page 1
+04:21:35 N13r2 | query: truck driver pay method hours of work crashes empirical | page 1
+04:21:37 N14r1 | query: auto repair mechanics commission rates incentives | page 1
+04:21:39 N15r1 | query: lump sum versus unit price contracts road construction econometric | page 1
+04:21:44 N15r2 | query: design-build versus design-bid-build highway projects cost time matched comparison | page 1
+04:21:46 N16r1 | query: piece rate pay health injury panel | page 1
+04:21:48 N16r2 | query: farm workers piece rate hourly wage productivity quality harvest | page 1
+04:21:49 N17r1 | query: homecare workers payment per visit time wage continuity | page 1
+04:22:56 N1 | title lookup of candidate: An analysis of the performance of federal indigent defense counsel
+04:22:59 N1 | title lookup of candidate: Appointed counsel for indigent criminal appellants: does compensation influence effort
+04:23:00 N1 | title lookup of candidate: Compensation and incentives in public defense flat fee
+04:23:01 N2 | title lookup of candidate: Incentives, criminal defence lawyers and plea bargaining
+04:23:06 N2 | title lookup of candidate: Changing incentives in the provision of civil legal aid lawyers
+04:23:07 N2 | title lookup of candidate: Public defence solicitors fixed payments summary legal assistance Scotland
+04:23:20 N3 | title lookup of candidate: Regulatory contracts and cost efficiency Italian local public transport
+04:23:21 N3 | title lookup of candidate: Yardsticks on the road: regulatory contracts and cost efficiency in the Norwegian bus industry
+04:23:34 N3 | title lookup of candidate: Ownership, contractual practices and technical efficiency: the case of urban public transport in France
+04:23:39 N3 | title lookup of candidate: The relation of audit contract type to audit fees and hours
+04:24:04 N3 | title lookup of candidate: Evaluating alternative policy responses to franchise failure passenger rail
+04:24:05 N4 | title lookup of candidate: Contracts in offshore software development: an empirical analysis
+04:24:10 N4 | title lookup of candidate: On vendor preferences for contract types in offshore software projects
+04:24:10 N5 | title lookup of candidate: Incentive regulation and telecommunications service quality
+04:24:15 N5 | title lookup of candidate: The impact of state incentive regulation on the U.S. telecommunications industry
+04:24:16 N5 | title lookup of candidate: Trouble reports as an indicator of service quality: the influence of competition, technology, and regulation
+04:24:17 N5 | title lookup of candidate: Local telephone quality-of-service: a framework and empirical analysis
+04:24:18 N5 | title lookup of candidate: The effect of incentive regulation on infrastructure modernization: local exchange companies
+04:24:19 N5 | title lookup of candidate: Impact of alternative forms of state regulation of AT&T on direct-dial long distance telephone rates
+04:24:20 N6 | title lookup of candidate: Incentive regulation and investment: evidence from European energy utilities
+04:24:21 N6 | title lookup of candidate: Alternative regulatory methods and firm efficiency: stochastic frontier evidence electricity
+04:24:26 N7 | title lookup of candidate: The consequences of a piece rate on quantity and quality: evidence from a field experiment
+04:24:27 N7 | title lookup of candidate: Carrots that look like sticks: toward an understanding of multitasking incentive schemes
+04:24:27 N7 | title lookup of candidate: Incentive effect of piece-rate contracts: evidence from two small field experiments
+04:24:28 N7 | title lookup of candidate: The last American shoe manufacturers: decreasing productivity and increasing profits in the shift from piece rates to continuous flow production
+04:24:29 N7 | title lookup of candidate: Piece rates, fixed wages, and incentive effects: statistical evidence from payroll records
+04:24:34 N7 | title lookup of candidate: Performance pay and productivity of low- and high-ability workers
+04:24:39 N8 | title lookup of candidate: Loan prospecting and the loss of soft information
+04:24:40 N8 | title lookup of candidate: Perverse incentives at the banks? Evidence from a natural experiment
+04:24:41 N8 | title lookup of candidate: Base salaries and commission versus commission-only turnover sales representatives
+04:24:42 N13 | title lookup of candidate: The war for the fare: how driver compensation affects bus system performance
+04:24:42 N13 | title lookup of candidate: Associations between heavy-vehicle driver compensation methods, fatigue-related driving behavior, and sleepiness
+04:24:43 N13 | title lookup of candidate: Safe rates and unpaid labour: Non-driving pay and truck driver work hours
+04:24:44 N13 | title lookup of candidate: Assessing the determinants of safety in the trucking industry
+04:24:44 N16 | title lookup of candidate: Performance pay and workplace injury: panel evidence
+04:24:45 N16 | title lookup of candidate: A test for moral hazard in the labor market: contractual arrangements, effort, and health
+04:24:46 N11 | title lookup of candidate: Moving toward performance-based, managed care contracting in child welfare
+04:24:47 N11 | title lookup of candidate: Market-based disparities in foster care service provision
+04:24:47 N11 | title lookup of candidate: Funding special education by capitation: evidence from state finance reforms
+04:24:48 N11 | title lookup of candidate: The impact of fiscal incentives on student disability rates
+04:24:49 N11 | title lookup of candidate: The impact of intergovernmental incentives on disability rates and special education spending
+04:24:49 N12 | title lookup of candidate: Impact of contract type and program phase on defense cost growth
+04:24:50 N12 | title lookup of candidate: Fixed-price development contracts defense program outcomes matched
+04:24:51 N15 | title lookup of candidate: Design-build contracts public procurement productivity empirical Sweden
+04:25:46 N8 | title lookup of candidate: An empirical analysis of continuing improvements following the implementation of a performance-based compensation plan
+04:25:47 N8 | title lookup of candidate: Contextual analysis of performance impacts of outcome-based incentive compensation
+04:25:47 N8 | title lookup of candidate: Performance pay salespeople hourly to commission retail store productivity
+04:25:48 N1 | title lookup of candidate: Performance pay and judicial production: evidence from Spain
+04:25:48 N10 | title lookup of candidate: Antitrust implications of home seller outcomes when using flat-fee real estate agents
+04:25:49 N15 | title lookup of candidate: Bid takers or market makers? Unit price contracts bidding Florida highway
+04:25:50 N15 | title lookup of candidate: Scaling auctions as insurance: a case study in infrastructure procurement
+04:25:50 N15 | title lookup of candidate: Alternative contracting method performance in U.S. highway construction
+04:25:51 N15 | title lookup of candidate: Analysis of lump-sum contracts performance transportation projects
+04:25:51 N12 | title lookup of candidate: Contract type and cost growth Afghanistan construction cost-plus-fixed-fee firm-fixed-price
+04:25:56 N12 | title lookup of candidate: Avoiding terminations, single-offer competition, and costly changes with fixed-price contracts
+04:26:01 N12 | title lookup of candidate: Incentive versus cost-plus contracts in defense procurement
+04:26:02 N12 | title lookup of candidate: Are cost-plus defense contracts justifiably out of favor
+04:26:02 N3 | title lookup of candidate: Evidence of cost growth under cost-plus and fixed-price contracting
+04:26:03 N4 | title lookup of candidate: Impact of formal controls on client satisfaction and profitability in strategic outsourcing contracts
+04:26:04 N4 | title lookup of candidate: Contract design choices and the balance of ex ante and ex post transaction costs in software development outsourcing
+04:26:08 N5 | title lookup of candidate: The effects of regulation and competition on the price of AT&T intrastate telephone service
+04:26:09 N5 | title lookup of candidate: Price cap regulation airports service quality delays empirical
+04:26:09 N5 | title lookup of candidate: Water utilities price cap leakage rate-of-return Italy empirical
+04:26:10 N7 | title lookup of candidate: Piece-rate incentives teams garment factory switch hourly
+04:26:11 N7 | title lookup of candidate: Productivity and extrinsic incentive data entry piece rate fixed wage India
+04:26:11 N11 | title lookup of candidate: HomeRebuilders demonstration evaluation foster care
+04:26:12 N11 | title lookup of candidate: Census-based special education funding reform enrollment classification
+04:26:46 ACCESS: apps.dtic.mil 403 - stopped for that source; conference.iza.org proxy 502, fhwa.dot.gov 500 - not retried
+04:26:47 N12 | title lookup of candidate: Contracting in conflict zones construction Afghanistan cost-plus fixed-price Defense Acquisition Research Journal
+04:26:52 N5 | title lookup of candidate: The impact of state price and entry regulation on intrastate long distance telephone rates
+04:27:05 N5 | title lookup of candidate: Incentive regulation telecommunications investment digital switches fiber states LECs
+04:27:05 N7 | title lookup of candidate: Time rates to piece rates textile factory Argentina absenteeism
+04:27:06 N10 | title lookup of candidate: Real estate broker commission rebates or fixed fee broker effort sale outcomes
+04:28:13 N1r2 | query: appointed counsel payment reform sentence length attorney pay effect | page 1
+04:28:13 N3r2 | query: transit operators contract type cost efficiency fixed-price cost-plus panel | page 1
+04:28:27 N4r2 | query: fixed price time and materials project performance outcomes IT services data | page 1
+04:28:32 N5r2 | query: price cap versus rate of return regulation effect on prices investment telecommunications empirical | page 1
+04:28:32 N6r2 | query: performance-based regulation outage duration utilities United States | page 1
+04:28:33 N8r2 | query: sales incentives introduction employees fixed wage natural experiment customer service quality | page 1
+04:28:34 N9r2 | query: brokers commission versus fee advisers client portfolio performance conflicts | page 1
+04:28:34 N10r2 | query: realtor compensation percentage commission versus fixed fee house price effect | page 1
+04:28:35 N12r2 | query: fixed-price cost-reimbursement contracts federal procurement performance outcomes | page 1
+04:28:36 N14r2 | query: maintenance technicians piece rate time rate workmanship | page 1
+04:28:36 N17r2 | query: home health aides nurses per visit pay salary piece rate productivity | page 1
+04:28:57 N13 | title lookup of candidate: Safety pays crash risk truck driver compensation hourly mileage J.B. Hunt
+04:28:58 N13 | title lookup of candidate: Commercial driver compensation methods and crash case-control heavy vehicle drivers
+04:28:58 N16 | title lookup of candidate: Fishing crew share versus wage injuries
+04:28:59 N7 | title lookup of candidate: Performance pay and productivity evidence sorting piece rate switch Norway OR Sweden OR Denmark firm slaughter
+04:29:00 N7 | title lookup of candidate: Payment schemes and productivity: piece rate team bonus fixed wage plywood production
+04:29:00 N7 | title lookup of candidate: Productivity, quality piece rate online workers randomized fixed payment
+04:29:05 N8 | title lookup of candidate: Retail store sales commissions introduction hourly wage electronics
+04:29:09 N4 | title lookup of candidate: Hourly versus fixed-price contracts online labor market project outcomes
+04:29:10 N3 | title lookup of candidate: Contracting for infrastructure projects with fixed price versus unit price performance quality rail
+04:29:11 N12 | title lookup of candidate: Government R&D contracts cost-plus fixed-price innovation outcomes
+04:29:12 N2 | title lookup of candidate: Lawyers' fees tariff reform litigation Germany OR Italy OR Israel hourly flat empirical settlement
+04:29:12 N2 | title lookup of candidate: Hourly fees versus flat fees lawyers settlement empirical
+04:29:13 N10 | title lookup of candidate: Internet real estate agents upfront fee
+04:29:13 N9 | title lookup of candidate: Insurance brokers fee-based versus commission compensation Finland OR Norway OR Denmark
+04:29:14 N11 | title lookup of candidate: Homeless shelter providers per diem funding incentives length of stay
+04:29:15 N11 | title lookup of candidate: Student funding enrollment-based grants university funding formula per student quality
+04:29:15 N11 | title lookup of candidate: Block grant versus matching grant welfare caseload spending state natural experiment
+04:29:46 N4 | title lookup of candidate: Contract Choice, Moral Hazard, and Performance Evaluation: Evidence from Online Labor Markets
+04:29:51 N13 | title lookup of candidate: Truck Driver Compensation and Crash Risk
+04:29:56 N8 | title lookup of candidate: Working without a net: Time, performance, and turnover under maximally contingent rewards
+04:29:56 N8 | title lookup of candidate: Bonuses versus commissions: a field study
+04:29:57 N5 | title lookup of candidate: Incentive regulation and productive efficiency in the U.S. telecommunications industry
+04:29:57 N5 | title lookup of candidate: Regulatory regimes and efficiency in U.S. local telephony
+04:29:58 N5 | title lookup of candidate: Productivity growth and regulation in U.S. local telephony
+04:30:02 N5 | title lookup of candidate: Local telephone pricing: competitive forces at work
+04:30:07 N5 | title lookup of candidate: The effects of incentive regulation in the telecommunications industry: a survey
+04:30:46 ACCESS: muse.jhu.edu captcha - Levitt & Syverson 2008 skipped; eprints.qut.edu.au connection reset - not retried
+04:30:48 N1 | title lookup of candidate: How Much Difference Does the Lawyer Make? The Effect of Defense Counsel on Murder Case Outcomes
+04:30:49 N12r3x | query: zz | page 1
+
+=== CLOSING NOTES ===
+Title lookups used candidates from web search, review reference lists and background knowledge.
+"N12r3x | query: zz" was a stray test call, not a search.
+INCLUDED PER QUERY: N1 4; N2 2; N3 5; N4 3; N5 6; N6 2; N7 6; N8 1; N9 0; N10 1; N11 3; N12 0; N13 2; N14 0 (Lazear 2000 counted under N7); N15 2; N16 3; N17 0. Total 40 studies, 88 rows (cap reached).
+First pass kept to 4 per query; 5 places left were then filled one at a time across N3, N5, N7, N5, N7 without regard to results.
+ELIGIBLE BUT LEFT OUT BY THE 40 CAP: Majumdar 1997 (10.1086/209731), Resende 2000 (10.1093/oep/52.3.447), Uri 2001 (10.1080/15140326.2001.12040562), Freeman & Kleiner 2005 (10.1111/j.0019-8676.2005.00385.x), Deller & Gallino 2026 (10.1111/1475-679x.70049; partly lab).
+EXCLUDED, design too weak (no handling of contract choice): Jaszkowiak 2012 (OpenAlex W84485938), Hoff et al. 2016 (W2626135161), CSIS/Sanders 2015, Kudo & Belzer 2019.
+EXCLUDED, direction or pay change unclear: Kwak 2010, Korea automobile distributor 2005, Japanese auto sales firm 2007 (commission formula change only).
+DESIGN FLAGS IN CSV NOTES: Gopal 2010, Wang 2022, Mikowati 2023, Palmrose 1989 (handling of contract choice not stated / cross-sectional); McBeath 2007 (contract partly performance-tied).
+ACCESS: chicagofed.org 404; sv.uio.no 404. Neither retried.
+ACCESS RULE LAPSES (both by me): (1) muse.jhu.edu article page was requested a second time after the first request had returned a captcha page not yet noticed; a DOJ-hosted page was also requested in the same batch as the first. Levitt & Syverson 2008 is not in the CSV. (2) After apps.dtic.mil refused AD1015755 the scholar.afit.edu landing page for Hoff et al. was opened. Hoff et al. is not in the CSV.

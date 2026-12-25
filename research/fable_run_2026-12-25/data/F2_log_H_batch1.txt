@@ -1,0 +1,25 @@
+LANE H log. Start 04:19 UTC, end about 04:29 UTC. Stopped at the 40-study cap.
+SELECTION RULE USED: 16 queries screened first (top 25 each), then eligible studies taken round-robin in returned order (1st eligible per query, then 2nd, then 3rd) until 40, so that all queries are covered. Where several papers cover one reform and outcome, one was kept. Studies whose unit moves only from cost incurred to a set price per visit/day (same category both sides) ranked last.
+QUERIES (included)
+H1 fee-for-service to capitation physicians effect (3)
+H2 salaried versus fee-for-service physicians quality (1) | rephrase: salary to fee-for-service change physicians natural experiment | physicians switched from salary to fee-for-service productivity visits panel | EXTRA third rephrase, one over the limit of two: physician compensation change from fee-for-service to salary effect on services (nothing included from it). Barro-2003 came from the 2nd rephrase.
+H3 capitation payment primary care reform outcomes (3) | rephrase: primary care physicians paid by capitation versus fee-for-service quasi-experimental | change from fee-for-service to capitation general practitioners before after comparison
+H4 prospective payment system introduction quality of care outcomes (3)
+H5 per diem to case-based hospital payment reform effect (3)
+H6 diagnosis-related groups introduction mortality readmission (3) | rephrase: DRG payment hospital mortality readmission difference-in-differences
+H7 global budget hospital payment effect quality (3)
+H8 bundled payment dialysis prospective payment outcomes (3)
+H9 home health prospective payment visits outcomes (3) | rephrase: home health agencies payment change per episode utilization effect Medicare
+H10 nursing home prospective payment staffing quality (2) | rephrase: nursing home case-mix Medicaid reimbursement change staffing quality panel
+H11 Medicaid managed care capitation mandate health outcomes (3)
+H12 dentist remuneration fee-for-service capitation salaried (2)
+H13 blended payment physicians mixed remuneration effect (2) | rephrase: mixed remuneration reform specialists Quebec physicians services | physicians switching payment model fee-for-service blended capitation effect
+H14 cost-based reimbursement to prospective payment effect (2)
+H15 episode-based payment post-acute care outcomes (2)
+H16 payment reform capitation hospital effect China Thailand (2)
+EXCLUDED AS CROSS-SECTIONS WITHOUT A DESIGN (rule applied whatever the result):
+ 10.1007/s11999-017-5229-5 (lumbar surgery, military salaried v civilian FFS), 10.1001/jamasurg.2017.0077 (carotid, same), 10.1001/jamanetworkopen.2025.46213 (low-value surgery, same), 10.1017/cjn.2022.259 (Canadian spine surgeons), 10.1111/1475-6773.00112 (switching physicians), 10.1503/cmaj.081316, 10.1371/journal.pgph.0002423, W1556994109 (86 clinics), W75586981 (home health HMO v FFS), 10.1111/1475-6773.022 (nursing home costs), 10.1093/heapol/czh020. The first three are large and case-mix adjusted: reconsider if a looser rule is wanted.
+EXCLUDED OTHER: 10.1016/j.socscimed.2023.115921 (pay for performance main change); 10.1002/jae.2840 (structural prediction); W7135753035 (dentists, activity-based pay; old basis not clear from abstract); 10.37871/jbres1471 (provider replaced, no comparison); 10.1002/hpm.70149 (starting basis unclear); 10.1176/ps.35.5.456 (comparison not described); W2993856808 (same reform as Krasnik-1990); 10.1111/1475-6773.12713 (same reform as other dialysis papers, no comparison); per-visit rate demonstration W/o category change (1994, 1997 home health).
+ELIGIBLE BUT NOT REACHED (cap): 10.1177/089686080402400611; W2418229887 (pharmacists, capitation); 10.1002/hec.4773; 10.3389/fpubh.2025.1638346; 10.1186/s12913-019-4083-4; 10.1016/j.socscimed.2019.112590; 10.1002/hec.4531; 10.1016/j.ssmhs.2026.100286; 10.1016/j.ekir.2016.12.004; 10.1111/j.1475-6773.2003.00188.x; 10.1111/1475-6773.028; W1536062139; 10.1111/1475-6773.14348; 10.1111/j.1475-6773.2008.00842.x; 10.1007/s10198-021-01348-3; 10.1016/j.socscimed.2025.118849; 10.1002/hec.4872; 10.1111/j.1475-6773.2009.00968.x; 10.1086/729337; 10.1111/j.1475-6773.2006.00546.x; 10.1136/bmjopen-2018-024807; 10.3390/healthcare13192424; 10.1186/s12913-019-4581-4; 10.4314/aamed.v16i1.2
+ACCESS: NBER w10017 pdf 403 (stopped; abstract used). Wiley pdf for Cook-2007 403 (stopped; abstract used). Bamimore-2020: no abstract in OpenAlex, open repository manuscript read (abstract page only). All others: OpenAlex abstract. Author names and journal details from OpenAlex metadata.
+CODING FLAGS: Louis-1999 basis_old not in abstract; Kaestner-2002 coded null per authors' conclusion (raw association unfavourable for low birth weight and preterm birth); Cook-2007 emergency room gap direction unclear; Zhang-2007 old and new share one category; Lewis-1987 and Kanda-1991 measure nursing homes while the pay unit changed for hospitals; many before/after payment details come from general knowledge (said in notes).

@@ -13,18 +13,18 @@
 
 ## 1. What we learned that changes our understanding
 
-**The main finding does not depend on which model judges.** Two blind Fable coders redid the judgement "does the provider gain by neglecting this outcome?". On a scale where 0.50 is chance and 1.00 is perfect, the prediction scored 0.78 on the sample outside health care and 0.67 on the mostly health-care sample. The pass marks were 0.65 and 0.60. The first model's answers had scored 0.79 and 0.70 on the same studies. LINK_F1
+**The main finding does not depend on which model judges.** Two blind Fable coders redid the judgement "does the provider gain by neglecting this outcome?". On a scale where 0.50 is chance and 1.00 is perfect, the prediction scored 0.78 on the sample outside health care and 0.67 on the mostly health-care sample. The pass marks were 0.65 and 0.60. The first model's answers had scored 0.79 and 0.70 on the same studies. [Findings](https://drive.google.com/file/d/1wKO7DQyulxPvp65gDlBXoxCKzwuMh0JR/view)
 
-**When the basis of pay changes, harm follows the new conflict outside health care.** The test covered 53 studies of a change in what a provider is paid for, such as from fees per item to a fixed sum per case. Outcomes got worse in 40% of cases where the coders judged that neglect now paid more, against 19% elsewhere. The main test scored 0.61 against a pass mark of 0.60 (p = 0.033). LINK_F2
+**When the basis of pay changes, harm follows the new conflict outside health care.** The test covered 53 studies of a change in what a provider is paid for, such as from fees per item to a fixed sum per case. Outcomes got worse in 40% of cases where the coders judged that neglect now paid more, against 19% elsewhere. The main test scored 0.61 against a pass mark of 0.60 (p = 0.033). [Findings](https://drive.google.com/file/d/1R3dtu5vFFWvpdZFBFFYLqp-K6bumrT5d/view)
 - **The pass is fragile.** Five of nine reasonable variations put it under the mark. One example: without four outcomes that measure a company's own efficiency, it scores 0.58.
 - **Outside health care** the score for harm was 0.75 (21 studies): 44% of predicted cases got worse, against 3%. This part holds under every variation tried (0.69 to 0.77).
 - **In health care** the score for harm was 0.53, no better than chance (32 studies). An unplanned look suggests weak study designs are part of the reason: a third of the health-care studies had no comparison group, and they reported harm for almost half of all outcomes whatever the prediction.
 - **Deaths, complications and similar hard results showed no signal** (0.52, 25 studies).
 - **The main rival explanation is not excluded.** Most changes went towards coarser pay, and the coders said "neglect now pays more" for four in five of the quality and service outcomes. So the data cannot tell a change in incentive apart from the simpler claim that quality suffers more often than efficiency after any payment reform.
 
-**About a third of the bottom half's gain is health care.** On two rival sets of estimates, Medicare and Medicaid make up 35% and 31% to 40% of the growth in the US bottom half's income after taxes and transfers since about 1980, against about 15% for everyone. The two sources disagree on how fast that income grew (27% and 76%) but not on this share. Before looking, we expected health care to be most of the gain. It is not. LINK_F3
+**About a third of the bottom half's gain is health care.** On two rival sets of estimates, Medicare and Medicaid make up 35% and 31% to 40% of the growth in the US bottom half's income after taxes and transfers since about 1980, against about 15% for everyone. The two sources disagree on how fast that income grew (27% and 76%) but not on this share. Before looking, we expected health care to be most of the gain. It is not. [Findings](https://drive.google.com/file/d/191dXQxQi-qI0wXwsy48cehdhGOhkxMSt/view)
 
-**Yesterday's calculations reproduce.** All nine stored analysis outputs came out identical when rerun. Nine of ten figures checked in yesterday's memo match them; one could not be traced. LINK_F4
+**Yesterday's calculations reproduce.** All nine stored analysis outputs came out identical when rerun. Nine of ten figures checked in yesterday's memo match them; one could not be traced. [Review](https://drive.google.com/file/d/1An1RAQQSK-04FY0ZBB6SFVi8uQigpMEC/view)
 
 ## 2. Supported, uncertain and contradicted
 
@@ -62,11 +62,16 @@
 
 ## How far to trust this run
 - **Checks.** Plans, pass marks and test code were fixed before any blind coding. One plan was extended after its first batch of studies proved too small; the change was recorded at the time. A second AI reader re-read 40 recorded results, and 37 of the 38 it could settle matched.
-- **Hostile review.** A reviewer running the other model attacked the four findings files. It reproduced the analysis and found no error in the headline numbers. It did find six places where the first draft claimed more than the evidence carries. All six are corrected here. LINK_REVIEW
+- **Hostile review.** A reviewer running the other model attacked the four findings files. It reproduced the analysis and found no error in the headline numbers. It did find six places where the first draft claimed more than the evidence carries. All six are corrected here. [Review](https://drive.google.com/file/d/11H0or55WSJHfBsk105Me116JGjW0QlQG/view)
 - **Main weakness.** Claude models collected, coded and checked the evidence. Fable and Opus are related, so their agreement is weaker evidence than a person's would be.
 - **The review of yesterday's run is not independent.** It was done in the same session with the model switched, so it inherited yesterday's notes. Only the reruns and the blind recoding stand apart from that.
 - **Reading depth.** Most studies were read only as abstracts.
 - **Access.** Agents were told to stop when a site refused. The slips are logged in the checkpoint, and nothing obtained that way is used.
 
 ## Where everything is
-LINKS_BLOCK
+- [Run folder](https://drive.google.com/drive/folders/1ipP0Zf4E0wyKW8bd074dLmEhSazcXNgM): everything from this run. The final checkpoint (CHECKPOINT_fable_04_FINAL.md), the work ledger, the evidence bundle and an index of every file are there
+- Findings: [second judge](https://drive.google.com/file/d/1wKO7DQyulxPvp65gDlBXoxCKzwuMh0JR/view) · [reversed conflict](https://drive.google.com/file/d/1R3dtu5vFFWvpdZFBFFYLqp-K6bumrT5d/view) · [link to shared prosperity](https://drive.google.com/file/d/191dXQxQi-qI0wXwsy48cehdhGOhkxMSt/view) · [review of yesterday's run](https://drive.google.com/file/d/1An1RAQQSK-04FY0ZBB6SFVi8uQigpMEC/view) · [hostile review of all four](https://drive.google.com/file/d/11H0or55WSJHfBsk105Me116JGjW0QlQG/view)
+- Planned test outputs: [second judge](https://drive.google.com/file/d/1SMB2bgAChaZFVROiUOvh6yoJTkmibpCy/view) · [reversed conflict](https://drive.google.com/file/d/1h8QE446tsKsCUjLDmv-WTtNtLmMsrTXR/view) · [unplanned checks](https://drive.google.com/file/d/1pLjVbePJ0dUKVJVEY36g1PtQ1HOpBKcN/view)
+- Human check kit: [instructions](https://drive.google.com/file/d/1idwAt7TCdh3my6tAOecAnkblHp0QX-xs/view) · [sheet for rater 1](https://docs.google.com/spreadsheets/d/1wnPIl8qjm9BaG7yIZH2HA8QCbEgIONj8HlqZ0D0xIyU/edit) · [sheet for rater 2](https://docs.google.com/spreadsheets/d/1YFOnwKefaCRtQRZ9zhMuSq9FSn7dSIpFMqN-U1mmo5M/edit). The key is in the run folder; raters should not open it
+- [Memo of 24 December](https://drive.google.com/file/d/1pIw524SHUSoD9bZrk9MWyeqgcMCq4WhV/view) and [its run folder](https://drive.google.com/drive/folders/1A-y_yshfoLzeOYUyed1rBa_lF_755hAJ)
+- Earlier research and checkpoints were not changed

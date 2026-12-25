@@ -10,3 +10,5 @@
 - 04:24 F4 deterministic check: all stored analysis outputs of 24 December reproduce line for line from stored data and code (L2 holdout, confirm, pool; L4 analyse, robust; L5 analyse with L5_duplicates.txt, strict, final). 9 of 9. L5_analyse needs the second argument (rows to drop); the usage line in the script does not say so.
 - Kit builder (code/F1b_kit_make.py) and scorer written and self-tested; main sample of 60 is fixed by seed and does not depend on the second model's codes.
 - F2 scripts self-tested on synthetic data only.
+- 04:28 F2 health collector done: 40 studies, 130 rows, 39 abstract-only; 284,679 tokens (Opus), 8.4 min. Coder B (F1) started 04:28.
+- 04:30 Amendment 1 written (second batch per lane, full text where open). Batch 2 inputs: f2/H/batch1_done.txt, batch1_not_reached.txt; outputs to f2/H2/lane_H2.csv and f2/N2/lane_N2.csv.

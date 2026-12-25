@@ -18,7 +18,7 @@ Fable run, 2026-12-25. Plan: 13_F3_SHARED_PROSPERITY_LINK_PLAN.md. Data: data/F3
 
 ## What it means for the project
 - A third of the bottom half's measured gain since 1980 arrives through health care, the sector where the 24 December evidence found the conflict of interest most often. The tables value that care at cost, so what it is worth to recipients depends on what the spending buys.
-- The bottom half's cash income also grew, by 25% in 39 years. The claim that all of its growth is health care rests on older data and does not hold on these tables.
+- The bottom half's cash income also grew, by 25% in 39 years. So its measured gain is not only health care.
 - Across the whole economy in 2019, health care was 21.0% of consumer spending, education 2.1%, and financial services and insurance 7.9% (Bureau of Economic Analysis, table 2.5.5).
 
 ## Not done

@@ -20,3 +20,6 @@
 - Session counters at 04:43: input 5,642,870; output 2,499,413; cache read 163,635,317; cache write 11,864,169; list-price equivalent 152.98 US dollars (was 120.86 at 04:09).
 - F2 blind file built (deterministic): data/F2_blind.txt, data/F2_key.csv, data/F2_rows.csv. Coder instruction: code/F2_coder_instruction.md.
 - 05:00 Both F1 coders stopped at the cut-off. Coder A's holdout file was complete; scored as a partial result (data/F1_partial_output.txt). Kit built (human_check_kit/). Final checkpoint: checkpoints/CHECKPOINT_fable_02_FINAL.md.
+- 05:05 Published and checked. Drive IDs: final checkpoint 1Wx8ctSaJdR4Zjh588LhOo_v-x6HaTc0d; bundle 1BhQD26RnYbjBD7lDrDtdnFyCHC43esKu; kit instructions 1idwAt7TCdh3my6tAOecAnkblHp0QX-xs; rater sheets (Google Sheets) 1wnPIl8qjm9BaG7yIZH2HA8QCbEgIONj8HlqZ0D0xIyU and 1YFOnwKefaCRtQRZ9zhMuSq9FSn7dSIpFMqN-U1mmo5M; key 17FAizyHnKZcpZ3bQsJvBkQkKWO65IgOz; F1 partial output 1Z3-XmMm8_4HGfNx5k3f64g9SvsPtear6; checkpoint 1 1D7B2Csq5fxKdyoZKPY_82PGkqzg-UJe_; amendment 1m7G_Zwo5hTAKvaGgMNR4r_zEHlbOtUTG.
+- Downloaded copies of the final checkpoint and the bundle match by SHA-256. Rater sheet 1 exported from Drive has 60 rows with the same item text.
+- Nothing is running.

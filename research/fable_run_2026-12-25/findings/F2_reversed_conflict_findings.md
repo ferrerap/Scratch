@@ -48,6 +48,17 @@ The pass mark was 0.60 with p below 0.05 and at least 30 studies.
 - **Other changes at the same time.** Where a coder expected harm, the outcome got worse in 25% of cases when the payment change came with some other change, against 52% when none was stated (18 and 22 studies). An unplanned test gives p = 0.085, or p = 0.004 if recognised studies are kept (23% against 53%). The other changes are a mixed bag: care management, competition, new working methods, a few pay-for-results schemes. Few are safeguards, so this does not show that safeguards work.
 - **Blended pay.** Where the new basis was a blend and a coder expected harm, 67% got worse (8 outcomes, 6 studies), against 36% for a pure basis. Too few to conclude.
 
+## An exploratory look at why health care differs
+This was not planned. Studies were sorted by a keyword rule on their recorded design, with recognised studies kept so that there were enough cases.
+
+| | Studies | Harm where predicted | Harm elsewhere | Score |
+|---|---|---|---|---|
+| Health care, randomised or with a comparison group | 30 | 29% | 13% | 0.57, p = 0.18 |
+| Health care, no comparison group | 17 | 46% | 44% | 0.51, p = 0.51 |
+| Other sectors, randomised or with a comparison group | 24 | 53% | 16% | 0.68, p = 0.022 |
+
+A third of the health-care studies had no comparison group. They reported harm for almost half of all outcomes, whatever the prediction. Among the better-designed health-care studies the pattern points the predicted way but is not established. This is a lead for the next test, not a finding.
+
 ## How fragile the main result is
 | Change | Score | p |
 |---|---|---|

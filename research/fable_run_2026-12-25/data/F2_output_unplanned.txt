@@ -38,3 +38,11 @@ H. Primary test with a stricter permutation: whole studies swap predictions only
   planned frame, benefit by "less": score 0.657 p=0.0064  (studies by number of outcomes {1: 26, 2: 21, 3: 6})
   other sectors, harm by "more": score 0.748 p=0.0110
   health care, harm by "more": score 0.526 p=0.4289
+I. Exploratory: by strength of study design (keyword rule on the recorded design; recognised studies kept to have enough cases)
+   studies by class and sector: {('health', 'comparison group or randomised'): 30, ('health', 'no comparison group'): 17, ('health', 'panel or regression'): 6, ('other', 'comparison group or randomised'): 24, ('other', 'no comparison group'): 7, ('other', 'panel or regression'): 21}
+  health, comparison group or randomised: harm by "more"      30 studies  62 rows  score 0.569 p=0.1788  harm if predicted 0.29, if not 0.13
+  health, no comparison group: harm by "more"                 17 studies  32 rows  score 0.508 p=0.5105  harm if predicted 0.46, if not 0.44
+  health, panel or regression: too few (6 studies)
+  other, comparison group or randomised: harm by "more"       24 studies  44 rows  score 0.681 p=0.0220  harm if predicted 0.53, if not 0.16
+  other, no comparison group: too few (7 studies)
+  other, panel or regression: harm by "more"                  21 studies  37 rows  score 0.830 p=0.0010  harm if predicted 0.70, if not 0.05

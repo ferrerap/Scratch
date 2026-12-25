@@ -66,3 +66,18 @@ for lab,pc,t in (('harm by "more"','p_harm','harm'),('benefit by "less"','p_ben'
     o,pv,g=strat(fr,pc,t); print(f"  planned frame, {lab}: score {o:.3f} p={pv:.4f}  (studies by number of outcomes {g})")
 o,pv,g=strat(fr[fr.lane=='other'],'p_harm','harm'); print(f"  other sectors, harm by \"more\": score {o:.3f} p={pv:.4f}")
 o,pv,g=strat(fr[fr.lane=='health'],'p_harm','harm'); print(f"  health care, harm by \"more\": score {o:.3f} p={pv:.4f}")
+print('I. Exploratory: by strength of study design (keyword rule on the recorded design; recognised studies kept to have enough cases)')
+import re
+def cls(t):
+    t=str(t).lower()
+    if re.search(r'no control|no outside comparison|no comparison|single-group|no separate comparison',t): return 'no comparison group'
+    if re.search(r'random|difference-in-differences|control|comparison|match|propensity|instrument|discontinuity|natural experiment|pilot versus|quasi-experiment|lottery',t): return 'comparison group or randomised'
+    if re.search(r'before-and-after|before-after|interrupted time series|time series',t): return 'no comparison group'
+    return 'panel or regression'
+q['dcls']=q.design.map(cls)
+print('   studies by class and sector:',q.drop_duplicates('study').groupby(['lane','dcls']).size().to_dict())
+for ln in ('health','other'):
+    for k in ('comparison group or randomised','no comparison group','panel or regression'):
+        d=q[(q.lane==ln)&(q.dcls==k)]
+        if d.study.nunique()>=8 and 0<d.harm.sum()<len(d): test(d,f'{ln}, {k}: harm by "more"','p_harm','harm',1000)
+        else: print(f'  {ln}, {k}: too few ({d.study.nunique()} studies)')

@@ -17,7 +17,7 @@
 
 **Redesigning pay moves harm and benefit as predicted, outside health care.** In 53 studies of a change in payment basis, such as from fees per item to a fixed sum per case, outcomes got worse in 40% of cases where the coders judged that neglect now paid more, against 19% elsewhere. They improved in 65% of cases where neglect now paid less, against 26%. The main test scored 0.61 against a pass mark of 0.60 (p = 0.033), so it passed by a hair. LINK_F2
 - **Outside health care** the score was 0.75 (21 studies): harm in 44% of predicted cases against 3%.
-- **In health care** the score for harm was 0.53, no better than chance (32 studies). The question did predict which outcomes improved (0.63).
+- **In health care** the score for harm was 0.53, no better than chance (32 studies). The question did predict which outcomes improved (0.63). An unplanned look suggests weak study designs are part of the reason: a third of the health-care studies had no comparison group, and they reported harm for almost half of all outcomes whatever the prediction.
 - **Flatter pay cut activity but did not reliably harm the outcomes at risk.** After a move to a coarser basis, outcomes that suffer when a provider does too little got worse in 28% of cases and improved in 31%.
 - **Deaths, complications and similar hard results showed no signal** (0.52, 25 studies).
 
@@ -53,7 +53,7 @@
 |---|---|---|---|
 | 1 | Two people complete the human check | Cheap, and both days' main results rest on it | They agree with the AI coders on fewer than 80% of items |
 | 2 | A person re-reads about 40 recorded study results in the papers themselves | Most of the evidence was read as abstracts by AI | Fewer than 90% match |
-| 3 | Test why health care differs. Fix in advance which safeguards count, then compare payment changes with and without them on a fresh set of studies | Decides whether the design rule can be used in the sector that matters most for the bottom half | Harm at the outcomes at risk is as common with safeguards as without |
+| 3 | Repeat the payment-change test in health care on a fresh set of studies, using only studies with a comparison group. Fix in advance which safeguards count, and compare changes with and without them | Decides whether the design rule can be used in the sector that matters most for the bottom half | The question still fails to predict harm in well-designed studies |
 | 4 | Collect effect sizes for the main results | Shows whether the gains are large enough to matter | Effects are small, or large only in weak studies |
 | 5 | Download two public files by hand so the household-budget question can be answered | Ten minutes of a person's time unblocks it | High-conflict sectors are a small share of lower-income budgets |
 

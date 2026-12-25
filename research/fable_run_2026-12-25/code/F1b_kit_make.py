@@ -14,7 +14,8 @@ for f in (BH,BC):
             if m: txt[m.group(1)]=(setting,rev,m.group(2),m.group(3))
 d=pd.read_csv(ROWS,keep_default_na=False); d=d[d.is_cost!='yes'].copy()
 d['study_rec_opus']=d.groupby(['sample','study']).recog_opus.transform('max'); f=d[~d.study_rec_opus.astype(bool)].copy()
-f['opus']=f.neg_opus_A+f.neg_opus_B; f['new']=f.neg_new_A+f.neg_new_B; f['stratum']=f.opus.map({2.:'both yes',0.:'both no',1.:'split'})
+has_new='neg_new_A' in f.columns
+f['opus']=f.neg_opus_A+f.neg_opus_B; f['new']=(f.neg_new_A+f.neg_new_B) if has_new else np.nan; f['stratum']=f.opus.map({2.:'both yes',0.:'both no',1.:'split'})
 def draw(g,n):
     g=g.sample(frac=1,random_state=int(rng.integers(1e9))); out=[]; per={}
     for r in g.itertuples():
@@ -31,7 +32,7 @@ for i,(b,blk) in enumerate(items,1):
     st,rev,oc,gd=txt[b]; r=f.loc[b]
     note='Answer as if the change went the other way round, so that the incentive became stronger.' if rev else ''
     sheet.append([i,st,note,oc,gd,'',''])
-    key.append([i,b,r['sample'],r['study'],blk,r['stratum'],int(r.neg_opus_A),int(r.neg_opus_B),int(r.neg_new_A),int(r.neg_new_B),int(r.harm)])
+    key.append([i,b,r['sample'],r['study'],blk,r['stratum'],int(r.neg_opus_A),int(r.neg_opus_B),(int(r.neg_new_A) if has_new else ('' if 'second_A' not in f.columns or str(r.second_A).strip() in ('','nan') else int(float(r.second_A)))),(int(r.neg_new_B) if has_new else ''),int(r.harm)])
 for k in (1,2):
     w=csv.writer(open(f'{OUT}/human_check_sheet_rater{k}.csv','w',newline='')); w.writerow(['item','setting','note','outcome','better_direction','your_answer_yes_no_unsure','comment_optional']); w.writerows(sheet)
 w=csv.writer(open(f'{OUT}/human_check_KEY_do_not_open_until_done.csv','w',newline='')); w.writerow(['item','bid','sample','study','block','stratum','opus_A_yes','opus_B_yes','second_model_A_yes','second_model_B_yes','study_found_harm']); w.writerows(key)

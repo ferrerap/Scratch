@@ -19,3 +19,4 @@
 - 04:44 STOP RULE TRIGGERED. Session metadata now reads rate-limit type "seven_day_overage_included", status "allowed_warning" (was "seven_day", "allowed" at 04:09). Overage still not in use. Per the launch record no new work is started: other-sectors batch 2, F2 blind coding, the sign audit, F3 and the red team are NOT run. The two F1 coders already running are allowed to finish, with a cut-off at 05:00 UTC.
 - Session counters at 04:43: input 5,642,870; output 2,499,413; cache read 163,635,317; cache write 11,864,169; list-price equivalent 152.98 US dollars (was 120.86 at 04:09).
 - F2 blind file built (deterministic): data/F2_blind.txt, data/F2_key.csv, data/F2_rows.csv. Coder instruction: code/F2_coder_instruction.md.
+- 05:00 Both F1 coders stopped at the cut-off. Coder A's holdout file was complete; scored as a partial result (data/F1_partial_output.txt). Kit built (human_check_kit/). Final checkpoint: checkpoints/CHECKPOINT_fable_02_FINAL.md.

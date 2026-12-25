@@ -1,0 +1,30 @@
+rows 322 | second-model coder A against each first-model coder, agreement/kappa (first-model A against B in brackets):
+  payer              0.98/0.90  0.98/0.90   [0.98/0.91]
+  enforced           0.91/0.63  0.90/0.57   [0.98/0.88]
+  measured           0.88/0.75  0.88/0.75   [0.91/0.81]
+  user_judge         0.71/0.35  0.73/0.52   [0.70/0.45]
+  gain_from_neglect  0.89/0.78  0.90/0.79   [0.94/0.87]
+  forecast           0.77/0.63  0.80/0.68   [0.85/0.76]
+  recognised         0.95/0.26  0.96/0.48   [0.96/0.50]
+share coded yes: second-model A 0.39, first model 0.45 | rows recognised by second-model A 11 (studies 4), by first model 20
+== holdout, non-cost rows, studies no coder recognised: 79 studies, 229 rows, weighted harm rate 0.27
+  Neglect (new A)   0.670 [0.59,0.74] p=0.0005  harm if yes 0.46, if no 0.16
+  Forecast (new A)  0.654 [0.56,0.73] p=0.0005  harm if yes 0.55, if no 0.19
+  Neglect (opus)    0.698 [0.61,0.77] p=0.0005  harm if yes 0.45, if no 0.13
+  Forecast (opus)   0.666 [0.59,0.74] p=0.0005  harm if yes 0.62, if no 0.19
+== holdout, 24 December frame: 81 studies, 234 rows, weighted harm rate 0.27
+  Neglect (new A)   0.658 [0.58,0.74] p=0.0010  harm if yes 0.44, if no 0.17
+  Forecast (new A)  0.653 [0.57,0.74] p=0.0010  harm if yes 0.55, if no 0.19
+== holdout fulltext: 53 studies, 166 rows, weighted harm rate 0.21
+  Neglect (new A)   0.698 [0.60,0.79] p=0.0010  harm if yes 0.38, if no 0.10
+  Neglect (opus)    0.725 [0.65,0.81] p=0.0010  harm if yes 0.38, if no 0.08
+== holdout abstract: 26 studies, 63 rows, weighted harm rate 0.39
+  Neglect (new A)   0.671 [0.53,0.79] p=0.0040  harm if yes 0.67, if no 0.28
+  Neglect (opus)    0.684 [0.55,0.82] p=0.0020  harm if yes 0.61, if no 0.24
+where they differ (first-model coders x second-model A): rows, studies, weighted harm rate
+  first model both no  second model no : 115 rows  57 studies, harm 0.12
+  first model both no  second model yes:   4 rows   3 studies, harm 0.00
+  first model both yes second model no :  17 rows  13 studies, harm 0.41
+  first model both yes second model yes:  79 rows  37 studies, harm 0.47
+  first model split    second model no :  10 rows   6 studies, harm 0.27
+  first model split    second model yes:   4 rows   2 studies, harm 0.80

@@ -1,0 +1,61 @@
+item,bid,sample,study,block,stratum,opus_A_yes,opus_B_yes,second_model_A_yes,second_model_B_yes,study_found_harm
+1,y076,confirm,Focacci-2026-paytoquit,main,both no,0,0,,,0
+2,x192,holdout,Gigengack-2026-Dutchbundle,main,both no,0,0,0,,0
+3,y054,confirm,Grosch-2022-tournament,main,split,1,0,,,1
+4,x019,holdout,Wang-2025-TCMhospital,main,both yes,1,1,1,,1
+5,y081,confirm,Abidi-2022-ratings,main,both yes,1,1,,,1
+6,x222,holdout,Dong-2025-drgquality,main,both no,0,0,0,,0
+7,x220,holdout,Dong-2025-drgquality,main,both yes,1,1,1,,1
+8,y035,confirm,Balmford-2023-auction,main,both yes,1,1,,,1
+9,y018,confirm,Yu-2024-forestoffset,main,both yes,1,1,,,0
+10,x297,holdout,Kongstad-2025-capitation,main,both no,0,0,0,,1
+11,x100,holdout,Ryskina-2024-NHownership,main,both yes,1,1,0,,0
+12,x198,holdout,Peng-2026-DRGchildren,main,both yes,1,1,1,,0
+13,x317,holdout,Huang-2026-casecomplexity,main,both no,0,0,0,,0
+14,x002,holdout,LarssonTaghizadeh-2024-schoolturnout,main,both yes,1,1,1,,0
+15,x296,holdout,Kongstad-2025-capitation,main,both yes,1,1,0,,1
+16,y017,confirm,Pham-2024-turnaround,main,both no,0,0,,,0
+17,y006,confirm,Wang-2025-carbonoffset,main,both yes,1,1,,,1
+18,x037,holdout,Chen-2026-DIPprivate,main,both no,0,0,0,,0
+19,x156,holdout,Xiong-2025-drtb,main,split,1,0,1,,0
+20,x148,holdout,Kim-2024-fraud,main,split,1,0,1,,1
+21,x117,holdout,Zhang-2025-ACOdementia,main,both no,0,0,0,,0
+22,x282,holdout,Liu-2026-doublebundling,main,both no,0,0,0,,0
+23,x029,holdout,Huang-2025-DRGpoints,main,both no,0,0,0,,0
+24,x036,holdout,Chen-2026-DIPprivate,main,both yes,1,1,1,,1
+25,x016,holdout,Wu-2026-insurermortgage,main,both no,0,0,0,,0
+26,x150,holdout,Holdaway-2026-buprenorphine,main,both no,0,0,0,,1
+27,x136,holdout,Lamba-2025-PBFmotivation,main,both no,0,0,0,,0
+28,x320,holdout,Peng-2025-hospitalcompetition,main,both no,0,0,0,,1
+29,x128,holdout,Zhang-2024-homehealthCHOW,main,both yes,1,1,1,,0
+30,x147,holdout,Kim-2024-fraud,main,split,1,0,1,,1
+31,x085,holdout,Jeong-2025-medicaidburden,main,both yes,1,1,1,,0
+32,y005,confirm,Wang-2025-carbonoffset,main,both yes,1,1,,,1
+33,x094,holdout,Penneau-2026-nonprofitcompetition,main,both no,0,0,1,,0
+34,x114,holdout,Brunt-2024-shortagebonus,main,both no,0,0,0,,1
+35,x107,holdout,Kim-2024-jointspillover,main,both no,0,0,0,,0
+36,y015,confirm,Pham-2024-turnaround,main,split,1,0,,,0
+37,x210,holdout,Kim-2025-jointbundle,main,both no,0,0,0,,0
+38,y055,confirm,Grosch-2022-tournament,main,split,1,0,,,1
+39,y082,confirm,DeSisto-2026-vanilla,main,both yes,1,1,,,0
+40,x292,holdout,Wang-2025-capitationdiabetes,main,both yes,1,1,1,,0
+41,x054,holdout,Worku-2026-gicancer,main,both yes,1,1,1,,1
+42,x075,holdout,She-2024-crosssubsidy,main,both yes,1,1,1,,1
+43,x272,holdout,Thornburg-2026-behavioralacq,main,both yes,1,1,0,,0
+44,x200,holdout,Peng-2026-DRGchildren,main,both yes,1,1,1,,1
+45,x005,holdout,Crowley-2025-jointbundle,main,both yes,1,1,1,,0
+46,x052,holdout,Chukmaitov-2025-aco,main,split,1,0,0,,1
+47,y046,confirm,Reggiani-2023-donation,main,both yes,1,1,,,0
+48,x289,holdout,Wang-2025-capitationdiabetes,main,both yes,1,1,1,,0
+49,x018,holdout,Wang-2025-TCMhospital,main,both yes,1,1,1,,1
+50,y105,confirm,Vorlaufer-2023-pesuganda,main,both no,0,0,,,0
+51,x120,holdout,Zhang-2025-ACOdementia,main,both no,0,0,0,,0
+52,y059,confirm,Adena-2026-payframing,main,both no,0,0,,,0
+53,y026,confirm,GaleanaPizana-2026-periurbanpes,main,both no,0,0,,,0
+54,x086,holdout,FernandezSalguero-2026-OSSBrazil,main,split,0,1,0,,0
+55,x154,holdout,Xiong-2025-drtb,main,both yes,1,1,1,,0
+56,y037,confirm,Demarchi-2026-payoffer,main,both no,0,0,,,0
+57,x112,holdout,Lorentzen-2026-schoolchoice,main,split,1,0,0,,1
+58,x319,holdout,Peng-2025-hospitalcompetition,main,both no,0,0,0,,0
+59,x253,holdout,Lanzaro-2026-MAproductivity,main,both no,0,0,0,,0
+60,y061,confirm,Lin-2023-tobaccocoop,main,split,0,1,,,0

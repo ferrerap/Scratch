@@ -34,3 +34,4 @@ Return your sheet to the organiser. The organiser scores both sheets with `code/
 - Give each rater their own sheet (rater 1, rater 2). The items are the same.
 - Keep the key away from the raters until both have finished.
 - Pass mark, fixed on 25 December 2026 before anyone rated: each rater agrees with the AI coders on at least 80% of the 50 items where the two AI coders agreed with each other. The other 10 items are ones where the AI coders split.
+- Optional extra items, added 25 December after the second model's coding: `human_check_extra_items_optional.csv` holds 9 more items on which the two AI models disagreed. On all 9 the first model said yes and the second said no. They are not part of the pass mark. If the raters have time, their answers show which model people side with.

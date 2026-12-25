@@ -49,3 +49,20 @@ w=wt(fr.copy()); sc=[]
 for s in w.study.unique():
     g=wt(fr[fr.study!=s].copy()); sc.append(ba(g,g.p_harm.values,'harm'))
 print(f"  lowest {min(sc):.3f} highest {max(sc):.3f}; below 0.60 in {sum(x<0.60 for x in sc)} of {len(sc)} cases")
+print('H. Primary test with a stricter permutation: whole studies swap predictions only with studies that have the same number of outcomes')
+def strat(d,pc,t,n=5000):
+    d=wt(d); o=ba(d,d[pc].values,t); sz=d.groupby('study').study.transform('size').values; st=d.study.values; p=d[pc].values.copy(); c=0
+    groups={}
+    for k in np.unique(sz):
+        us=pd.unique(st[sz==k]); groups[k]=[np.where(st==u)[0] for u in us]
+    for _ in range(n):
+        z=p.copy()
+        for k,G in groups.items():
+            perm=rng.permutation(len(G))
+            for a,b in zip(G,[G[j] for j in perm]): z[a]=p[b]
+        c+=ba(d,z,t)>=o-1e-12
+    return o,(c+1)/(n+1),{int(k):len(G) for k,G in groups.items()}
+for lab,pc,t in (('harm by "more"','p_harm','harm'),('benefit by "less"','p_ben','ben')):
+    o,pv,g=strat(fr,pc,t); print(f"  planned frame, {lab}: score {o:.3f} p={pv:.4f}  (studies by number of outcomes {g})")
+o,pv,g=strat(fr[fr.lane=='other'],'p_harm','harm'); print(f"  other sectors, harm by \"more\": score {o:.3f} p={pv:.4f}")
+o,pv,g=strat(fr[fr.lane=='health'],'p_harm','harm'); print(f"  health care, harm by \"more\": score {o:.3f} p={pv:.4f}")

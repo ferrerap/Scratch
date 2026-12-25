@@ -45,7 +45,7 @@ The pass mark was 0.60 with p below 0.05 and at least 30 studies.
 - **The simple mechanical rule is no better than a coin toss.** "Coarser pay harms what suffers from too little and helps what suffers from too much" matched 58% of clear results (26 studies, range 38% to 77%).
 
 ## Two descriptive results to follow up
-- **Other rule changes.** Where a coder expected harm, the outcome got worse in 25% of cases when the payment change came with another rule change, against 52% when none was stated (18 and 22 studies). An unplanned test gives p = 0.085, or p = 0.004 if recognised studies are kept (23% against 53%). The rule changes were not sorted by type.
+- **Other changes at the same time.** Where a coder expected harm, the outcome got worse in 25% of cases when the payment change came with some other change, against 52% when none was stated (18 and 22 studies). An unplanned test gives p = 0.085, or p = 0.004 if recognised studies are kept (23% against 53%). The other changes are a mixed bag: care management, competition, new working methods, a few pay-for-results schemes. Few are safeguards, so this does not show that safeguards work.
 - **Blended pay.** Where the new basis was a blend and a coder expected harm, 67% got worse (8 outcomes, 6 studies), against 36% for a pure basis. Too few to conclude.
 
 ## How fragile the main result is
@@ -56,6 +56,7 @@ The pass mark was 0.60 with p below 0.05 and at least 30 studies.
 | Only studies read in full, 9 studies (planned) | 0.58 | 0.46 |
 | Drop recognised outcomes one by one, not whole studies (unplanned) | 0.57 | 0.10 |
 | Drop any one study (unplanned) | 0.60 to 0.64 | |
+| Same test with a stricter shuffle, which swaps predictions only between studies with the same number of outcomes (unplanned) | 0.61 | 0.027 |
 
 ## What this means
 - **Outside health care, the question works in both directions.** Changing what a provider is paid for moves harm to the results the new basis makes cheap to neglect, and improves the results it stops rewarding neglect of.

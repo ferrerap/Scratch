@@ -33,3 +33,8 @@ F. Outcomes hurt by doing too little (type U, both coders), pay moved to a coars
   recognised kept  all      55 studies 106 rows  harm 0.28 null 0.40 benefit 0.32
 G. Leave one study out, planned frame: range of the primary score
   lowest 0.602 highest 0.635; below 0.60 in 0 of 53 cases
+H. Primary test with a stricter permutation: whole studies swap predictions only with studies that have the same number of outcomes
+  planned frame, harm by "more": score 0.610 p=0.0268  (studies by number of outcomes {1: 26, 2: 21, 3: 6})
+  planned frame, benefit by "less": score 0.657 p=0.0064  (studies by number of outcomes {1: 26, 2: 21, 3: 6})
+  other sectors, harm by "more": score 0.748 p=0.0110
+  health care, harm by "more": score 0.526 p=0.4289
